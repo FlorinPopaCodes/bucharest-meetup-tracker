@@ -15,19 +15,19 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `15:00` [Oameni & povești, în București](https://lu.ma/70i8e4k7)  
   <sub>Iulia Rotarescu · 7 participanți</sub>
 - `19:00` [BalKan Party @T5](https://lu.ma/5v66dy4v)  
-  <sub>T5 Social · 30 de participanți</sub>
+  <sub>T5 Social · 38 de participanți</sub>
 
 ### Luni, 30 noiembrie
 
 - `16:00` [MARC ACCETTA BUCURESTI](https://lu.ma/e8oc0b1p)  
-  <sub>Happiness Factory · 22 de participanți</sub>
+  <sub>Happiness Factory · 23 de participanți</sub>
 
 ### Marți, 1 decembrie
 
 - `13:00` [PULSE #64 - muv around the table II](https://lu.ma/88vislq7)  
-  <sub>MuvOutside · 42 de participanți</sub>
+  <sub>MuvOutside · 41 de participanți</sub>
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E15](https://lu.ma/ct8bvg0v)  
-  <sub>321sport · 5 participanți</sub>
+  <sub>321sport · 6 participanți</sub>
 
 ### Miercuri, 2 decembrie
 
@@ -36,7 +36,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:00` [02.12 Entrepreneurs' Christmas Party](https://lu.ma/rbccal-ccn3)  
   <sub>Vlad RBC</sub>
 - `18:30` [Let's Talk AI! #7](https://lu.ma/lets-talk-ai-7)  
-  <sub>Let's Talk AI · 96 de participanți</sub>
+  <sub>Let's Talk AI · 98 de participanți</sub>
 - `18:30` [Meetup IAF Romania: Facilitarea Retrospectivelor](https://lu.ma/p2b6r690)  
   <sub>Bogdan Grigore · 34 de participanți</sub>
 
@@ -47,7 +47,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [Affiliate Meetup București](https://lu.ma/f287udob)  
   <sub>Gabriel Bonciu · 26 de participanți</sub>
 - `18:30` [Climato Café: COP31 Debrief](https://lu.ma/vd5j70l1)  
-  <sub>Climato Sfera · 6 participanți</sub>
+  <sub>Climato Sfera · 7 participanți</sub>
 - `18:45` [reading & cocktail corner, chapter #65](https://lu.ma/ecfx9liy)  
   <sub>reading corner · 70 de participanți</sub>
 - `19:00` [321sport - Alergare pistă Lia Manoliu (avansați + începători) #dela1la21 S24E16](https://lu.ma/dfo0s0jb)  
@@ -80,7 +80,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `14:00` [🎬 Pauza de cafea… între fete \| Ediție specială de Moș Nicolae ☕️🎁](https://lu.ma/q1qr27m9)  
   <sub>Mihailescu Floriana Elena · 16 participanți</sub>
 - `17:00` [Împodobim Cartierul - Ediția ll](https://lu.ma/3aqnka4x)  
-  <sub>Mamele Din Cartier · 92 de participanți</sub>
+  <sub>Mamele Din Cartier · 95 de participanți</sub>
 - `17:00` [Sezatoare cu plantele de leac](https://lu.ma/fmlamttg)  
   <sub>Adina Borta · 4 participanți</sub>
 
@@ -97,11 +97,13 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
   <sub>Vlad RBC</sub>
 - `18:45` [CTO Craft Mixers: Bucharest](https://lu.ma/es7ss5of)  
   <sub>CTO Craft · 26 de participanți</sub>
+- `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E17](https://lu.ma/b93er235)  
+  <sub>321sport · 3 participanți</sub>
 
 ### Miercuri, 9 decembrie
 
 - `18:30` [Off the record #3 • Discuții sincere pentru oameni de marketing](https://lu.ma/l1bay539)  
-  <sub>Teodora Ionescu · 28 de participanți</sub>
+  <sub>Teodora Ionescu · 30 de participanți</sub>
 
 ### Joi, 10 decembrie
 
@@ -112,7 +114,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [Christmas Auction Night – Ediția a II-a](https://lu.ma/81yhoo3a)  
   <sub>Christmas Auction</sub>
 - `18:30` [EIS Talks #4: De la sistemul energetic al trecutului spre cel al viitorului](https://lu.ma/8qxh0jrl)  
-  <sub>Ioana Mihăilescu · 8 participanți</sub>
+  <sub>Ioana Mihăilescu · 9 participanți</sub>
 - `19:00` [AAR Christmas Party](https://lu.ma/oticph0d)  
   <sub>Elena Calin · 7 participanți</sub>
 - `19:00` [Invitație la Petrecerea de Crăciun – 10 decembrie 2026](https://lu.ma/p3oot3u2)  
@@ -126,7 +128,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Sâmbătă, 12 decembrie
 
 - `07:30` [Tura de Vis - Winter Edition 2026](https://lu.ma/8flgmo6t)  
-  <sub>321sport · 336 de participanți</sub>
+  <sub>321sport · 338 de participanți</sub>
 
 ### Duminică, 13 decembrie
 
