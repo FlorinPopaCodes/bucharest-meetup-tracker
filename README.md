@@ -4,31 +4,18 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Sâmbătă, 28 noiembrie
-
-- `08:30` [RUN & BRUNCH](https://lu.ma/l5ynwrpk)  
-  <sub>FOMO Urban Running Club · 25 de participanți</sub>
-- `11:00` [Creative Connections - A free social art workshop](https://lu.ma/c1pk6f0u)  
-  <sub>Bucharest Urban Hikes and Heartfelt Conversations · 8 participanți</sub>
-- `14:00` [Cafeaua De Sâmbăta #33 \| Bucuresti](https://lu.ma/okz47gcn)  
-  <sub>Ionut Alexandru Stanciu</sub>
-- `16:00` [Spriț & Padel - Arc Padel Club 28 Noiembrie](https://lu.ma/0s50htei)  
-  <sub>Arc Padel</sub>
-- `19:30` [Music Bingo](https://lu.ma/0wz8riak)  
-  <sub>T5 Social · 4 participanți</sub>
-
 ### Duminică, 29 noiembrie
 
 - `09:00` [Tura de duminică Herăstrău](https://lu.ma/ullm5lr9)  
-  <sub>Endi Ungureanu · 4 participanți</sub>
+  <sub>Endi Ungureanu · 6 participanți</sub>
 - `09:00` [Tura de duminică I.O.R.](https://lu.ma/kup6ylf1)  
   <sub>Irina Tenovici · 4 participanți</sub>
 - `09:00` [Tura de duminică Tineretului](https://lu.ma/7n9bbw2o)  
   <sub>Nicoleta Ifrim · 6 participanți</sub>
 - `15:00` [Oameni & povești, în București](https://lu.ma/70i8e4k7)  
-  <sub>Iulia Rotarescu · 6 participanți</sub>
+  <sub>Iulia Rotarescu · 7 participanți</sub>
 - `19:00` [BalKan Party @T5](https://lu.ma/5v66dy4v)  
-  <sub>T5 Social · 28 de participanți</sub>
+  <sub>T5 Social · 30 de participanți</sub>
 
 ### Luni, 30 noiembrie
 
@@ -38,7 +25,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Marți, 1 decembrie
 
 - `13:00` [PULSE #64 - muv around the table II](https://lu.ma/88vislq7)  
-  <sub>MuvOutside · 40 de participanți</sub>
+  <sub>MuvOutside · 42 de participanți</sub>
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E15](https://lu.ma/ct8bvg0v)  
   <sub>321sport · 5 participanți</sub>
 
@@ -49,7 +36,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:00` [02.12 Entrepreneurs' Christmas Party](https://lu.ma/rbccal-ccn3)  
   <sub>Vlad RBC</sub>
 - `18:30` [Let's Talk AI! #7](https://lu.ma/lets-talk-ai-7)  
-  <sub>Let's Talk AI · 97 de participanți</sub>
+  <sub>Let's Talk AI · 96 de participanți</sub>
 - `18:30` [Meetup IAF Romania: Facilitarea Retrospectivelor](https://lu.ma/p2b6r690)  
   <sub>Bogdan Grigore · 34 de participanți</sub>
 
@@ -73,11 +60,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [Codex Community Meetup: Bucharest](https://lu.ma/udhlqc9n)  
   <sub>Alex Constantin</sub>
 - `19:00` [Artcade: Expoziție și licitație caritabilă de artă](https://lu.ma/uv4btur3)  
-  <sub>Artcade Bucharest · 8 participanți</sub>
+  <sub>Artcade Bucharest · 10 participanți</sub>
 
 ### Sâmbătă, 5 decembrie
 
-- `14:00` [Cafeaua De Sâmbăta #34 \| Bucuresti](https://lu.ma/8toofys5)  
+- `14:00` [Cafeaua De Sâmbăta #34 \| București + Secret Santa (ne dam cadou o carte random)](https://lu.ma/8toofys5)  
   <sub>Ionut Alexandru Stanciu</sub>
 - `17:00` [The Spinning Era: Year One 🫶](https://lu.ma/YearOneTSE)  
   <sub>The Spinning Era · 25 de participanți</sub>
@@ -124,7 +111,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
   <sub>Oana Modorcea · 10 participanți</sub>
 - `18:30` [Christmas Auction Night – Ediția a II-a](https://lu.ma/81yhoo3a)  
   <sub>Christmas Auction</sub>
-- `18:30` [EIS Talks #4: From Fossil Fuels to Green Energy - Can We Power the Future Without Breaking the Bank?](https://lu.ma/8qxh0jrl)  
+- `18:30` [EIS Talks #4: De la sistemul energetic al trecutului spre cel al viitorului](https://lu.ma/8qxh0jrl)  
   <sub>Ioana Mihăilescu · 8 participanți</sub>
 - `19:00` [AAR Christmas Party](https://lu.ma/oticph0d)  
   <sub>Elena Calin · 7 participanți</sub>
@@ -139,17 +126,24 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Sâmbătă, 12 decembrie
 
 - `07:30` [Tura de Vis - Winter Edition 2026](https://lu.ma/8flgmo6t)  
-  <sub>321sport · 334 de participanți</sub>
+  <sub>321sport · 336 de participanți</sub>
+
+### Duminică, 13 decembrie
+
+- `12:00` [Bookisim #6 : Sa nu ne uitam la ceas](https://lu.ma/ened033k)  
+  <sub>R.O.S.T. Specialty Coffeshop · 3 participanți</sub>
+- `16:00` [BookLook - Workshop Crosetat](https://lu.ma/dvh6ascy)  
+  <sub>Alina Martin · 11 participanți</sub>
 
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-11-28)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-11-29)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-11-28)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-11-29)
 
 ## Despre
 
@@ -163,4 +157,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 28 noiembrie 2026*
+*Actualizat: 29 noiembrie 2026*
