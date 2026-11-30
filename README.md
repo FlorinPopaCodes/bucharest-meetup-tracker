@@ -4,23 +4,10 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Duminică, 29 noiembrie
-
-- `09:00` [Tura de duminică Herăstrău](https://lu.ma/ullm5lr9)  
-  <sub>Endi Ungureanu · 6 participanți</sub>
-- `09:00` [Tura de duminică I.O.R.](https://lu.ma/kup6ylf1)  
-  <sub>Irina Tenovici · 4 participanți</sub>
-- `09:00` [Tura de duminică Tineretului](https://lu.ma/7n9bbw2o)  
-  <sub>Nicoleta Ifrim · 6 participanți</sub>
-- `15:00` [Oameni & povești, în București](https://lu.ma/70i8e4k7)  
-  <sub>Iulia Rotarescu · 7 participanți</sub>
-- `19:00` [BalKan Party @T5](https://lu.ma/5v66dy4v)  
-  <sub>T5 Social · 38 de participanți</sub>
-
 ### Luni, 30 noiembrie
 
 - `16:00` [MARC ACCETTA BUCURESTI](https://lu.ma/e8oc0b1p)  
-  <sub>Happiness Factory · 23 de participanți</sub>
+  <sub>Happiness Factory · 25 de participanți</sub>
 
 ### Marți, 1 decembrie
 
@@ -36,7 +23,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:00` [02.12 Entrepreneurs' Christmas Party](https://lu.ma/rbccal-ccn3)  
   <sub>Vlad RBC</sub>
 - `18:30` [Let's Talk AI! #7](https://lu.ma/lets-talk-ai-7)  
-  <sub>Let's Talk AI · 98 de participanți</sub>
+  <sub>Let's Talk AI · 100 de participanți</sub>
 - `18:30` [Meetup IAF Romania: Facilitarea Retrospectivelor](https://lu.ma/p2b6r690)  
   <sub>Bogdan Grigore · 34 de participanți</sub>
 
@@ -45,7 +32,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `09:30` [CONFERINȚA ACCESS POWER DAYS](https://lu.ma/dkyra3i2)  
   <sub>cosmin jurcan · 221 de participanți</sub>
 - `18:30` [Affiliate Meetup București](https://lu.ma/f287udob)  
-  <sub>Gabriel Bonciu · 26 de participanți</sub>
+  <sub>Gabriel Bonciu · 27 de participanți</sub>
 - `18:30` [Climato Café: COP31 Debrief](https://lu.ma/vd5j70l1)  
   <sub>Climato Sfera · 7 participanți</sub>
 - `18:45` [reading & cocktail corner, chapter #65](https://lu.ma/ecfx9liy)  
@@ -56,7 +43,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Vineri, 4 decembrie
 
 - `10:00` [Something LLMs can’t do 👉 day-drinking aka year-end party 🪩](https://lu.ma/fbo2pw7w)  
-  <sub>42 de participanți</sub>
+  <sub>43 de participanți</sub>
 - `18:30` [Codex Community Meetup: Bucharest](https://lu.ma/udhlqc9n)  
   <sub>Alex Constantin</sub>
 - `19:00` [Artcade: Expoziție și licitație caritabilă de artă](https://lu.ma/uv4btur3)  
@@ -80,7 +67,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `14:00` [🎬 Pauza de cafea… între fete \| Ediție specială de Moș Nicolae ☕️🎁](https://lu.ma/q1qr27m9)  
   <sub>Mihailescu Floriana Elena · 16 participanți</sub>
 - `17:00` [Împodobim Cartierul - Ediția ll](https://lu.ma/3aqnka4x)  
-  <sub>Mamele Din Cartier · 95 de participanți</sub>
+  <sub>Mamele Din Cartier · 98 de participanți</sub>
 - `17:00` [Sezatoare cu plantele de leac](https://lu.ma/fmlamttg)  
   <sub>Adina Borta · 4 participanți</sub>
 
@@ -88,6 +75,8 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 - `10:00` [07.12. Christmas Business Brunch WIN](https://lu.ma/82qrf556)  
   <sub>Vlad RBC</sub>
+- `19:00` [Primul Long Run - Running Events Bucharest](https://lu.ma/1c90vbyl)  
+  <sub>Alexandra Putanu · 5 participanți</sub>
 
 ### Marți, 8 decembrie
 
@@ -137,15 +126,20 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `16:00` [BookLook - Workshop Crosetat](https://lu.ma/dvh6ascy)  
   <sub>Alina Martin · 11 participanți</sub>
 
+### Luni, 14 decembrie
+
+- `19:00` [Remember the Future - Agile Minds Romania 2027 Retrospective](https://lu.ma/uzng90n8)  
+  <sub>Mihai Olaru · 5 participanți</sub>
+
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-11-29)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-11-30)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-11-29)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-11-30)
 
 ## Despre
 
@@ -159,4 +153,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 29 noiembrie 2026*
+*Actualizat: 30 noiembrie 2026*
