@@ -18,9 +18,9 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:00` [02.12 Entrepreneurs' Christmas Party](https://lu.ma/rbccal-ccn3)  
   <sub>Vlad RBC</sub>
 - `18:30` [Let's Talk AI! #7](https://lu.ma/lets-talk-ai-7)  
-  <sub>Let's Talk AI · 102 de participanți</sub>
+  <sub>Let's Talk AI · 104 de participanți</sub>
 - `18:30` [Meetup IAF Romania: Facilitarea Retrospectivelor](https://lu.ma/p2b6r690)  
-  <sub>Bogdan Grigore · 36 de participanți</sub>
+  <sub>Bogdan Grigore · 37 de participanți</sub>
 
 ### Joi, 3 decembrie
 
@@ -35,7 +35,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `19:00` [321sport - Alergare pistă Lia Manoliu (avansați + începători) #dela1la21 S24E16](https://lu.ma/dfo0s0jb)  
   <sub>321sport · 7 participanți</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/685qvcsr)  
-  <sub>Sorin Matei · 11 participanți</sub>
+  <sub>Sorin Matei · 13 participanți</sub>
 
 ### Vineri, 4 decembrie
 
@@ -44,7 +44,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [Codex Community Meetup: Bucharest](https://lu.ma/udhlqc9n)  
   <sub>Alex Constantin</sub>
 - `19:00` [Artcade: Expoziție și licitație caritabilă de artă](https://lu.ma/uv4btur3)  
-  <sub>Artcade Bucharest · 11 participanți</sub>
+  <sub>Artcade Bucharest · 12 participanți</sub>
 
 ### Sâmbătă, 5 decembrie
 
@@ -64,7 +64,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `14:00` [🎬 Pauza de cafea… între fete \| Ediție specială de Moș Nicolae ☕️🎁](https://lu.ma/q1qr27m9)  
   <sub>Mihailescu Floriana Elena · 16 participanți</sub>
 - `17:00` [Împodobim Cartierul - Ediția ll](https://lu.ma/3aqnka4x)  
-  <sub>Mamele Din Cartier · 104 de participanți</sub>
+  <sub>Mamele Din Cartier · 105 de participanți</sub>
 - `17:00` [Sezatoare cu plantele de leac](https://lu.ma/fmlamttg)  
   <sub>Adina Borta · 4 participanți</sub>
 
@@ -89,7 +89,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Miercuri, 9 decembrie
 
 - `18:30` [Off the record #3 • Discuții sincere pentru oameni de marketing](https://lu.ma/l1bay539)  
-  <sub>Teodora Ionescu · 32 de participanți</sub>
+  <sub>Teodora Ionescu · 34 de participanți</sub>
 
 ### Joi, 10 decembrie
 
@@ -106,12 +106,12 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `19:00` [Invitație la Petrecerea de Crăciun – 10 decembrie 2026](https://lu.ma/p3oot3u2)  
   <sub>Asociația Trezorierilor din România · 27 de participanți</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/pmavg1un)  
-  <sub>Sorin Matei · 8 participanți</sub>
+  <sub>Sorin Matei · 10 participanți</sub>
 
 ### Vineri, 11 decembrie
 
 - `18:00` [CEO Talk #46](https://lu.ma/e4rn1wzu)  
-  <sub>Andra Ghibutiu · 29 de participanți</sub>
+  <sub>Andra Ghibutiu · 30 de participanți</sub>
 
 ### Sâmbătă, 12 decembrie
 
