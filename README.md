@@ -11,29 +11,29 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:00` [02.12 Entrepreneurs' Christmas Party](https://lu.ma/rbccal-ccn3)  
   <sub>Vlad RBC</sub>
 - `18:30` [Let's Talk AI! #7](https://lu.ma/lets-talk-ai-7)  
-  <sub>Let's Talk AI · 108 de participanți</sub>
+  <sub>Let's Talk AI · 110 de participanți</sub>
 - `18:30` [Meetup IAF Romania: Facilitarea Retrospectivelor](https://lu.ma/p2b6r690)  
-  <sub>Bogdan Grigore · 36 de participanți</sub>
+  <sub>Bogdan Grigore · 32 de participanți</sub>
 
 ### Joi, 3 decembrie
 
 - `09:30` [CONFERINȚA ACCESS POWER DAYS](https://lu.ma/dkyra3i2)  
-  <sub>cosmin jurcan · 225 de participanți</sub>
+  <sub>cosmin jurcan · 240 de participanți</sub>
 - `18:30` [Affiliate Meetup București](https://lu.ma/f287udob)  
-  <sub>Gabriel Bonciu · 29 de participanți</sub>
+  <sub>Gabriel Bonciu · 30 de participanți</sub>
 - `18:30` [Climato Café: COP31 Debrief](https://lu.ma/vd5j70l1)  
-  <sub>Climato Sfera · 7 participanți</sub>
+  <sub>Climato Sfera · 9 participanți</sub>
 - `18:45` [reading & cocktail corner, chapter #65](https://lu.ma/ecfx9liy)  
-  <sub>reading corner · 76 de participanți</sub>
+  <sub>reading corner · 75 de participanți</sub>
 - `19:00` [321sport - Alergare pistă Lia Manoliu (avansați + începători) #dela1la21 S24E16](https://lu.ma/dfo0s0jb)  
-  <sub>321sport · 7 participanți</sub>
+  <sub>321sport · 6 participanți</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/685qvcsr)  
   <sub>Sorin Matei · 13 participanți</sub>
 
 ### Vineri, 4 decembrie
 
 - `10:00` [Something LLMs can’t do 👉 day-drinking aka year-end party 🪩](https://lu.ma/fbo2pw7w)  
-  <sub>55 de participanți</sub>
+  <sub>60 de participanți</sub>
 - `18:30` [Codex Community Meetup: Bucharest](https://lu.ma/udhlqc9n)  
   <sub>Alex Constantin</sub>
 - `19:00` [Artcade: Expoziție și licitație caritabilă de artă](https://lu.ma/uv4btur3)  
@@ -48,7 +48,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `19:00` [Healing Drum Circle](https://lu.ma/kd5uqdf9)  
   <sub>Sarah Samira Natour · 7 participanți</sub>
 - `19:30` [Saturday Trivia Night](https://lu.ma/k51i70m8)  
-  <sub>T5 Social · 6 participanți</sub>
+  <sub>T5 Social · 8 participanți</sub>
 
 ### Duminică, 6 decembrie
 
@@ -57,9 +57,9 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `09:00` [Tura de duminică I.O.R.](https://lu.ma/r6mwsfky)  
   <sub>Irina Tenovici · 1 participant</sub>
 - `14:00` [🎬 Pauza de cafea… între fete \| Ediție specială de Moș Nicolae ☕️🎁](https://lu.ma/q1qr27m9)  
-  <sub>Mihailescu Floriana Elena · 18 participanți</sub>
+  <sub>Mihailescu Floriana Elena · 20 de participanți</sub>
 - `17:00` [Împodobim Cartierul - Ediția ll](https://lu.ma/3aqnka4x)  
-  <sub>Mamele Din Cartier · 105 de participanți</sub>
+  <sub>Mamele Din Cartier · 107 de participanți</sub>
 - `17:00` [Sezatoare cu plantele de leac](https://lu.ma/fmlamttg)  
   <sub>Adina Borta · 4 participanți</sub>
 
@@ -95,9 +95,9 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [Christmas Auction Night – Ediția a II-a](https://lu.ma/81yhoo3a)  
   <sub>Christmas Auction</sub>
 - `18:30` [EIS Talks #4: De la sistemul energetic al trecutului spre cel al viitorului](https://lu.ma/8qxh0jrl)  
-  <sub>Ioana Mihăilescu · 9 participanți</sub>
+  <sub>Ioana Mihăilescu · 11 participanți</sub>
 - `19:00` [AAR Christmas Party](https://lu.ma/oticph0d)  
-  <sub>Elena Calin · 7 participanți</sub>
+  <sub>Elena Calin · 9 participanți</sub>
 - `19:00` [Invitație la Petrecerea de Crăciun – 10 decembrie 2026](https://lu.ma/p3oot3u2)  
   <sub>Asociația Trezorierilor din România · 27 de participanți</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/pmavg1un)  
@@ -106,12 +106,12 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Vineri, 11 decembrie
 
 - `18:00` [CEO Talk #46](https://lu.ma/e4rn1wzu)  
-  <sub>Andra Ghibutiu · 31 de participanți</sub>
+  <sub>Andra Ghibutiu · 42 de participanți</sub>
 
 ### Sâmbătă, 12 decembrie
 
 - `07:30` [Tura de Vis - Winter Edition 2026](https://lu.ma/8flgmo6t)  
-  <sub>321sport · 341 de participanți</sub>
+  <sub>321sport · 342 de participanți</sub>
 
 ### Duminică, 13 decembrie
 
@@ -130,11 +130,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `17:00` [Christmas Gathering. Întâlnirea ONG-urilor din comunitatea AmpliFY](https://lu.ma/christmas_gathering_Amplify)  
   <sub>AmpliFY ONG · 3 participanți</sub>
 - `17:30` [Comets x Team1: Tax & Regulation for Traders](https://lu.ma/avg73te3)  
-  <sub>COMETS · 18 participanți</sub>
+  <sub>COMETS · 23 de participanți</sub>
 - `18:00` [FLOW INTO RESTORE](https://lu.ma/j50pth4t)  
   <sub>Giulia Sima · 10 participanți</sub>
 - `18:00` [Leadership in the Age of AI](https://lu.ma/4xymup3t)  
-  <sub>Upskilling the Romanian IT Industry · 18 participanți</sub>
+  <sub>Upskilling the Romanian IT Industry · 23 de participanți</sub>
 - `18:00` [Private Business Christmas Dinner WIN #40 x GIVENCHY](https://lu.ma/y2tvhqau)  
   <sub>Vlad RBC</sub>
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E19](https://lu.ma/6v1g1oqk)  
