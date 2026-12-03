@@ -7,26 +7,26 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Joi, 3 decembrie
 
 - `09:00` [CONFERINȚA ACCESS POWER DAYS](https://lu.ma/dkyra3i2)  
-  <sub>cosmin jurcan · 246 de participanți</sub>
+  <sub>cosmin jurcan · 250 de participanți</sub>
 - `18:30` [Affiliate Meetup București](https://lu.ma/f287udob)  
-  <sub>Gabriel Bonciu · 33 de participanți</sub>
+  <sub>Gabriel Bonciu · 34 de participanți</sub>
 - `18:30` [Climato Café: COP31 Debrief](https://lu.ma/vd5j70l1)  
-  <sub>Climato Sfera · 11 participanți</sub>
+  <sub>Climato Sfera · 13 participanți</sub>
 - `18:45` [reading & cocktail corner, chapter #65](https://lu.ma/ecfx9liy)  
-  <sub>reading corner · 73 de participanți</sub>
+  <sub>reading corner · 69 de participanți</sub>
 - `19:00` [321sport - Alergare pistă Lia Manoliu (avansați + începători) #dela1la21 S24E16](https://lu.ma/dfo0s0jb)  
-  <sub>321sport · 24 de participanți</sub>
+  <sub>321sport · 37 de participanți</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/685qvcsr)  
   <sub>Sorin Matei · 13 participanți</sub>
 
 ### Vineri, 4 decembrie
 
 - `10:00` [Something LLMs can’t do 👉 day-drinking aka year-end party 🪩](https://lu.ma/fbo2pw7w)  
-  <sub>60 de participanți</sub>
+  <sub>62 de participanți</sub>
 - `18:30` [Codex Community Meetup: Bucharest](https://lu.ma/udhlqc9n)  
   <sub>Alex Constantin</sub>
 - `19:00` [Artcade: Expoziție și licitație caritabilă de artă](https://lu.ma/uv4btur3)  
-  <sub>Artcade Bucharest · 16 participanți</sub>
+  <sub>Artcade Bucharest · 20 de participanți</sub>
 
 ### Sâmbătă, 5 decembrie
 
@@ -35,18 +35,18 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `17:00` [The Spinning Era: Year One 🫶](https://lu.ma/YearOneTSE)  
   <sub>The Spinning Era · 25 de participanți</sub>
 - `19:30` [Saturday Trivia Night](https://lu.ma/k51i70m8)  
-  <sub>T5 Social · 10 participanți</sub>
+  <sub>T5 Social · 12 participanți</sub>
 
 ### Duminică, 6 decembrie
 
 - `09:00` [Tura de duminică Herăstrău](https://lu.ma/1zglkeyb)  
-  <sub>Emily Merdus · 1 participant</sub>
+  <sub>Emily Merdus · 4 participanți</sub>
 - `09:00` [Tura de duminică I.O.R.](https://lu.ma/r6mwsfky)  
   <sub>Irina Tenovici · 1 participant</sub>
 - `14:00` [🎬 Pauza de cafea… între fete \| Ediție specială de Moș Nicolae ☕️🎁](https://lu.ma/q1qr27m9)  
   <sub>Mihailescu Floriana Elena · 20 de participanți</sub>
 - `17:00` [Împodobim Cartierul - Ediția ll](https://lu.ma/3aqnka4x)  
-  <sub>Mamele Din Cartier · 108 de participanți</sub>
+  <sub>Mamele Din Cartier · 110 de participanți</sub>
 - `17:00` [Sezatoare cu plantele de leac](https://lu.ma/fmlamttg)  
   <sub>Adina Borta · 4 participanți</sub>
 
@@ -60,22 +60,22 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Marți, 8 decembrie
 
 - `08:30` [Angels over coffee \| T.A.N. Bucharest](https://lu.ma/u4zcalro)  
-  <sub>CLUJ STARTUPS · 7 participanți</sub>
+  <sub>CLUJ STARTUPS · 15 participanți</sub>
 - `18:00` [WIN #37 Business în doi: cum construiești succesul fără să pierzi echilibrul – Oana Vlădilă](https://lu.ma/6o9nqtiw)  
   <sub>Vlad RBC</sub>
 - `18:45` [CTO Craft Mixers: Bucharest](https://lu.ma/es7ss5of)  
-  <sub>CTO Craft · 26 de participanți</sub>
+  <sub>CTO Craft · 25 de participanți</sub>
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E17](https://lu.ma/b93er235)  
   <sub>321sport · 4 participanți</sub>
 
 ### Miercuri, 9 decembrie
 
 - `16:00` [Strategii de Creștere](https://lu.ma/ogon57cb)  
-  <sub>Fagura Romania · 6 participanți</sub>
+  <sub>Fagura Romania · 7 participanți</sub>
 - `18:30` [Off the record #3 • Discuții sincere pentru oameni de marketing](https://lu.ma/l1bay539)  
-  <sub>Teodora Ionescu · 35 de participanți</sub>
+  <sub>Teodora Ionescu · 37 de participanți</sub>
 - `19:00` [Product & Design drinks Bucuresti](https://lu.ma/v9t9vtso)  
-  <sub>Dragos · 18 participanți</sub>
+  <sub>Dragos · 35 de participanți</sub>
 
 ### Joi, 10 decembrie
 
@@ -97,12 +97,12 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Vineri, 11 decembrie
 
 - `18:00` [CEO Talk #46](https://lu.ma/e4rn1wzu)  
-  <sub>Andra Ghibutiu · 44 de participanți</sub>
+  <sub>Andra Ghibutiu · 46 de participanți</sub>
 
 ### Sâmbătă, 12 decembrie
 
 - `07:30` [Tura de Vis - Winter Edition 2026](https://lu.ma/8flgmo6t)  
-  <sub>321sport · 345 de participanți</sub>
+  <sub>321sport · 349 de participanți</sub>
 - `19:00` [Healing Drum Circle](https://lu.ma/kd5uqdf9)  
   <sub>Sarah Samira Natour · 7 participanți</sub>
 
@@ -123,11 +123,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `17:00` [Christmas Gathering. Întâlnirea ONG-urilor din comunitatea AmpliFY](https://lu.ma/christmas_gathering_Amplify)  
   <sub>AmpliFY ONG · 3 participanți</sub>
 - `17:30` [Comets x Team1: Tax & Regulation for Traders](https://lu.ma/avg73te3)  
-  <sub>COMETS · 23 de participanți</sub>
+  <sub>COMETS · 29 de participanți</sub>
 - `18:00` [FLOW INTO RESTORE](https://lu.ma/j50pth4t)  
   <sub>Giulia Sima · 10 participanți</sub>
 - `18:00` [Leadership in the Age of AI](https://lu.ma/4xymup3t)  
-  <sub>Upskilling the Romanian IT Industry · 23 de participanți</sub>
+  <sub>Upskilling the Romanian IT Industry · 25 de participanți</sub>
 - `18:00` [Private Business Christmas Dinner WIN #40 x GIVENCHY](https://lu.ma/y2tvhqau)  
   <sub>Vlad RBC</sub>
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E19](https://lu.ma/6v1g1oqk)  
@@ -141,7 +141,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Joi, 17 decembrie
 
 - `16:15` [Hacking HR Romania \| The Year-End Edition](https://lu.ma/lps6gp2q)  
-  <sub>Luiza Sbircea · 3 participanți</sub>
+  <sub>Luiza Sbircea · 4 participanți</sub>
 - `20:00` [▲neomixers Christmas Masquerade 🎭](https://lu.ma/9u4va853)  
   <sub>neomixers by ▲promocrat</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/kpeo6gdg)  
