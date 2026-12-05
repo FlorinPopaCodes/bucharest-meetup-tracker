@@ -9,22 +9,22 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `14:00` [Cafeaua De Sâmbăta #34 \| București + Secret Santa (ne dam cadou o carte random)](https://lu.ma/8toofys5)  
   <sub>Ionut Alexandru Stanciu</sub>
 - `17:00` [The Spinning Era: Year One 🫶](https://lu.ma/YearOneTSE)  
-  <sub>The Spinning Era · 26 de participanți</sub>
+  <sub>The Spinning Era · 27 de participanți</sub>
 - `19:30` [Saturday Trivia Night](https://lu.ma/k51i70m8)  
-  <sub>T5 Social · 13 participanți</sub>
+  <sub>T5 Social · 14 participanți</sub>
 
 ### Duminică, 6 decembrie
 
 - `09:00` [Tura de duminică Herăstrău](https://lu.ma/1zglkeyb)  
-  <sub>Emily Merdus · 6 participanți</sub>
+  <sub>Emily Merdus · 14 participanți</sub>
 - `09:00` [Tura de duminică I.O.R.](https://lu.ma/r6mwsfky)  
-  <sub>Irina Tenovici · 1 participant</sub>
+  <sub>Irina Tenovici · 5 participanți</sub>
 - `09:00` [Tura de duminică Tineretului](https://lu.ma/ahms99lu)  
-  <sub>Nicoleta Ifrim · 4 participanți</sub>
+  <sub>Nicoleta Ifrim · 7 participanți</sub>
 - `14:00` [🎬 Pauza de cafea… între fete \| Ediție specială de Moș Nicolae ☕️🎁](https://lu.ma/q1qr27m9)  
-  <sub>Mihailescu Floriana Elena · 21 de participanți</sub>
+  <sub>Mihailescu Floriana Elena · 22 de participanți</sub>
 - `17:00` [Împodobim Cartierul - Ediția ll](https://lu.ma/3aqnka4x)  
-  <sub>Mamele Din Cartier · 114 de participanți</sub>
+  <sub>Mamele Din Cartier · 120 de participanți</sub>
 - `17:00` [Sezatoare cu plantele de leac](https://lu.ma/fmlamttg)  
   <sub>Adina Borta · 4 participanți</sub>
 
@@ -55,7 +55,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [Off the record #3 • Discuții sincere pentru oameni de marketing](https://lu.ma/l1bay539)  
   <sub>Teodora Ionescu · 39 de participanți</sub>
 - `18:45` [reading corner, chapter #66](https://lu.ma/5pmmcesa)  
-  <sub>reading corner · 84 de participanți</sub>
+  <sub>reading corner · 88 de participanți</sub>
 - `19:00` [Product & Design drinks Bucuresti](https://lu.ma/v9t9vtso)  
   <sub>Dragos · 42 de participanți</sub>
 
@@ -70,9 +70,9 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [Christmas Auction Night – Ediția a II-a](https://lu.ma/81yhoo3a)  
   <sub>Christmas Auction</sub>
 - `18:30` [EIS Talks #4: De la sistemul energetic al trecutului spre cel al viitorului](https://lu.ma/8qxh0jrl)  
-  <sub>Ioana Mihăilescu · 13 participanți</sub>
+  <sub>Ioana Mihăilescu · 15 participanți</sub>
 - `19:00` [AAR Christmas Party](https://lu.ma/oticph0d)  
-  <sub>Elena Calin · 11 participanți</sub>
+  <sub>Elena Calin · 13 participanți</sub>
 - `19:00` [Invitație la Petrecerea de Crăciun – 10 decembrie 2026](https://lu.ma/p3oot3u2)  
   <sub>Asociația Trezorierilor din România · 27 de participanți</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/pmavg1un)  
@@ -81,12 +81,22 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Vineri, 11 decembrie
 
 - `18:00` [CEO Talk #46](https://lu.ma/e4rn1wzu)  
-  <sub>Andra Ghibutiu · 53 de participanți</sub>
+  <sub>Andra Ghibutiu · 56 de participanți</sub>
 
 ### Sâmbătă, 12 decembrie
 
 - `07:30` [Tura de Vis - Winter Edition 2026](https://lu.ma/8flgmo6t)  
-  <sub>321sport · 372 de participanți</sub>
+  <sub>321sport · 397 de participanți</sub>
+- `10:00` [Accelerating High-Performance Networking with GPUs (DPDK + CUDA) \| Open Source Workshops](https://lu.ma/17riwtfv)  
+  <sub>Răzvan Deaconescu · 4 participanți</sub>
+- `10:00` [GlucoWatch Suite: On-Device ML for Glucose and Vitals (GlucoseDAO) \| Open Source Workshops](https://lu.ma/9nzevnfp)  
+  <sub>Răzvan Deaconescu · 5 participanți</sub>
+- `10:00` [Hacktor Watch: Build Apps for an Open-Hardware Smartwatch with Zephyr \| Open Source Workshops](https://lu.ma/3jg8to86)  
+  <sub>Răzvan Deaconescu · 18 participanți</sub>
+- `10:00` [Surogate: AgentOps Platform \| Open Source Workshops](https://lu.ma/66hopv5r)  
+  <sub>Răzvan Deaconescu · 3 participanți</sub>
+- `10:00` [Zephyr RTOS: Embedded Development with NXP \| Open Source Workshops](https://lu.ma/qm89dcms)  
+  <sub>Răzvan Deaconescu · 10 participanți</sub>
 - `19:00` [Healing Drum Circle](https://lu.ma/kd5uqdf9)  
   <sub>Sarah Samira Natour · 6 participanți</sub>
 
@@ -109,9 +119,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `17:00` [Christmas Gathering. Întâlnirea ONG-urilor din comunitatea AmpliFY](https://lu.ma/christmas_gathering_Amplify)  
   <sub>AmpliFY ONG · 3 participanți</sub>
 - `17:30` [Comets x Team1: Tax & Regulation for Traders](https://lu.ma/avg73te3)  
-  <sub>COMETS · 36 de participanți</sub>
+  <sub>COMETS · 39 de participanți</sub>
 - `18:00` [FLOW INTO RESTORE](https://lu.ma/j50pth4t)  
   <sub>Giulia Sima · 10 participanți</sub>
+- `18:00` [Formidable Christmas](https://lu.ma/vloftql5)  
+  <sub>Gabriel Moncha · 32 de participanți</sub>
 - `18:00` [Leadership in the Age of AI](https://lu.ma/4xymup3t)  
   <sub>Upskilling the Romanian IT Industry · 29 de participanți</sub>
 - `18:00` [Private Business Christmas Dinner WIN #40 x GIVENCHY](https://lu.ma/y2tvhqau)  

@@ -128,8 +128,8 @@
           "username": "TheSpinningEra"
         }
       ],
-      "guest_count": 26,
-      "ticket_count": 26,
+      "guest_count": 27,
+      "ticket_count": 27,
       "ticket_info": {
         "price": {
           "cents": 6000,
@@ -258,8 +258,8 @@
           "username": "t5social"
         }
       ],
-      "guest_count": 13,
-      "ticket_count": 13,
+      "guest_count": 14,
+      "ticket_count": 14,
       "ticket_info": {
         "price": {
           "cents": 2000,
@@ -268,7 +268,7 @@
         },
         "is_free": false,
         "max_price": {
-          "cents": 7000,
+          "cents": 9000,
           "currency": "ron"
         },
         "is_sold_out": false,
@@ -348,8 +348,110 @@
           "username": null
         }
       ],
-      "guest_count": 6,
-      "ticket_count": 6,
+      "guest_count": 14,
+      "ticket_count": 14,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-jFkcGSq2156p4Fj",
+      "event": {
+        "api_id": "evt-jFkcGSq2156p4Fj",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-06T08:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de duminică I.O.R.",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/uh/dda40bdc-dcdf-4631-b1b0-023b583acb05.png",
+        "start_at": "2026-12-06T07:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "r6mwsfky",
+        "user_api_id": "usr-Ae5XksaorB3dWjB",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Alexandru Ioan Cuza Statuie",
+          "country": "Romania",
+          "place_id": "ChIJI6vF30j_sUARHE1eXV2_RKc",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Alexandru Ioan Cuza Statuie",
+              "country": "România",
+              "city_state": "București, București",
+              "sublocality": "Titan",
+              "full_address": "Alexandru Ioan Cuza Statuie, Unnamed Road, București, România",
+              "short_address": "Unnamed Road, București"
+            }
+          },
+          "city_state": "București, București",
+          "description": "",
+          "sublocality": "Titan",
+          "country_code": "RO",
+          "full_address": "Alexandru Ioan Cuza Statuie, Unnamed Road, București, Romania",
+          "short_address": "Unnamed Road, București",
+          "place_coordinate": null,
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.150153,
+          "latitude": 44.425902
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de duminică",
+        "personal_user_api_id": null,
+        "slug": "turadeduminica",
+        "start_date": null,
+        "website": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-06T07:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-Ae5XksaorB3dWjB",
+          "name": "Irina Tenovici",
+          "username": "irinatenovici"
+        },
+        {
+          "api_id": "usr-yomhnvpt5g17mhz",
+          "name": "Emily Merdus",
+          "username": null
+        }
+      ],
+      "guest_count": 5,
+      "ticket_count": 5,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -470,8 +572,8 @@
           "username": null
         }
       ],
-      "guest_count": 4,
-      "ticket_count": 4,
+      "guest_count": 7,
+      "ticket_count": 7,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -589,8 +691,8 @@
           "username": null
         }
       ],
-      "guest_count": 21,
-      "ticket_count": 21,
+      "guest_count": 22,
+      "ticket_count": 22,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -686,7 +788,7 @@
           "latitude": 44.4444167
         },
         "waitlist_enabled": true,
-        "waitlist_status": "enabled"
+        "waitlist_status": "active"
       },
       "calendar": {
         "access_level": "public",
@@ -717,8 +819,8 @@
           "username": null
         }
       ],
-      "guest_count": 114,
-      "ticket_count": 114,
+      "guest_count": 120,
+      "ticket_count": 120,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -726,11 +828,11 @@
           "cents": 12000,
           "currency": "ron"
         },
-        "is_sold_out": false,
+        "is_sold_out": true,
         "require_approval": false
       },
-      "registration_availability": "open",
-      "waitlist_active": false,
+      "registration_availability": "waitlist",
+      "waitlist_active": true,
       "featured_city": null
     },
     {
@@ -1984,8 +2086,8 @@
           "username": "readingcorner"
         }
       ],
-      "guest_count": 84,
-      "ticket_count": 84,
+      "guest_count": 88,
+      "ticket_count": 88,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2537,6 +2639,11 @@
           "api_id": "usr-lRzkjXFdW3bfErz",
           "name": "Rotaract București Nord",
           "username": null
+        },
+        {
+          "api_id": "usr-BoG0qPzR91ni9rJ",
+          "name": "Paul Iordache",
+          "username": null
         }
       ],
       "guest_count": 0,
@@ -2689,8 +2796,8 @@
           "username": null
         }
       ],
-      "guest_count": 13,
-      "ticket_count": 13,
+      "guest_count": 15,
+      "ticket_count": 15,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2830,8 +2937,8 @@
           "username": null
         }
       ],
-      "guest_count": 11,
-      "ticket_count": 11,
+      "guest_count": 13,
+      "ticket_count": 13,
       "ticket_info": {
         "price": {
           "cents": 15000,
@@ -3071,8 +3178,8 @@
           "username": null
         }
       ],
-      "guest_count": 53,
-      "ticket_count": 53,
+      "guest_count": 56,
+      "ticket_count": 56,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -3174,8 +3281,638 @@
           "username": "321sport"
         }
       ],
-      "guest_count": 372,
-      "ticket_count": 372,
+      "guest_count": 397,
+      "ticket_count": 397,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-pFG4Ks7Gbrun8yz",
+      "event": {
+        "api_id": "evt-pFG4Ks7Gbrun8yz",
+        "calendar_api_id": "cal-c8iLA9ZwSDnAZJN",
+        "end_at": "2026-12-12T16:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Accelerating High-Performance Networking with GPUs (DPDK + CUDA) | Open Source Workshops",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/zi/5a80aa68-2004-42e5-a2a0-5e4d353ea5fb.png",
+        "start_at": "2026-12-12T08:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "17riwtfv",
+        "user_api_id": "usr-ZDCYJViC9u2ED3I",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Faculty of Automatic Control and Computer Science",
+          "country": "Romania",
+          "place_id": "ChIJo_fNr-sBskARd1Js1ztR--o",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Facultatea de Automatică și Calculatoare",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 6",
+              "full_address": "Facultatea de Automatică și Calculatoare, Corp EG, Splaiul Independenței 313, București, România",
+              "region_short": "București",
+              "short_address": "Corp EG, Splaiul Independenței 313, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Bucureşti Sectorul 6",
+          "country_code": "RO",
+          "full_address": "Faculty of Automatic Control and Computer Science, Corp EG, Splaiul Independenței 313, București, Romania",
+          "region_short": "București",
+          "short_address": "Corp EG, Splaiul Independenței 313, București",
+          "place_coordinate": {
+            "latitude": 44.4357318,
+            "longitude": 26.0477028
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.0477028,
+          "latitude": 44.4357318
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-c8iLA9ZwSDnAZJN",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Events from the ROSEdu community",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "ROSEdu",
+        "personal_user_api_id": null,
+        "slug": "rosedu",
+        "start_date": null,
+        "website": "https://www.rosedu.org/",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2026-12-12T08:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-ZDCYJViC9u2ED3I",
+          "name": "Răzvan Deaconescu",
+          "username": "razvandeax"
+        },
+        {
+          "api_id": "usr-rds2spLdMcXM7JO",
+          "name": null,
+          "username": null
+        }
+      ],
+      "guest_count": 4,
+      "ticket_count": 4,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-fqBfvbkyZPNrzzD",
+      "event": {
+        "api_id": "evt-fqBfvbkyZPNrzzD",
+        "calendar_api_id": "cal-c8iLA9ZwSDnAZJN",
+        "end_at": "2026-12-12T16:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "GlucoWatch Suite: On-Device ML for Glucose and Vitals (GlucoseDAO) | Open Source Workshops",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/ct/0155fce4-e3eb-4232-9b47-5844bf52a76d.png",
+        "start_at": "2026-12-12T08:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "9nzevnfp",
+        "user_api_id": "usr-ZDCYJViC9u2ED3I",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Faculty of Automatic Control and Computer Science",
+          "country": "Romania",
+          "place_id": "ChIJo_fNr-sBskARd1Js1ztR--o",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Facultatea de Automatică și Calculatoare",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 6",
+              "full_address": "Facultatea de Automatică și Calculatoare, Corp EG, Splaiul Independenței 313, București, România",
+              "region_short": "București",
+              "short_address": "Corp EG, Splaiul Independenței 313, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Bucureşti Sectorul 6",
+          "country_code": "RO",
+          "full_address": "Faculty of Automatic Control and Computer Science, Corp EG, Splaiul Independenței 313, București, Romania",
+          "region_short": "București",
+          "short_address": "Corp EG, Splaiul Independenței 313, București",
+          "place_coordinate": {
+            "latitude": 44.4357318,
+            "longitude": 26.0477028
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.0477028,
+          "latitude": 44.4357318
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-c8iLA9ZwSDnAZJN",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Events from the ROSEdu community",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "ROSEdu",
+        "personal_user_api_id": null,
+        "slug": "rosedu",
+        "start_date": null,
+        "website": "https://www.rosedu.org/",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2026-12-12T08:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-ZDCYJViC9u2ED3I",
+          "name": "Răzvan Deaconescu",
+          "username": "razvandeax"
+        },
+        {
+          "api_id": "usr-1Ciqpec6AuCH8G1",
+          "name": "Anton Kulaga",
+          "username": "antonkulaga"
+        },
+        {
+          "api_id": "usr-BGfP5oGZonrypcA",
+          "name": "Livia Zaharia",
+          "username": null
+        }
+      ],
+      "guest_count": 5,
+      "ticket_count": 5,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-vUBIFCMS8QG6JVq",
+      "event": {
+        "api_id": "evt-vUBIFCMS8QG6JVq",
+        "calendar_api_id": "cal-c8iLA9ZwSDnAZJN",
+        "end_at": "2026-12-12T16:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Hacktor Watch: Build Apps for an Open-Hardware Smartwatch with Zephyr | Open Source Workshops",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/vb/2afe2917-2734-4851-8f33-683abdf65ef2.png",
+        "start_at": "2026-12-12T08:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "3jg8to86",
+        "user_api_id": "usr-ZDCYJViC9u2ED3I",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Faculty of Automatic Control and Computer Science",
+          "country": "Romania",
+          "place_id": "ChIJo_fNr-sBskARd1Js1ztR--o",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Facultatea de Automatică și Calculatoare",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 6",
+              "full_address": "Facultatea de Automatică și Calculatoare, Corp EG, Splaiul Independenței 313, București, România",
+              "region_short": "București",
+              "short_address": "Corp EG, Splaiul Independenței 313, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Bucureşti Sectorul 6",
+          "country_code": "RO",
+          "full_address": "Faculty of Automatic Control and Computer Science, Corp EG, Splaiul Independenței 313, București, Romania",
+          "region_short": "București",
+          "short_address": "Corp EG, Splaiul Independenței 313, București",
+          "place_coordinate": {
+            "latitude": 44.4357318,
+            "longitude": 26.0477028
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.0477028,
+          "latitude": 44.4357318
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-c8iLA9ZwSDnAZJN",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Events from the ROSEdu community",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "ROSEdu",
+        "personal_user_api_id": null,
+        "slug": "rosedu",
+        "start_date": null,
+        "website": "https://www.rosedu.org/",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2026-12-12T08:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-ZDCYJViC9u2ED3I",
+          "name": "Răzvan Deaconescu",
+          "username": "razvandeax"
+        },
+        {
+          "api_id": "usr-w4vOAEfk2Bm8tyZ",
+          "name": null,
+          "username": null
+        }
+      ],
+      "guest_count": 18,
+      "ticket_count": 18,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-ndBnJsayPxwY2Cj",
+      "event": {
+        "api_id": "evt-ndBnJsayPxwY2Cj",
+        "calendar_api_id": "cal-c8iLA9ZwSDnAZJN",
+        "end_at": "2026-12-12T16:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Surogate: AgentOps Platform | Open Source Workshops",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/7s/636b4450-d77f-410f-8d5e-6e4228a55e56.png",
+        "start_at": "2026-12-12T08:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "66hopv5r",
+        "user_api_id": "usr-ZDCYJViC9u2ED3I",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Faculty of Automatic Control and Computer Science",
+          "country": "Romania",
+          "place_id": "ChIJo_fNr-sBskARd1Js1ztR--o",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Facultatea de Automatică și Calculatoare",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 6",
+              "full_address": "Facultatea de Automatică și Calculatoare, Corp EG, Splaiul Independenței 313, București, România",
+              "region_short": "București",
+              "short_address": "Corp EG, Splaiul Independenței 313, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Bucureşti Sectorul 6",
+          "country_code": "RO",
+          "full_address": "Faculty of Automatic Control and Computer Science, Corp EG, Splaiul Independenței 313, București, Romania",
+          "region_short": "București",
+          "short_address": "Corp EG, Splaiul Independenței 313, București",
+          "place_coordinate": {
+            "latitude": 44.4357318,
+            "longitude": 26.0477028
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.0477028,
+          "latitude": 44.4357318
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-c8iLA9ZwSDnAZJN",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Events from the ROSEdu community",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "ROSEdu",
+        "personal_user_api_id": null,
+        "slug": "rosedu",
+        "start_date": null,
+        "website": "https://www.rosedu.org/",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2026-12-12T08:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-ZDCYJViC9u2ED3I",
+          "name": "Răzvan Deaconescu",
+          "username": "razvandeax"
+        },
+        {
+          "api_id": "usr-nMN2EKTyP1GKtvM",
+          "name": "George Zaharia",
+          "username": null
+        }
+      ],
+      "guest_count": 3,
+      "ticket_count": 3,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-vbeMEm0rAZYxVRy",
+      "event": {
+        "api_id": "evt-vbeMEm0rAZYxVRy",
+        "calendar_api_id": "cal-c8iLA9ZwSDnAZJN",
+        "end_at": "2026-12-12T16:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Zephyr RTOS: Embedded Development with NXP | Open Source Workshops",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/af/1334f3b7-6eb6-434e-a25e-a0e99a76a4e3.png",
+        "start_at": "2026-12-12T08:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "qm89dcms",
+        "user_api_id": "usr-ZDCYJViC9u2ED3I",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Faculty of Automatic Control and Computer Science",
+          "country": "Romania",
+          "place_id": "ChIJo_fNr-sBskARd1Js1ztR--o",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Facultatea de Automatică și Calculatoare",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 6",
+              "full_address": "Facultatea de Automatică și Calculatoare, Corp EG, Splaiul Independenței 313, București, România",
+              "region_short": "București",
+              "short_address": "Corp EG, Splaiul Independenței 313, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Bucureşti Sectorul 6",
+          "country_code": "RO",
+          "full_address": "Faculty of Automatic Control and Computer Science, Corp EG, Splaiul Independenței 313, București, Romania",
+          "region_short": "București",
+          "short_address": "Corp EG, Splaiul Independenței 313, București",
+          "place_coordinate": {
+            "latitude": 44.4357318,
+            "longitude": 26.0477028
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.0477028,
+          "latitude": 44.4357318
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-c8iLA9ZwSDnAZJN",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Events from the ROSEdu community",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "ROSEdu",
+        "personal_user_api_id": null,
+        "slug": "rosedu",
+        "start_date": null,
+        "website": "https://www.rosedu.org/",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2026-12-12T08:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-ZDCYJViC9u2ED3I",
+          "name": "Răzvan Deaconescu",
+          "username": "razvandeax"
+        },
+        {
+          "api_id": "usr-BisVkDRkgCFXnVr",
+          "name": null,
+          "username": null
+        },
+        {
+          "api_id": "usr-otWbgKB10lTX00Y",
+          "name": "Iuliana Prodan",
+          "username": null
+        }
+      ],
+      "guest_count": 10,
+      "ticket_count": 10,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -3888,8 +4625,8 @@
           "username": null
         }
       ],
-      "guest_count": 36,
-      "ticket_count": 36,
+      "guest_count": 39,
+      "ticket_count": 39,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -4018,6 +4755,130 @@
       ],
       "guest_count": 10,
       "ticket_count": 10,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-a0lUmqEFsrz2Ygj",
+      "event": {
+        "api_id": "evt-a0lUmqEFsrz2Ygj",
+        "calendar_api_id": "cal-HNsO9KsEeIGRyiT",
+        "end_at": "2026-12-15T21:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Formidable Christmas",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/fy/4f1e18d6-6c09-4060-be12-08d0405b8c95.png",
+        "start_at": "2026-12-15T16:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "vloftql5",
+        "user_api_id": "usr-CyJ22EBRtbhk58N",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "2",
+          "address": "HEAVY YARD",
+          "country": "Romania",
+          "place_id": "ChIJKftu-vj5sUARMhVY9mbce6k",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "2",
+              "address": "HEAVY YARD",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Sectorul 2",
+              "full_address": "HEAVY YARD, Strada Vasile Lascăr 38, 020502 București, România",
+              "region_short": "2",
+              "short_address": "Strada Vasile Lascăr 38, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Sectorul 2",
+          "country_code": "RO",
+          "full_address": "HEAVY YARD, Strada Vasile Lascăr 38, 020502 București, Romania",
+          "region_short": "2",
+          "short_address": "Strada Vasile Lascăr 38, București",
+          "place_coordinate": {
+            "latitude": 44.439496999999996,
+            "longitude": 26.1084192
+          },
+          "apple_maps_place_id": "IAA8ADA6F819F2EA8",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1084192,
+          "latitude": 44.439496999999996
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-HNsO9KsEeIGRyiT",
+        "coordinate": {
+          "longitude": 26.102538,
+          "latitude": 44.426767
+        },
+        "description_short": "Formidable Builders is a community built by and for people who aspire to do extraordinary things. Progress starts with work. Permission comes later.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Formidable Builders",
+        "personal_user_api_id": null,
+        "slug": "formidablebuilders",
+        "start_date": null,
+        "website": "https://formidable.builders",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2026-12-15T16:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-CyJ22EBRtbhk58N",
+          "name": "Gabriel Moncha",
+          "username": "gabimoncha"
+        },
+        {
+          "api_id": "usr-rnMr8FJ5rbbbgwM",
+          "name": "Alex Constantin",
+          "username": "le_alecs"
+        }
+      ],
+      "guest_count": 32,
+      "ticket_count": 32,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -6520,8 +7381,8 @@
           "username": null
         }
       ],
-      "guest_count": 4,
-      "ticket_count": 4,
+      "guest_count": 7,
+      "ticket_count": 7,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -6627,8 +7488,8 @@
           "username": null
         }
       ],
-      "guest_count": 1,
-      "ticket_count": 1,
+      "guest_count": 5,
+      "ticket_count": 5,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -6715,8 +7576,8 @@
           "username": null
         }
       ],
-      "guest_count": 6,
-      "ticket_count": 6,
+      "guest_count": 14,
+      "ticket_count": 14,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -6868,6 +7729,113 @@
       "tags": []
     },
     {
+      "api_id": "calev-GFHFmv4vYdAh2FI",
+      "event": {
+        "api_id": "evt-ylx1qsmYpcWwOTH",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-06T09:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de duminică Craiova",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/45/9715aeae-b077-4c89-acd1-062955df32cc.png",
+        "start_at": "2026-12-06T08:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "s07w9vef",
+        "user_api_id": "usr-k3FGko4fTI60c3z",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Craiova",
+          "type": "google",
+          "region": "Județul Dolj",
+          "address": "Bust of Nicolae P. Romanescu",
+          "country": "Romania",
+          "place_id": "ChIJfRBeiLfXUkcRmm82ABkw1pQ",
+          "localized": {
+            "ro": {
+              "city": "Craiova",
+              "region": "Județul Dolj",
+              "address": "Bustul lui Nicolae P. Romanescu",
+              "country": "România",
+              "city_state": "Craiova, Județul Dolj",
+              "sublocality": null,
+              "full_address": "Bustul lui Nicolae P. Romanescu, Calea Unirii, Craiova, România",
+              "short_address": "Calea Unirii, Craiova"
+            }
+          },
+          "city_state": "Craiova, Județul Dolj",
+          "description": "",
+          "sublocality": null,
+          "country_code": "RO",
+          "full_address": "Bust of Nicolae P. Romanescu, Calea Unirii, Craiova, Romania",
+          "short_address": "Calea Unirii, Craiova",
+          "place_coordinate": null,
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 23.7997166,
+          "latitude": 44.301701699999995
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de duminică",
+        "personal_user_api_id": null,
+        "slug": "turadeduminica",
+        "start_date": null,
+        "website": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-06T08:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-k3FGko4fTI60c3z",
+          "name": "Alex Ștefănescu",
+          "username": null
+        },
+        {
+          "api_id": "usr-yomhnvpt5g17mhz",
+          "name": "Emily Merdus",
+          "username": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null,
+      "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+      "is_manager": true,
+      "platform": "luma",
+      "status": "approved",
+      "tags": []
+    },
+    {
       "api_id": "calev-VVMW04CG69g6Zyd",
       "event": {
         "api_id": "evt-wqBPGBgiJBHobIF",
@@ -6942,8 +7910,8 @@
           "username": null
         }
       ],
-      "guest_count": 1,
-      "ticket_count": 1,
+      "guest_count": 2,
+      "ticket_count": 2,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -7109,8 +8077,8 @@
           "username": null
         }
       ],
-      "guest_count": 0,
-      "ticket_count": 0,
+      "guest_count": 2,
+      "ticket_count": 2,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -7371,6 +8339,113 @@
         {
           "api_id": "usr-tHTib8qSA0I5UKX",
           "name": "Lili Luchian",
+          "username": null
+        },
+        {
+          "api_id": "usr-yomhnvpt5g17mhz",
+          "name": "Emily Merdus",
+          "username": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null,
+      "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+      "is_manager": true,
+      "platform": "luma",
+      "status": "approved",
+      "tags": []
+    },
+    {
+      "api_id": "calev-xODuaYeavwsnW6C",
+      "event": {
+        "api_id": "evt-51yUXFVbBLMpLpO",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-13T09:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de duminică Craiova",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/0v/5e6b476d-f2f7-44ce-9cbb-690bf641d7f8.png",
+        "start_at": "2026-12-13T08:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "jzpjb4ml",
+        "user_api_id": "usr-k3FGko4fTI60c3z",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Craiova",
+          "type": "google",
+          "region": "Județul Dolj",
+          "address": "Bust of Nicolae P. Romanescu",
+          "country": "Romania",
+          "place_id": "ChIJfRBeiLfXUkcRmm82ABkw1pQ",
+          "localized": {
+            "ro": {
+              "city": "Craiova",
+              "region": "Județul Dolj",
+              "address": "Bustul lui Nicolae P. Romanescu",
+              "country": "România",
+              "city_state": "Craiova, Județul Dolj",
+              "sublocality": null,
+              "full_address": "Bustul lui Nicolae P. Romanescu, Calea Unirii, Craiova, România",
+              "short_address": "Calea Unirii, Craiova"
+            }
+          },
+          "city_state": "Craiova, Județul Dolj",
+          "description": "",
+          "sublocality": null,
+          "country_code": "RO",
+          "full_address": "Bust of Nicolae P. Romanescu, Calea Unirii, Craiova, Romania",
+          "short_address": "Calea Unirii, Craiova",
+          "place_coordinate": null,
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 23.7997166,
+          "latitude": 44.301701699999995
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de duminică",
+        "personal_user_api_id": null,
+        "slug": "turadeduminica",
+        "start_date": null,
+        "website": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-13T08:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-k3FGko4fTI60c3z",
+          "name": "Alex Ștefănescu",
           "username": null
         },
         {
@@ -8104,6 +9179,113 @@
       "tags": []
     },
     {
+      "api_id": "calev-jAiFtxj1pV0T3Qj",
+      "event": {
+        "api_id": "evt-AYn5uoMmiXgOFWE",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-20T09:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de duminică Craiova",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/74/bdef4291-05a7-48a7-b1a1-6d7b972e0de8.png",
+        "start_at": "2026-12-20T08:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "s5g5xrvd",
+        "user_api_id": "usr-k3FGko4fTI60c3z",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Craiova",
+          "type": "google",
+          "region": "Județul Dolj",
+          "address": "Bust of Nicolae P. Romanescu",
+          "country": "Romania",
+          "place_id": "ChIJfRBeiLfXUkcRmm82ABkw1pQ",
+          "localized": {
+            "ro": {
+              "city": "Craiova",
+              "region": "Județul Dolj",
+              "address": "Bustul lui Nicolae P. Romanescu",
+              "country": "România",
+              "city_state": "Craiova, Județul Dolj",
+              "sublocality": null,
+              "full_address": "Bustul lui Nicolae P. Romanescu, Calea Unirii, Craiova, România",
+              "short_address": "Calea Unirii, Craiova"
+            }
+          },
+          "city_state": "Craiova, Județul Dolj",
+          "description": "",
+          "sublocality": null,
+          "country_code": "RO",
+          "full_address": "Bust of Nicolae P. Romanescu, Calea Unirii, Craiova, Romania",
+          "short_address": "Calea Unirii, Craiova",
+          "place_coordinate": null,
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 23.7997166,
+          "latitude": 44.301701699999995
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de duminică",
+        "personal_user_api_id": null,
+        "slug": "turadeduminica",
+        "start_date": null,
+        "website": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-20T08:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-k3FGko4fTI60c3z",
+          "name": "Alex Ștefănescu",
+          "username": null
+        },
+        {
+          "api_id": "usr-yomhnvpt5g17mhz",
+          "name": "Emily Merdus",
+          "username": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null,
+      "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+      "is_manager": true,
+      "platform": "luma",
+      "status": "approved",
+      "tags": []
+    },
+    {
       "api_id": "calev-ZIjXFaOjBE6xZuW",
       "event": {
         "api_id": "evt-C0zRIjaVbZ8K8JH",
@@ -8560,6 +9742,113 @@
       "tags": []
     },
     {
+      "api_id": "calev-djDGD2vgaKdwhAt",
+      "event": {
+        "api_id": "evt-FIQ19jVhq1DY0rl",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-27T09:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de duminică Craiova",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/xu/a1ccdc7d-a8b1-41c6-8762-d5a744a78d9d.png",
+        "start_at": "2026-12-27T08:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "ze8mft5q",
+        "user_api_id": "usr-k3FGko4fTI60c3z",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Craiova",
+          "type": "google",
+          "region": "Județul Dolj",
+          "address": "Bust of Nicolae P. Romanescu",
+          "country": "Romania",
+          "place_id": "ChIJfRBeiLfXUkcRmm82ABkw1pQ",
+          "localized": {
+            "ro": {
+              "city": "Craiova",
+              "region": "Județul Dolj",
+              "address": "Bustul lui Nicolae P. Romanescu",
+              "country": "România",
+              "city_state": "Craiova, Județul Dolj",
+              "sublocality": null,
+              "full_address": "Bustul lui Nicolae P. Romanescu, Calea Unirii, Craiova, România",
+              "short_address": "Calea Unirii, Craiova"
+            }
+          },
+          "city_state": "Craiova, Județul Dolj",
+          "description": "",
+          "sublocality": null,
+          "country_code": "RO",
+          "full_address": "Bust of Nicolae P. Romanescu, Calea Unirii, Craiova, Romania",
+          "short_address": "Calea Unirii, Craiova",
+          "place_coordinate": null,
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 23.7997166,
+          "latitude": 44.301701699999995
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de duminică",
+        "personal_user_api_id": null,
+        "slug": "turadeduminica",
+        "start_date": null,
+        "website": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-27T08:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-k3FGko4fTI60c3z",
+          "name": "Alex Ștefănescu",
+          "username": null
+        },
+        {
+          "api_id": "usr-yomhnvpt5g17mhz",
+          "name": "Emily Merdus",
+          "username": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null,
+      "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+      "is_manager": true,
+      "platform": "luma",
+      "status": "approved",
+      "tags": []
+    },
+    {
       "api_id": "calev-poN00WeV3TLFFF9",
       "event": {
         "api_id": "evt-gUtRvBLTUT7QiGg",
@@ -8830,807 +10119,5 @@
       "tags": []
     }
   ],
-  "calendar:CafeauaDeSambata": [
-    {
-      "api_id": "calev-JoCMmO1cEcgYnBs",
-      "event": {
-        "api_id": "evt-TFDjDn8IPWVFei9",
-        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-        "end_at": "2026-12-05T14:30:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Cafeaua De Sâmbăta #9 | Brasov",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/ne/4f2cf7a7-5e31-4e76-bd7a-8a3a08b81785.png",
-        "start_at": "2026-12-05T11:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "iqfytewh",
-        "user_api_id": "usr-qvDXAFqTEFvT4tG",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "Brașov",
-          "type": "google",
-          "region": "Județul Brașov",
-          "address": "Purpur Coffee",
-          "country": "Romania",
-          "place_id": "ChIJqYuBs_lbs0ARSZJELd4v3y4",
-          "localized": {
-            "ro": {
-              "city": "Brașov",
-              "region": "Județul Brașov",
-              "address": "Purpur Coffee",
-              "country": "România",
-              "city_state": "Brașov, România",
-              "sublocality": "Centrul Nou",
-              "full_address": "Purpur Coffee, Bulevardul 15 Noiembrie 25, 500096 Brașov, România",
-              "region_short": "BV",
-              "short_address": "Bulevardul 15 Noiembrie 25, Brașov"
-            }
-          },
-          "city_state": "Brașov, Romania",
-          "description": "",
-          "sublocality": "Centrul Nou",
-          "country_code": "RO",
-          "full_address": "Purpur Coffee, Bulevardul 15 Noiembrie 25, 500096 Brașov, Romania",
-          "region_short": "BV",
-          "short_address": "Bulevardul 15 Noiembrie 25, Brașov",
-          "place_coordinate": {
-            "latitude": 45.647468499999995,
-            "longitude": 25.6022119
-          },
-          "apple_maps_place_id": "I3AFE3200861AD780",
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 25.6022119,
-          "latitude": 45.647468499999995
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-EoV2Bj45CjQhWF3",
-        "coordinate": {
-          "longitude": 26.1025384,
-          "latitude": 44.426767399999996
-        },
-        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
-        "end_date": null,
-        "is_verified": false,
-        "location": {
-          "city": "Bucharest",
-          "region": null,
-          "country": "Romania",
-          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
-          "timezone": "Europe/Bucharest",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": null,
-              "country": "România"
-            }
-          },
-          "country_code": "RO"
-        },
-        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
-        "personal_user_api_id": null,
-        "slug": "CafeauaDeSambata",
-        "start_date": null,
-        "website": "https://cafeauadesambata.ro",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": "Europe/Bucharest"
-      },
-      "start_at": "2026-12-05T11:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-qvDXAFqTEFvT4tG",
-          "name": "Ionut Alexandru Stanciu",
-          "username": "alexstanciu"
-        },
-        {
-          "api_id": "usr-d5LUqEPbebpVMpL",
-          "name": "Teodora Pamfile",
-          "username": "teodorapamfile"
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "is_sold_out": false,
-        "require_approval": false
-      },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null,
-      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-      "is_manager": true,
-      "platform": "luma",
-      "status": "approved",
-      "tags": []
-    },
-    {
-      "api_id": "calev-3aAAemZeioNCNJE",
-      "event": {
-        "api_id": "evt-ktmgb8x0aQKYImx",
-        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-        "end_at": "2026-12-05T15:30:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Cafeaua De Sâmbăta #34 | București + Secret Santa (ne dam cadou o carte random)",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/io/4c1c6d9b-90b7-4efa-9c5b-c0501ecef7b5.png",
-        "start_at": "2026-12-05T12:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "8toofys5",
-        "user_api_id": "usr-qvDXAFqTEFvT4tG",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "București",
-          "type": "google",
-          "region": "București",
-          "address": "A46 - Venue for bubbles & more",
-          "country": "Romania",
-          "place_id": "ChIJi2FhAVIDskARP1FC4KSiPbo",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": "București",
-              "address": "A46 - Venue for bubbles & more",
-              "country": "România",
-              "city_state": "București, România",
-              "sublocality": "Dorobanți",
-              "full_address": "A46 - Venue for bubbles & more, Aleea Alexandru 46, 011822 București, România",
-              "region_short": "București",
-              "short_address": "Aleea Alexandru 46, București"
-            }
-          },
-          "city_state": "București, Romania",
-          "description": "",
-          "sublocality": "Dorobanți",
-          "country_code": "RO",
-          "full_address": "A46 - Venue for bubbles & more, Aleea Alexandru 46, 011822 București, Romania",
-          "region_short": "București",
-          "short_address": "Aleea Alexandru 46, București",
-          "place_coordinate": {
-            "latitude": 44.4589468,
-            "longitude": 26.0868082
-          },
-          "apple_maps_place_id": "I39D754301F84FBFB",
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 26.0868082,
-          "latitude": 44.4589468
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-EoV2Bj45CjQhWF3",
-        "coordinate": {
-          "longitude": 26.1025384,
-          "latitude": 44.426767399999996
-        },
-        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
-        "end_date": null,
-        "is_verified": false,
-        "location": {
-          "city": "Bucharest",
-          "region": null,
-          "country": "Romania",
-          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
-          "timezone": "Europe/Bucharest",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": null,
-              "country": "România"
-            }
-          },
-          "country_code": "RO"
-        },
-        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
-        "personal_user_api_id": null,
-        "slug": "CafeauaDeSambata",
-        "start_date": null,
-        "website": "https://cafeauadesambata.ro",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": "Europe/Bucharest"
-      },
-      "start_at": "2026-12-05T12:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-qvDXAFqTEFvT4tG",
-          "name": "Ionut Alexandru Stanciu",
-          "username": "alexstanciu"
-        },
-        {
-          "api_id": "usr-dGeFgt7aJlXHHeB",
-          "name": "Alina Canura - Anghel",
-          "username": "alinaxanghel"
-        },
-        {
-          "api_id": "usr-w0OAEd8IDXZJblV",
-          "name": "Valentin Vlad",
-          "username": null
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "is_sold_out": false,
-        "require_approval": false
-      },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null,
-      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-      "is_manager": true,
-      "platform": "luma",
-      "status": "approved",
-      "tags": []
-    },
-    {
-      "api_id": "calev-7382btVYRbIfGJk",
-      "event": {
-        "api_id": "evt-ts3M2YfdWn8LN2S",
-        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-        "end_at": "2026-12-05T15:30:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Cafeaua De Sâmbăta #6 | Timisoara",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/yw/eb646dc6-0965-4902-b13d-94e89745d2e1.png",
-        "start_at": "2026-12-05T12:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "lae47yxp",
-        "user_api_id": "usr-qvDXAFqTEFvT4tG",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "Timișoara",
-          "type": "google",
-          "region": "Județul Timiș",
-          "address": "Street Coffee Roasters",
-          "country": "Romania",
-          "place_id": "ChIJhaUAYwBnRUcRJT1NnIicR7c",
-          "localized": {
-            "ro": {
-              "city": "Timișoara",
-              "region": "Județul Timiș",
-              "address": "Street Coffee Roasters",
-              "country": "România",
-              "city_state": "Timișoara, România",
-              "sublocality": "Bastion",
-              "full_address": "Street Coffee Roasters, Bulevardul Take Ionescu 46, Timișoara, România",
-              "region_short": "TM",
-              "short_address": "Bulevardul Take Ionescu 46, Timișoara"
-            },
-            "en-GB": {
-              "city": "Timișoara",
-              "region": "Județul Timiș",
-              "address": "Street Coffee Roasters",
-              "country": "Romania",
-              "city_state": "Timișoara, Romania",
-              "sublocality": "Bastion",
-              "full_address": "Street Coffee Roasters, Bulevardul Take Ionescu 46, Timișoara, Romania",
-              "region_short": "TM",
-              "short_address": "Bulevardul Take Ionescu 46, Timișoara"
-            },
-            "en": {
-              "full_address": "Street Coffee Roasters, Bulevardul Take Ionescu 46, Timișoara, Romania",
-              "short_address": "Bulevardul Take Ionescu 46, Timișoara",
-              "address": "Street Coffee Roasters",
-              "sublocality": "Bastion",
-              "city": "Timișoara",
-              "region": "Județul Timiș",
-              "country": "Romania",
-              "city_state": "Timișoara, Romania",
-              "region_short": "TM"
-            }
-          },
-          "city_state": "Timișoara, Romania",
-          "description": "",
-          "sublocality": "Bastion",
-          "country_code": "RO",
-          "full_address": "Street Coffee Roasters, Bulevardul Take Ionescu 46, Timișoara, Romania",
-          "region_short": "TM",
-          "short_address": "Bulevardul Take Ionescu 46, Timișoara",
-          "place_coordinate": {
-            "latitude": 45.760312299999995,
-            "longitude": 21.242977
-          },
-          "apple_maps_place_id": null,
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 21.242977,
-          "latitude": 45.760312299999995
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-EoV2Bj45CjQhWF3",
-        "coordinate": {
-          "longitude": 26.1025384,
-          "latitude": 44.426767399999996
-        },
-        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
-        "end_date": null,
-        "is_verified": false,
-        "location": {
-          "city": "Bucharest",
-          "region": null,
-          "country": "Romania",
-          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
-          "timezone": "Europe/Bucharest",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": null,
-              "country": "România"
-            }
-          },
-          "country_code": "RO"
-        },
-        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
-        "personal_user_api_id": null,
-        "slug": "CafeauaDeSambata",
-        "start_date": null,
-        "website": "https://cafeauadesambata.ro",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": "Europe/Bucharest"
-      },
-      "start_at": "2026-12-05T12:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-qvDXAFqTEFvT4tG",
-          "name": "Ionut Alexandru Stanciu",
-          "username": "alexstanciu"
-        },
-        {
-          "api_id": "usr-8q6zWvyob6XcrAT",
-          "name": "Andreea Miclaus",
-          "username": null
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "is_sold_out": false,
-        "require_approval": false
-      },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null,
-      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-      "is_manager": true,
-      "platform": "luma",
-      "status": "approved",
-      "tags": []
-    },
-    {
-      "api_id": "calev-OPyXP5g3Nl6IBQQ",
-      "event": {
-        "api_id": "evt-ban8ItV7AeVAGub",
-        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-        "end_at": "2026-12-05T15:30:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Cafeaua De Sâmbăta #4 | Cluj",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/0f/87340a72-ef97-4450-a3c8-0cba26ecaf0c.png",
-        "start_at": "2026-12-05T12:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "mlk5h0ue",
-        "user_api_id": "usr-qvDXAFqTEFvT4tG",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "Cluj-Napoca",
-          "type": "google",
-          "region": "Județul Cluj",
-          "address": "Picaro Restaurant Spaniol ,Cluj-Napoca",
-          "country": "Romania",
-          "place_id": "ChIJRfmwlmsNSUcRx9keX4Sig4U",
-          "localized": {
-            "ro": {
-              "city": "Cluj-Napoca",
-              "region": "Județul Cluj",
-              "address": "Picaro Restaurant Spaniol ,Cluj-Napoca",
-              "country": "România",
-              "city_state": "Cluj-Napoca, România",
-              "sublocality": "Centru",
-              "full_address": "Picaro Restaurant Spaniol ,Cluj-Napoca, Calea Dorobanților 7, 400394 Cluj-Napoca, România",
-              "region_short": "CJ",
-              "short_address": "Calea Dorobanților 7, Cluj-Napoca"
-            }
-          },
-          "city_state": "Cluj-Napoca, Romania",
-          "description": "",
-          "sublocality": "Old Town",
-          "country_code": "RO",
-          "full_address": "Picaro Restaurant Spaniol ,Cluj-Napoca, Calea Dorobanților 7, 400394 Cluj-Napoca, Romania",
-          "region_short": "CJ",
-          "short_address": "Calea Dorobanților 7, Cluj-Napoca",
-          "place_coordinate": {
-            "latitude": 46.7714918,
-            "longitude": 23.5995596
-          },
-          "apple_maps_place_id": null,
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 23.5995596,
-          "latitude": 46.7714918
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-EoV2Bj45CjQhWF3",
-        "coordinate": {
-          "longitude": 26.1025384,
-          "latitude": 44.426767399999996
-        },
-        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
-        "end_date": null,
-        "is_verified": false,
-        "location": {
-          "city": "Bucharest",
-          "region": null,
-          "country": "Romania",
-          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
-          "timezone": "Europe/Bucharest",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": null,
-              "country": "România"
-            }
-          },
-          "country_code": "RO"
-        },
-        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
-        "personal_user_api_id": null,
-        "slug": "CafeauaDeSambata",
-        "start_date": null,
-        "website": "https://cafeauadesambata.ro",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": "Europe/Bucharest"
-      },
-      "start_at": "2026-12-05T12:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-qvDXAFqTEFvT4tG",
-          "name": "Ionut Alexandru Stanciu",
-          "username": "alexstanciu"
-        },
-        {
-          "api_id": "usr-FUN738nSMGBA2ro",
-          "name": "Geovana Babas",
-          "username": null
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "is_sold_out": false,
-        "require_approval": false
-      },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null,
-      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-      "is_manager": true,
-      "platform": "luma",
-      "status": "approved",
-      "tags": []
-    },
-    {
-      "api_id": "calev-TOpTWueygx7EdZt",
-      "event": {
-        "api_id": "evt-0BaKqG6Qt1xL3xA",
-        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-        "end_at": "2026-12-05T15:30:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Cafeaua De Sâmbăta #10 | Iasi",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/sm/301dc1fe-6b62-4554-8e5e-0da3724af572.png",
-        "start_at": "2026-12-05T12:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "nz0h0rsu",
-        "user_api_id": "usr-qvDXAFqTEFvT4tG",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "Iași",
-          "type": "google",
-          "region": "Județul Iași",
-          "address": "Kiss Coffee 2 Go",
-          "country": "Romania",
-          "place_id": "ChIJU5zspXL7ykARCEJumZ8oEaU",
-          "localized": {
-            "ro": {
-              "city": "Iași",
-              "region": "Județul Iași",
-              "address": "Kiss Coffee Unirii",
-              "country": "România",
-              "city_state": "Iași, România",
-              "sublocality": "Centru",
-              "full_address": "Kiss Coffee Unirii, Strada Cuza Vodă 1, 700123 Iași, România",
-              "region_short": "IS",
-              "short_address": "Strada Cuza Vodă 1, Iași"
-            }
-          },
-          "city_state": "Iași, Romania",
-          "description": "Ne vedem la etaj :)",
-          "sublocality": "Centru",
-          "country_code": "RO",
-          "full_address": "Kiss Coffee 2 Go, Strada Cuza Vodă 1, 700123 Iași, Romania",
-          "region_short": "IS",
-          "short_address": "Strada Cuza Vodă 1, Iași",
-          "place_coordinate": {
-            "latitude": 47.1656365,
-            "longitude": 27.5814584
-          },
-          "apple_maps_place_id": "I5AC4DA59B05E3A02",
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 27.5814584,
-          "latitude": 47.1656365
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-EoV2Bj45CjQhWF3",
-        "coordinate": {
-          "longitude": 26.1025384,
-          "latitude": 44.426767399999996
-        },
-        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
-        "end_date": null,
-        "is_verified": false,
-        "location": {
-          "city": "Bucharest",
-          "region": null,
-          "country": "Romania",
-          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
-          "timezone": "Europe/Bucharest",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": null,
-              "country": "România"
-            }
-          },
-          "country_code": "RO"
-        },
-        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
-        "personal_user_api_id": null,
-        "slug": "CafeauaDeSambata",
-        "start_date": null,
-        "website": "https://cafeauadesambata.ro",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": "Europe/Bucharest"
-      },
-      "start_at": "2026-12-05T12:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-qvDXAFqTEFvT4tG",
-          "name": "Ionut Alexandru Stanciu",
-          "username": "alexstanciu"
-        },
-        {
-          "api_id": "usr-bftGtgsfHDxZjFW",
-          "name": "Antonio Ionescu",
-          "username": null
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "is_sold_out": false,
-        "require_approval": false
-      },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null,
-      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-      "is_manager": true,
-      "platform": "luma",
-      "status": "approved",
-      "tags": []
-    },
-    {
-      "api_id": "calev-ZoRhGHTjddlkSpS",
-      "event": {
-        "api_id": "evt-8RaKQOcNiiPQ1VD",
-        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-        "end_at": "2026-12-05T14:00:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Cafeaua De Sâmbăta #1 | Sibiu",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/wz/d48faad0-4808-4ffe-bd33-00cb699a63da.png",
-        "start_at": "2026-12-05T12:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "7p5h5cjy",
-        "user_api_id": "usr-qvDXAFqTEFvT4tG",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "Sibiu",
-          "type": "google",
-          "region": "Județul Sibiu",
-          "address": "Anima Cafe",
-          "country": "Romania",
-          "place_id": "ChIJrTJ7AQBnTEcRoB-7179kljU",
-          "localized": {
-            "ro": {
-              "city": "Sibiu",
-              "region": "Județul Sibiu",
-              "address": "Anima Cafe",
-              "country": "România",
-              "city_state": "Sibiu, România",
-              "sublocality": "Orașul de Jos",
-              "full_address": "Anima Cafe, Strada Ocnei 5-7, 550188 Sibiu, România",
-              "region_short": "SB",
-              "short_address": "Strada Ocnei 5-7, Sibiu"
-            }
-          },
-          "city_state": "Sibiu, Romania",
-          "description": "",
-          "sublocality": "The Lower Town",
-          "country_code": "RO",
-          "full_address": "Anima Cafe, Strada Ocnei 5-7, 550188 Sibiu, Romania",
-          "region_short": "SB",
-          "short_address": "Strada Ocnei 5-7, Sibiu",
-          "place_coordinate": {
-            "latitude": 45.7998148,
-            "longitude": 24.150319099999997
-          },
-          "apple_maps_place_id": "I7DDFB9601C9A7C84",
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 24.150319099999997,
-          "latitude": 45.7998148
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-EoV2Bj45CjQhWF3",
-        "coordinate": {
-          "longitude": 26.1025384,
-          "latitude": 44.426767399999996
-        },
-        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
-        "end_date": null,
-        "is_verified": false,
-        "location": {
-          "city": "Bucharest",
-          "region": null,
-          "country": "Romania",
-          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
-          "timezone": "Europe/Bucharest",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": null,
-              "country": "România"
-            }
-          },
-          "country_code": "RO"
-        },
-        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
-        "personal_user_api_id": null,
-        "slug": "CafeauaDeSambata",
-        "start_date": null,
-        "website": "https://cafeauadesambata.ro",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": "Europe/Bucharest"
-      },
-      "start_at": "2026-12-05T12:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-qvDXAFqTEFvT4tG",
-          "name": "Ionut Alexandru Stanciu",
-          "username": "alexstanciu"
-        },
-        {
-          "api_id": "usr-KvAsz2C6LHoxyvl",
-          "name": "Simona Iacoban",
-          "username": null
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "is_sold_out": false,
-        "require_approval": false
-      },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null,
-      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-      "is_manager": true,
-      "platform": "luma",
-      "status": "approved",
-      "tags": []
-    }
-  ]
+  "calendar:CafeauaDeSambata": []
 }
