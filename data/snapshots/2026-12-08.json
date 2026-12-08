@@ -1,112 +1,6 @@
 {
   "geo": [
     {
-      "api_id": "evt-2qYGMHH06qOwNpp",
-      "event": {
-        "api_id": "evt-2qYGMHH06qOwNpp",
-        "calendar_api_id": "cal-AXXPErYSnJXUDgr",
-        "end_at": "2026-12-08T08:30:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Angels over coffee | T.A.N. Bucharest",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": true,
-        "social_image_url": "https://images.lumacdn.com/event-social/qp/9d6b80e3-4354-43ec-8953-e9b670692ad4.png",
-        "start_at": "2026-12-08T06:30:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "u4zcalro",
-        "user_api_id": "usr-E2pmADqsDQ7zHbl",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "București",
-          "type": "google",
-          "region": "București",
-          "address": "Beans & Dots",
-          "country": "Romania",
-          "place_id": "ChIJ25QM-0P_sUAR5hY9d6FxhHI",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": "București",
-              "address": "Beans & Dots",
-              "country": "România",
-              "city_state": "București, România",
-              "sublocality": "Bucureşti Sectorul 1",
-              "full_address": "Beans & Dots, Strada Ion Brezoianu 23-25, 010131 București, România",
-              "region_short": "București",
-              "short_address": "Strada Ion Brezoianu 23-25, București"
-            }
-          },
-          "city_state": "București, Romania",
-          "description": "",
-          "sublocality": "Bucureşti Sectorul 1",
-          "country_code": "RO",
-          "full_address": "Beans & Dots, Strada Ion Brezoianu 23-25, 010131 București, Romania",
-          "region_short": "București",
-          "short_address": "Strada Ion Brezoianu 23-25, București",
-          "place_coordinate": {
-            "latitude": 44.435682899999996,
-            "longitude": 26.093978
-          },
-          "apple_maps_place_id": "I71BAB04F9E4C9547",
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 26.093978,
-          "latitude": 44.435682899999996
-        },
-        "waitlist_enabled": true,
-        "waitlist_status": "active"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-AXXPErYSnJXUDgr",
-        "coordinate": null,
-        "description_short": null,
-        "end_date": null,
-        "is_verified": false,
-        "location": null,
-        "name": "Personal",
-        "personal_user_api_id": "usr-E2pmADqsDQ7zHbl",
-        "slug": null,
-        "start_date": null,
-        "website": null,
-        "is_personal": true,
-        "personal_user": {
-          "api_id": "usr-E2pmADqsDQ7zHbl",
-          "name": "CLUJ STARTUPS",
-          "username": null
-        },
-        "timezone": null
-      },
-      "start_at": "2026-12-08T06:30:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-E2pmADqsDQ7zHbl",
-          "name": "CLUJ STARTUPS",
-          "username": null
-        }
-      ],
-      "guest_count": 24,
-      "ticket_count": 24,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "is_sold_out": true,
-        "require_approval": false
-      },
-      "registration_availability": "waitlist",
-      "waitlist_active": true,
-      "featured_city": null
-    },
-    {
       "api_id": "evt-NVD2F8xDFBI5DyD",
       "event": {
         "api_id": "evt-NVD2F8xDFBI5DyD",
@@ -305,8 +199,8 @@
           "username": null
         }
       ],
-      "guest_count": 22,
-      "ticket_count": 22,
+      "guest_count": 20,
+      "ticket_count": 20,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -443,8 +337,8 @@
           "username": "321sport"
         }
       ],
-      "guest_count": 9,
-      "ticket_count": 9,
+      "guest_count": 10,
+      "ticket_count": 10,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -461,14 +355,14 @@
       "event": {
         "api_id": "evt-RXZDN4yIv8oZ8Jm",
         "calendar_api_id": "cal-0fCrXYFIhZ5bGlC",
-        "end_at": "2026-12-09T18:00:00.000Z",
+        "end_at": "2026-12-09T17:00:00.000Z",
         "event_type": "independent",
         "hide_rsvp": false,
         "location_type": "offline",
         "name": "Strategii de creștere în era AI",
         "one_to_one": true,
         "recurrence_id": null,
-        "show_guest_list": true,
+        "show_guest_list": false,
         "social_image_url": "https://images.lumacdn.com/event-social/d3/c7a4c14f-887a-4e7e-8cc1-97ef1dab6d2b.png",
         "start_at": "2026-12-09T14:00:00.000Z",
         "timezone": "Europe/Bucharest",
@@ -550,8 +444,8 @@
           "username": "tudordarie"
         }
       ],
-      "guest_count": 13,
-      "ticket_count": 13,
+      "guest_count": 0,
+      "ticket_count": 0,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -575,7 +469,7 @@
         "name": "2027: ANUL ÎN CARE NU MAI MUNCEȘTI DOAR CA SĂ SUPRAVIEȚUIEȘTI",
         "one_to_one": true,
         "recurrence_id": null,
-        "show_guest_list": true,
+        "show_guest_list": false,
         "social_image_url": "https://images.lumacdn.com/event-social/7j/314a28d1-67f2-48a9-a946-f4e4532301aa.png",
         "start_at": "2026-12-09T16:00:00.000Z",
         "timezone": "Europe/Bucharest",
@@ -679,8 +573,8 @@
           "username": null
         }
       ],
-      "guest_count": 10,
-      "ticket_count": 10,
+      "guest_count": 0,
+      "ticket_count": 0,
       "ticket_info": {
         "price": {
           "cents": 7800,
@@ -814,8 +708,8 @@
           "username": null
         }
       ],
-      "guest_count": 39,
-      "ticket_count": 39,
+      "guest_count": 40,
+      "ticket_count": 40,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -998,8 +892,8 @@
           "username": "Dragosg"
         }
       ],
-      "guest_count": 47,
-      "ticket_count": 47,
+      "guest_count": 46,
+      "ticket_count": 46,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1129,7 +1023,7 @@
           "currency": "ron"
         },
         "is_sold_out": false,
-        "require_approval": true
+        "require_approval": false
       },
       "registration_availability": "open",
       "waitlist_active": false,
@@ -1236,10 +1130,15 @@
           "api_id": "usr-8DIX8HBycY7KxN5",
           "name": "Irina constantin",
           "username": null
+        },
+        {
+          "api_id": "usr-u22n7FB8z8TrDKF",
+          "name": "Mihai Năsăudean",
+          "username": null
         }
       ],
-      "guest_count": 11,
-      "ticket_count": 11,
+      "guest_count": 14,
+      "ticket_count": 14,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1927,6 +1826,138 @@
       "featured_city": null
     },
     {
+      "api_id": "evt-cBXYBIh2fGeiUYn",
+      "event": {
+        "api_id": "evt-cBXYBIh2fGeiUYn",
+        "calendar_api_id": "cal-vy7fTgxG01iG02Y",
+        "end_at": "2026-12-10T20:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "THURSDAY TRIVIA @ T5 SOCIAL",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/hx/8b9e7727-1fed-4584-8e93-b2e6d43f4091.png",
+        "start_at": "2026-12-10T17:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "wrs1zwje",
+        "user_api_id": "usr-dPTotCLGrq0bXdF",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "T5 Social",
+          "country": "Romania",
+          "place_id": "ChIJC5zHlhH_sUARihzCaU-u-bI",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "T5 Social",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 4",
+              "full_address": "T5 Social, Strada Olimpului 13b, 040198 București, România",
+              "region_short": "București",
+              "short_address": "Strada Olimpului 13b, București"
+            },
+            "en-GB": {
+              "city": "București",
+              "region": "București",
+              "address": "T5 Social",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "sublocality": "Bucureşti Sectorul 4",
+              "full_address": "T5 Social, Strada Olimpului 13b, 040198 București, Romania",
+              "region_short": "București",
+              "short_address": "Strada Olimpului 13b, București"
+            },
+            "en": {
+              "full_address": "T5 Social, Strada Olimpului 13b, 040198 București, Romania",
+              "short_address": "Strada Olimpului 13b, București",
+              "address": "T5 Social",
+              "sublocality": "Bucureşti Sectorul 4",
+              "city": "București",
+              "region": "București",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "region_short": "București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Bucureşti Sectorul 4",
+          "country_code": "RO",
+          "full_address": "T5 Social, Strada Olimpului 13b, 040198 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada Olimpului 13b, București",
+          "place_coordinate": null,
+          "apple_maps_place_id": "IC36D6A9AE0B09760",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.0988267,
+          "latitude": 44.421987099999996
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-vy7fTgxG01iG02Y",
+        "coordinate": null,
+        "description_short": null,
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Personal",
+        "personal_user_api_id": "usr-dPTotCLGrq0bXdF",
+        "slug": null,
+        "start_date": null,
+        "website": null,
+        "is_personal": true,
+        "personal_user": {
+          "api_id": "usr-dPTotCLGrq0bXdF",
+          "name": "T5 Social",
+          "username": "t5social"
+        },
+        "timezone": null
+      },
+      "start_at": "2026-12-10T17:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-dPTotCLGrq0bXdF",
+          "name": "T5 Social",
+          "username": "t5social"
+        }
+      ],
+      "guest_count": 3,
+      "ticket_count": 3,
+      "ticket_info": {
+        "price": {
+          "cents": 1750,
+          "currency": "ron",
+          "is_flexible": false
+        },
+        "is_free": false,
+        "max_price": {
+          "cents": 9000,
+          "currency": "ron"
+        },
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
       "api_id": "evt-7dnsQIwKuj9ChU1",
       "event": {
         "api_id": "evt-7dnsQIwKuj9ChU1",
@@ -2155,8 +2186,8 @@
           "username": null
         }
       ],
-      "guest_count": 74,
-      "ticket_count": 74,
+      "guest_count": 88,
+      "ticket_count": 88,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2258,17 +2289,17 @@
           "username": "321sport"
         }
       ],
-      "guest_count": 435,
-      "ticket_count": 435,
+      "guest_count": 444,
+      "ticket_count": 444,
       "ticket_info": {
         "price": null,
         "is_free": true,
         "max_price": null,
-        "is_sold_out": true,
+        "is_sold_out": false,
         "require_approval": false
       },
-      "registration_availability": "waitlist",
-      "waitlist_active": true,
+      "registration_availability": "open",
+      "waitlist_active": false,
       "featured_city": null
     },
     {
@@ -2382,8 +2413,8 @@
           "username": null
         }
       ],
-      "guest_count": 6,
-      "ticket_count": 6,
+      "guest_count": 7,
+      "ticket_count": 7,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2511,8 +2542,8 @@
           "username": null
         }
       ],
-      "guest_count": 8,
-      "ticket_count": 8,
+      "guest_count": 11,
+      "ticket_count": 11,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2586,7 +2617,7 @@
           "latitude": 44.4357318
         },
         "waitlist_enabled": true,
-        "waitlist_status": "enabled"
+        "waitlist_status": "active"
       },
       "calendar": {
         "access_level": "public",
@@ -2833,8 +2864,8 @@
           "longitude": 26.0477028,
           "latitude": 44.4357318
         },
-        "waitlist_enabled": true,
-        "waitlist_status": "enabled"
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
       },
       "calendar": {
         "access_level": "public",
@@ -2878,13 +2909,23 @@
           "username": "razvandeax"
         },
         {
-          "api_id": "usr-nMN2EKTyP1GKtvM",
+          "api_id": "usr-uvd2jpOiJWzexHO",
           "name": "George Zaharia",
+          "username": null
+        },
+        {
+          "api_id": "usr-51WaHxs3ifUGFpg",
+          "name": "Flavius Burca",
+          "username": null
+        },
+        {
+          "api_id": "usr-nbrqtHoddgyHF7Y",
+          "name": "Madalin Tatarciuc",
           "username": null
         }
       ],
-      "guest_count": 4,
-      "ticket_count": 4,
+      "guest_count": 5,
+      "ticket_count": 5,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -3007,8 +3048,8 @@
           "username": "mateistanuca"
         }
       ],
-      "guest_count": 8,
-      "ticket_count": 8,
+      "guest_count": 11,
+      "ticket_count": 11,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -3082,7 +3123,7 @@
           "latitude": 44.4357318
         },
         "waitlist_enabled": true,
-        "waitlist_status": "enabled"
+        "waitlist_status": "active"
       },
       "calendar": {
         "access_level": "public",
@@ -3136,17 +3177,17 @@
           "username": null
         }
       ],
-      "guest_count": 15,
-      "ticket_count": 15,
+      "guest_count": 20,
+      "ticket_count": 20,
       "ticket_info": {
         "price": null,
         "is_free": true,
         "max_price": null,
-        "is_sold_out": false,
+        "is_sold_out": true,
         "require_approval": false
       },
-      "registration_availability": "open",
-      "waitlist_active": false,
+      "registration_availability": "waitlist",
+      "waitlist_active": true,
       "featured_city": null
     },
     {
@@ -3750,8 +3791,8 @@
           "username": null
         }
       ],
-      "guest_count": 14,
-      "ticket_count": 14,
+      "guest_count": 12,
+      "ticket_count": 12,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -4188,8 +4229,8 @@
           "username": null
         }
       ],
-      "guest_count": 65,
-      "ticket_count": 65,
+      "guest_count": 69,
+      "ticket_count": 69,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -4316,8 +4357,8 @@
           "username": null
         }
       ],
-      "guest_count": 10,
-      "ticket_count": 10,
+      "guest_count": 11,
+      "ticket_count": 11,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -4450,8 +4491,8 @@
           "username": null
         }
       ],
-      "guest_count": 60,
-      "ticket_count": 60,
+      "guest_count": 67,
+      "ticket_count": 67,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -4561,8 +4602,8 @@
           "username": null
         }
       ],
-      "guest_count": 40,
-      "ticket_count": 40,
+      "guest_count": 41,
+      "ticket_count": 41,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -4981,7 +5022,7 @@
         "one_to_one": true,
         "recurrence_id": null,
         "show_guest_list": true,
-        "social_image_url": "https://images.lumacdn.com/event-social/b0/3bc01132-334d-4506-bfd1-4b76e9ebaeb2.png",
+        "social_image_url": "https://images.lumacdn.com/event-social/fp/cb08af63-3aed-463b-ba10-0542e4b63b71.png",
         "start_at": "2026-12-16T17:30:00.000Z",
         "timezone": "Europe/Bucharest",
         "url": "z08lvqa2",
@@ -5079,8 +5120,8 @@
           "username": "Salestrust"
         }
       ],
-      "guest_count": 6,
-      "ticket_count": 6,
+      "guest_count": 16,
+      "ticket_count": 16,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -5222,8 +5263,8 @@
           "username": "InaC"
         }
       ],
-      "guest_count": 9,
-      "ticket_count": 9,
+      "guest_count": 11,
+      "ticket_count": 11,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -5740,8 +5781,8 @@
           "username": "muvoutside"
         }
       ],
-      "guest_count": 41,
-      "ticket_count": 41,
+      "guest_count": 58,
+      "ticket_count": 58,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -7076,6 +7117,132 @@
   ],
   "calendar:turadeduminica": [
     {
+      "api_id": "calev-PD1m0BwO3vyvPNc",
+      "event": {
+        "api_id": "evt-e63qJFqBl7UFXao",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-13T08:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de duminică Timișoara",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/8y/dde0a23f-e370-4266-8612-f66ef69a4a1e.png",
+        "start_at": "2026-12-13T07:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "4imgivuc",
+        "user_api_id": "usr-u2C2ySptnWgaKDy",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Timișoara",
+          "type": "google",
+          "region": "Județul Timiș",
+          "address": "\"Three Holy Hierarchs\" Metropolitan Cathedral",
+          "country": "Romania",
+          "place_id": "ChIJi_AdrXhdRUcR8NjoSndw16Y",
+          "localized": {
+            "ro": {
+              "city": "Timișoara",
+              "region": "Județul Timiș",
+              "address": "Catedrala Mitropolitană „Sfinții Trei Ierarhi”",
+              "country": "România",
+              "city_state": "Timișoara, Județul Timiș",
+              "sublocality": "Parcul Catedralei",
+              "full_address": "Catedrala Mitropolitană „Sfinții Trei Ierarhi”, Bulevardul Regele Ferdinand I, Timișoara, România",
+              "short_address": "Bulevardul Regele Ferdinand I, Timișoara"
+            },
+            "en-GB": {
+              "city": "Timișoara",
+              "region": "Județul Timiș",
+              "address": "\"Three Holy Hierarchs\" Metropolitan Cathedral",
+              "country": "Romania",
+              "city_state": "Timișoara, Județul Timiș",
+              "sublocality": "Cathedral Park",
+              "full_address": "\"Three Holy Hierarchs\" Metropolitan Cathedral, Bulevardul Regele Ferdinand I, Timișoara, Romania",
+              "short_address": "Bulevardul Regele Ferdinand I, Timișoara"
+            },
+            "en": {
+              "full_address": "\"Three Holy Hierarchs\" Metropolitan Cathedral, Bulevardul Regele Ferdinand I, Timișoara, Romania",
+              "short_address": "Bulevardul Regele Ferdinand I, Timișoara",
+              "address": "\"Three Holy Hierarchs\" Metropolitan Cathedral",
+              "sublocality": "Cathedral Park",
+              "city": "Timișoara",
+              "region": "Județul Timiș",
+              "country": "Romania",
+              "city_state": "Timișoara, Județul Timiș"
+            }
+          },
+          "city_state": "Timișoara, Județul Timiș",
+          "description": "",
+          "sublocality": "Cathedral Park",
+          "country_code": "RO",
+          "full_address": "\"Three Holy Hierarchs\" Metropolitan Cathedral, Bulevardul Regele Ferdinand I, Timișoara, Romania",
+          "short_address": "Bulevardul Regele Ferdinand I, Timișoara",
+          "apple_maps_place_id": "I63A4A50D27C00353",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 21.2243018,
+          "latitude": 45.750875099999995
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de duminică",
+        "personal_user_api_id": null,
+        "slug": "turadeduminica",
+        "start_date": null,
+        "website": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-13T07:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-u2C2ySptnWgaKDy",
+          "name": "Natalia Ronkov",
+          "username": "NataliaR"
+        },
+        {
+          "api_id": "usr-yomhnvpt5g17mhz",
+          "name": "Emily Merdus",
+          "username": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null,
+      "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+      "is_manager": true,
+      "platform": "luma",
+      "status": "approved",
+      "tags": []
+    },
+    {
       "api_id": "calev-5bB5GsEvs4FUEQk",
       "event": {
         "api_id": "evt-esQ3XVorCZqwYR7",
@@ -7279,8 +7446,8 @@
           "username": "endi"
         }
       ],
-      "guest_count": 18,
-      "ticket_count": 18,
+      "guest_count": 19,
+      "ticket_count": 19,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -7872,8 +8039,8 @@
           "username": null
         }
       ],
-      "guest_count": 0,
-      "ticket_count": 0,
+      "guest_count": 1,
+      "ticket_count": 1,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -8001,6 +8168,132 @@
       ],
       "guest_count": 1,
       "ticket_count": 1,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null,
+      "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+      "is_manager": true,
+      "platform": "luma",
+      "status": "approved",
+      "tags": []
+    },
+    {
+      "api_id": "calev-tVf6F7MKJ6iTHn2",
+      "event": {
+        "api_id": "evt-2TBAZTO6mJnhWwF",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-20T08:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de duminică Timișoara",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/k9/4c2a8821-0afb-4d2a-b2c5-0ac92bbbbce4.png",
+        "start_at": "2026-12-20T07:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "u036x7aw",
+        "user_api_id": "usr-u2C2ySptnWgaKDy",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Timișoara",
+          "type": "google",
+          "region": "Județul Timiș",
+          "address": "\"Three Holy Hierarchs\" Metropolitan Cathedral",
+          "country": "Romania",
+          "place_id": "ChIJi_AdrXhdRUcR8NjoSndw16Y",
+          "localized": {
+            "ro": {
+              "city": "Timișoara",
+              "region": "Județul Timiș",
+              "address": "Catedrala Mitropolitană „Sfinții Trei Ierarhi”",
+              "country": "România",
+              "city_state": "Timișoara, Județul Timiș",
+              "sublocality": "Parcul Catedralei",
+              "full_address": "Catedrala Mitropolitană „Sfinții Trei Ierarhi”, Bulevardul Regele Ferdinand I, Timișoara, România",
+              "short_address": "Bulevardul Regele Ferdinand I, Timișoara"
+            },
+            "en-GB": {
+              "city": "Timișoara",
+              "region": "Județul Timiș",
+              "address": "\"Three Holy Hierarchs\" Metropolitan Cathedral",
+              "country": "Romania",
+              "city_state": "Timișoara, Județul Timiș",
+              "sublocality": "Cathedral Park",
+              "full_address": "\"Three Holy Hierarchs\" Metropolitan Cathedral, Bulevardul Regele Ferdinand I, Timișoara, Romania",
+              "short_address": "Bulevardul Regele Ferdinand I, Timișoara"
+            },
+            "en": {
+              "full_address": "\"Three Holy Hierarchs\" Metropolitan Cathedral, Bulevardul Regele Ferdinand I, Timișoara, Romania",
+              "short_address": "Bulevardul Regele Ferdinand I, Timișoara",
+              "address": "\"Three Holy Hierarchs\" Metropolitan Cathedral",
+              "sublocality": "Cathedral Park",
+              "city": "Timișoara",
+              "region": "Județul Timiș",
+              "country": "Romania",
+              "city_state": "Timișoara, Județul Timiș"
+            }
+          },
+          "city_state": "Timișoara, Județul Timiș",
+          "description": "",
+          "sublocality": "Cathedral Park",
+          "country_code": "RO",
+          "full_address": "\"Three Holy Hierarchs\" Metropolitan Cathedral, Bulevardul Regele Ferdinand I, Timișoara, Romania",
+          "short_address": "Bulevardul Regele Ferdinand I, Timișoara",
+          "apple_maps_place_id": "I63A4A50D27C00353",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 21.2243018,
+          "latitude": 45.750875099999995
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de duminică",
+        "personal_user_api_id": null,
+        "slug": "turadeduminica",
+        "start_date": null,
+        "website": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-20T07:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-u2C2ySptnWgaKDy",
+          "name": "Natalia Ronkov",
+          "username": "NataliaR"
+        },
+        {
+          "api_id": "usr-yomhnvpt5g17mhz",
+          "name": "Emily Merdus",
+          "username": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -8815,6 +9108,132 @@
           "api_id": "usr-04pRO5uWe6ODtE4",
           "name": "Nicoleta Ifrim",
           "username": null
+        },
+        {
+          "api_id": "usr-yomhnvpt5g17mhz",
+          "name": "Emily Merdus",
+          "username": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null,
+      "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+      "is_manager": true,
+      "platform": "luma",
+      "status": "approved",
+      "tags": []
+    },
+    {
+      "api_id": "calev-wLfU8vDcAEPsRfN",
+      "event": {
+        "api_id": "evt-uUa6ENlkY9idTqG",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-27T08:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de duminică Timișoara",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/2f/e9574c67-43f3-402f-b1b5-83cffd8abd73.png",
+        "start_at": "2026-12-27T07:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "afc3b33s",
+        "user_api_id": "usr-u2C2ySptnWgaKDy",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Timișoara",
+          "type": "google",
+          "region": "Județul Timiș",
+          "address": "\"Three Holy Hierarchs\" Metropolitan Cathedral",
+          "country": "Romania",
+          "place_id": "ChIJi_AdrXhdRUcR8NjoSndw16Y",
+          "localized": {
+            "ro": {
+              "city": "Timișoara",
+              "region": "Județul Timiș",
+              "address": "Catedrala Mitropolitană „Sfinții Trei Ierarhi”",
+              "country": "România",
+              "city_state": "Timișoara, Județul Timiș",
+              "sublocality": "Parcul Catedralei",
+              "full_address": "Catedrala Mitropolitană „Sfinții Trei Ierarhi”, Bulevardul Regele Ferdinand I, Timișoara, România",
+              "short_address": "Bulevardul Regele Ferdinand I, Timișoara"
+            },
+            "en-GB": {
+              "city": "Timișoara",
+              "region": "Județul Timiș",
+              "address": "\"Three Holy Hierarchs\" Metropolitan Cathedral",
+              "country": "Romania",
+              "city_state": "Timișoara, Județul Timiș",
+              "sublocality": "Cathedral Park",
+              "full_address": "\"Three Holy Hierarchs\" Metropolitan Cathedral, Bulevardul Regele Ferdinand I, Timișoara, Romania",
+              "short_address": "Bulevardul Regele Ferdinand I, Timișoara"
+            },
+            "en": {
+              "full_address": "\"Three Holy Hierarchs\" Metropolitan Cathedral, Bulevardul Regele Ferdinand I, Timișoara, Romania",
+              "short_address": "Bulevardul Regele Ferdinand I, Timișoara",
+              "address": "\"Three Holy Hierarchs\" Metropolitan Cathedral",
+              "sublocality": "Cathedral Park",
+              "city": "Timișoara",
+              "region": "Județul Timiș",
+              "country": "Romania",
+              "city_state": "Timișoara, Județul Timiș"
+            }
+          },
+          "city_state": "Timișoara, Județul Timiș",
+          "description": "",
+          "sublocality": "Cathedral Park",
+          "country_code": "RO",
+          "full_address": "\"Three Holy Hierarchs\" Metropolitan Cathedral, Bulevardul Regele Ferdinand I, Timișoara, Romania",
+          "short_address": "Bulevardul Regele Ferdinand I, Timișoara",
+          "apple_maps_place_id": "I63A4A50D27C00353",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 21.2243018,
+          "latitude": 45.750875099999995
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de duminică",
+        "personal_user_api_id": null,
+        "slug": "turadeduminica",
+        "start_date": null,
+        "website": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-27T07:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-u2C2ySptnWgaKDy",
+          "name": "Natalia Ronkov",
+          "username": "NataliaR"
         },
         {
           "api_id": "usr-yomhnvpt5g17mhz",
