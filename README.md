@@ -4,42 +4,19 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Joi, 10 decembrie
-
-- `10:00` [10.12.WIN# 38 Christmas Business Brunch × fi.GA.](https://lu.ma/1scb6c28)  
-  <sub>Vlad RBC</sub>
-- `10:00` [Real Estate & Coffee: Cum ne adaptăm într-o piață în schimbare? Ediția #2](https://lu.ma/bsyqdvu3)  
-  <sub>Oana Modorcea · 16 participanți</sub>
-- `17:00` [WIN #39 × Top Line \| Private Shopping Session](https://lu.ma/sfpc7h4n)  
-  <sub>Vlad RBC</sub>
-- `18:30` [Christmas Auction Night – Ediția a II-a](https://lu.ma/81yhoo3a)  
-  <sub>Christmas Auction</sub>
-- `18:30` [EIS Talks #4: De la sistemul energetic al trecutului spre cel al viitorului](https://lu.ma/8qxh0jrl)  
-  <sub>Ioana Mihăilescu · 26 de participanți</sub>
-- `19:00` [321sport - Alergare pistă Lia Manoliu (avansați + începători) #dela1la21 S24E18](https://lu.ma/8gswkwak)  
-  <sub>321sport · 33 de participanți</sub>
-- `19:00` [AAR Christmas Party](https://lu.ma/oticph0d)  
-  <sub>Elena Calin · 20 de participanți</sub>
-- `19:00` [Invitație la Petrecerea de Crăciun – 10 decembrie 2026](https://lu.ma/p3oot3u2)  
-  <sub>Asociația Trezorierilor din România · 27 de participanți</sub>
-- `19:30` [THURSDAY TRIVIA @ T5 SOCIAL](https://lu.ma/wrs1zwje)  
-  <sub>T5 Social · 13 participanți</sub>
-- `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/pmavg1un)  
-  <sub>Sorin Matei · 10 participanți</sub>
-
 ### Vineri, 11 decembrie
 
 - `10:15` [Coffee-working session](https://lu.ma/a6r6zrox)  
   <sub>Sebastian E. · 5 participanți</sub>
 - `18:00` [CEO Talk #46](https://lu.ma/e4rn1wzu)  
-  <sub>Andra Ghibutiu · 99 de participanți</sub>
+  <sub>Andra Ghibutiu · 104 de participanți</sub>
 
 ### Sâmbătă, 12 decembrie
 
 - `07:30` [Tura de Vis - Winter Edition 2026](https://lu.ma/8flgmo6t)  
-  <sub>321sport · 500 de participanți</sub>
+  <sub>321sport · 512 de participanți</sub>
 - `10:00` [Accelerating High-Performance Networking with GPUs (DPDK + CUDA) \| Open Source Workshops](https://lu.ma/17riwtfv)  
-  <sub>Răzvan Deaconescu · 11 participanți</sub>
+  <sub>Răzvan Deaconescu · 12 participanți</sub>
 - `10:00` [Dear Secret Santa 🎄](https://lu.ma/1tyw6vaa)  
   <sub>FOMO Urban Running Club · 9 participanți</sub>
 - `10:00` [GlucoWatch Suite: On-Device ML for Glucose and Vitals (GlucoseDAO) \| Open Source Workshops](https://lu.ma/9nzevnfp)  
@@ -51,13 +28,13 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `10:00` [OpenCRS: Open Source Cyber Reasoning System \| Open Source Workshops](https://lu.ma/ja57p4ns)  
   <sub>Răzvan Deaconescu · 8 participanți</sub>
 - `10:00` [Surogate: AgentOps Platform \| Open Source Workshops](https://lu.ma/66hopv5r)  
-  <sub>Răzvan Deaconescu · 11 participanți</sub>
+  <sub>Răzvan Deaconescu · 12 participanți</sub>
 - `10:00` [Xen Project: Hacking a Type-1 Hypervisor \| Open Source Workshops](https://lu.ma/owrk23ly)  
   <sub>Răzvan Deaconescu · 23 de participanți</sub>
 - `10:00` [Zephyr RTOS: Embedded Development with NXP \| Open Source Workshops](https://lu.ma/qm89dcms)  
   <sub>Răzvan Deaconescu · 20 de participanți</sub>
 - `11:00` [PULSE #66 - Partner yoga](https://lu.ma/sezypyl5)  
-  <sub>MuvOutside · 35 de participanți</sub>
+  <sub>MuvOutside · 45 de participanți</sub>
 - `16:00` [AI in Youth Work](https://lu.ma/5zrog0hq)  
   <sub>Oportune · 5 participanți</sub>
 - `19:00` [Healing Drum Circle](https://lu.ma/kd5uqdf9)  
@@ -70,7 +47,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `10:00` [2 ani de la prima Tură, ediție aniversară în Herăstrău](https://lu.ma/jg5u8wqq)  
   <sub>Endi Ungureanu · 36 de participanți</sub>
 - `11:30` [📚 Silent Reading \| Birthday Edition + Donații pentru Pe Stop \| #22](https://lu.ma/lkmn7j75)  
-  <sub>Anda 🪷 · 14 participanți</sub>
+  <sub>Anda 🪷 · 19 participanți</sub>
 - `12:00` [Bookisim #6 : Sa nu ne uitam la ceas](https://lu.ma/ened033k)  
   <sub>R.O.S.T. Specialty Coffeshop · 5 participanți</sub>
 - `14:00` [ATELIER DE CRACIUN Decoratiuni metalice & coronite](https://lu.ma/3d2xkpvj)  
@@ -96,13 +73,13 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `17:00` [Christmas Gathering. Întâlnirea ONG-urilor din comunitatea AmpliFY](https://lu.ma/christmas_gathering_Amplify)  
   <sub>AmpliFY ONG · 3 participanți</sub>
 - `17:30` [Comets x Team1: Tax & Regulation for Traders](https://lu.ma/avg73te3)  
-  <sub>COMETS · 80 de participanți</sub>
+  <sub>COMETS · 82 de participanți</sub>
 - `18:00` [FLOW INTO RESTORE](https://lu.ma/j50pth4t)  
   <sub>Giulia Sima · 11 participanți</sub>
 - `18:00` [Formidable Christmas](https://lu.ma/vloftql5)  
-  <sub>Gabriel Moncha · 80 de participanți</sub>
+  <sub>Gabriel Moncha · 82 de participanți</sub>
 - `18:00` [Leadership in the Age of AI](https://lu.ma/4xymup3t)  
-  <sub>Upskilling the Romanian IT Industry · 46 de participanți</sub>
+  <sub>Upskilling the Romanian IT Industry · 50 de participanți</sub>
 - `18:00` [Private Business Christmas Dinner WIN #40 x GIVENCHY](https://lu.ma/y2tvhqau)  
   <sub>Vlad RBC</sub>
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E19](https://lu.ma/6v1g1oqk)  
@@ -156,15 +133,20 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `19:00` [Tech Entrepreneurs 🚀](https://lu.ma/ouf9sr82)  
   <sub>Alina Vandenberghe · 10 participanți</sub>
 
+### Marți, 22 decembrie
+
+- `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E21](https://lu.ma/54cf173p)  
+  <sub>321sport · 3 participanți</sub>
+
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-10)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-11)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-10)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-11)
 
 ## Despre
 
@@ -178,4 +160,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 10 decembrie 2026*
+*Actualizat: 11 decembrie 2026*
