@@ -39,17 +39,17 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `17:00` [Christmas Gathering. Întâlnirea ONG-urilor din comunitatea AmpliFY](https://lu.ma/christmas_gathering_Amplify)  
   <sub>AmpliFY ONG · 3 participanți</sub>
 - `17:30` [Comets x Team1: Tax & Regulation for Traders](https://lu.ma/avg73te3)  
-  <sub>COMETS · 89 de participanți</sub>
+  <sub>COMETS · 90 de participanți</sub>
 - `18:00` [FLOW INTO RESTORE](https://lu.ma/j50pth4t)  
   <sub>Giulia Sima · 12 participanți</sub>
 - `18:00` [Formidable Christmas](https://lu.ma/vloftql5)  
-  <sub>Gabriel Moncha · 87 de participanți</sub>
+  <sub>Gabriel Moncha · 88 de participanți</sub>
 - `18:00` [Leadership in the Age of AI](https://lu.ma/4xymup3t)  
   <sub>Upskilling the Romanian IT Industry · 56 de participanți</sub>
 - `18:00` [Private Business Christmas Dinner WIN #40 x GIVENCHY](https://lu.ma/y2tvhqau)  
   <sub>Vlad RBC</sub>
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E19](https://lu.ma/6v1g1oqk)  
-  <sub>321sport · 7 participanți</sub>
+  <sub>321sport · 8 participanți</sub>
 
 ### Miercuri, 16 decembrie
 
@@ -74,7 +74,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [DevNight#12 The Year-End Catch-Up](https://lu.ma/x3x6h1of)  
   <sub>Bogdan Iasinovschi</sub>
 - `18:30` [PULSE #65 - JINGLE RUN](https://lu.ma/asup7hbn)  
-  <sub>MuvOutside · 74 de participanți</sub>
+  <sub>MuvOutside · 76 de participanți</sub>
 
 ### Sâmbătă, 19 decembrie
 
@@ -90,9 +90,9 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `09:00` [Tura de duminică I.O.R.](https://lu.ma/tkr333pv)  
   <sub>Irina Tenovici</sub>
 - `09:00` [Tura de duminică Tineretului](https://lu.ma/7jgcdh67)  
-  <sub>Nicoleta Ifrim · 2 participanți</sub>
+  <sub>Nicoleta Ifrim · 3 participanți</sub>
 - `11:00` [Pauza de cafea… între fete și faptele bune 🐾](https://lu.ma/z9c51qma)  
-  <sub>Mihailescu Floriana Elena · 5 participanți</sub>
+  <sub>Mihailescu Floriana Elena · 6 participanți</sub>
 
 ### Luni, 21 decembrie
 
