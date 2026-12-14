@@ -14,3 +14,4 @@ date,source,error_kind,message
 "2026-12-05","ical:roaba-de-cultura","fetch_failed","AbortError: The signal has been aborted"
 "2026-12-13","calendar:turadeduminica","fetch_failed","Error: HTTP 301 for https://api.lu.ma/url?url=turadeduminica"
 "2026-12-14","calendar:turadeduminica","fetch_failed","Error: HTTP 301 for https://api.lu.ma/url?url=turadeduminica"
+"2026-12-14","calendar:turadeduminica","fetch_failed","Error: HTTP 301 for https://api.lu.ma/url?url=turadeduminica"

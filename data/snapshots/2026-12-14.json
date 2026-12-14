@@ -1,93 +1,6 @@
 {
   "geo": [
     {
-      "api_id": "evt-sOPqJnesBOaLGgM",
-      "event": {
-        "api_id": "evt-sOPqJnesBOaLGgM",
-        "calendar_api_id": "cal-uTWFI3mAxA99qyd",
-        "end_at": "2026-12-14T15:00:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": true,
-        "location_type": "offline",
-        "name": "Drone & Sisteme Autonome | Meetup Comunitate",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/nq/7881d232-f7a2-46b1-a7db-461a4fcd8df2.png",
-        "start_at": "2026-12-14T13:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "1ujrl7vu",
-        "user_api_id": "usr-NMAJeYbmWsd8Y2d",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "mode": "obfuscated",
-          "city": "Bucharest",
-          "city_state": "Bucharest, Romania",
-          "sublocality": "Sector 5",
-          "country": "Romania",
-          "country_code": "RO",
-          "region": "Bucharest",
-          "region_short": "Bucharest"
-        },
-        "geo_address_visibility": "guests-only",
-        "coordinate": {
-          "latitude": 44.42826183164184,
-          "longitude": 26.069352364648232
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-uTWFI3mAxA99qyd",
-        "coordinate": null,
-        "description_short": "SEED Accelerator & Investment Partner for SEE High-Tech Startups",
-        "end_date": null,
-        "is_verified": false,
-        "location": null,
-        "name": "Techcelerator",
-        "personal_user_api_id": null,
-        "slug": null,
-        "start_date": null,
-        "website": "https://techcelerator.co",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": null
-      },
-      "start_at": "2026-12-14T13:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-NMAJeYbmWsd8Y2d",
-          "name": "Techcelerator",
-          "username": "Techcelerator"
-        },
-        {
-          "api_id": "usr-3PP9xPgHVLVMKC9",
-          "name": "Cristian Apostol",
-          "username": null
-        },
-        {
-          "api_id": "usr-yuUqEoqPGNWWQMg",
-          "name": "Alexandru Sarbu ",
-          "username": null
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "require_approval": true
-      },
-      "registration_availability": "sold-out",
-      "waitlist_active": false,
-      "featured_city": null
-    },
-    {
       "api_id": "evt-ImxBTR7wnXAg3nQ",
       "event": {
         "api_id": "evt-ImxBTR7wnXAg3nQ",
@@ -400,7 +313,7 @@
           "latitude": 44.4274214
         },
         "waitlist_enabled": true,
-        "waitlist_status": "enabled"
+        "waitlist_status": "active"
       },
       "calendar": {
         "access_level": "public",
@@ -437,8 +350,8 @@
           "username": null
         }
       ],
-      "guest_count": 91,
-      "ticket_count": 91,
+      "guest_count": 103,
+      "ticket_count": 103,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -697,8 +610,8 @@
           "username": null
         }
       ],
-      "guest_count": 88,
-      "ticket_count": 88,
+      "guest_count": 89,
+      "ticket_count": 89,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -807,8 +720,8 @@
           "username": null
         }
       ],
-      "guest_count": 63,
-      "ticket_count": 63,
+      "guest_count": 64,
+      "ticket_count": 64,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1402,8 +1315,8 @@
           "username": "Salestrust"
         }
       ],
-      "guest_count": 27,
-      "ticket_count": 27,
+      "guest_count": 29,
+      "ticket_count": 29,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1551,6 +1464,143 @@
         "is_free": true,
         "max_price": null,
         "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-txCJyooJb9NkQMZ",
+      "event": {
+        "api_id": "evt-txCJyooJb9NkQMZ",
+        "calendar_api_id": "cal-2IEiwmiOVdw7mWt",
+        "end_at": "2026-12-17T18:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "321sport - Alergare pistă Lia Manoliu (avansați + începători) #dela1la21 S24E20",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/06/458f8b9a-4591-427d-bfbe-37fe50f6b89f.png",
+        "start_at": "2026-12-17T17:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "kk0ef02a",
+        "user_api_id": "usr-tO8x9AVXxlXajv7",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Pista de Atletism „Lia Manoliu”",
+          "country": "Romania",
+          "place_id": "ChIJpzd8NxH_sUARAPBpBpvx9b8",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Pista de Atletism „Lia Manoliu”",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Sectorul 2",
+              "full_address": "Pista de Atletism „Lia Manoliu”, Bulevardul Basarabia 37-39, 022103 București, România",
+              "region_short": "București",
+              "short_address": "Bulevardul Basarabia 37-39, București"
+            },
+            "en-GB": {
+              "city": "București",
+              "region": "București",
+              "address": "Pista de Atletism „Lia Manoliu”",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "sublocality": "Sectorul 2",
+              "full_address": "Pista de Atletism „Lia Manoliu”, Bulevardul Basarabia 37-39, 022103 București, Romania",
+              "region_short": "București",
+              "short_address": "Bulevardul Basarabia 37-39, București"
+            },
+            "en": {
+              "full_address": "Pista de Atletism „Lia Manoliu”, Bulevardul Basarabia 37-39, 022103 București, Romania",
+              "short_address": "Bulevardul Basarabia 37-39, București",
+              "address": "Pista de Atletism „Lia Manoliu”",
+              "sublocality": "Sectorul 2",
+              "city": "București",
+              "region": "București",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "region_short": "București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Sectorul 2",
+          "country_code": "RO",
+          "full_address": "Pista de Atletism „Lia Manoliu”, Bulevardul Basarabia 37-39, 022103 București, Romania",
+          "region_short": "București",
+          "short_address": "Bulevardul Basarabia 37-39, București",
+          "place_coordinate": null,
+          "apple_maps_place_id": "IFDEA7B1DF5233807",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1521454,
+          "latitude": 44.434506000000006
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "active"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-2IEiwmiOVdw7mWt",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "321sport este o comunitate de alergare fondată în 2015, care aduce împreună oameni din toate categoriile sociale prin evenimente organizate offline sau online.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Calendar 321sport",
+        "personal_user_api_id": null,
+        "slug": "321sport",
+        "start_date": null,
+        "website": "https://www.321sport.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2026-12-17T17:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-tO8x9AVXxlXajv7",
+          "name": "321sport",
+          "username": "321sport"
+        }
+      ],
+      "guest_count": 7,
+      "ticket_count": 7,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": true
       },
       "registration_availability": "open",
       "waitlist_active": false,
@@ -2058,8 +2108,141 @@
           "username": "muvoutside"
         }
       ],
-      "guest_count": 77,
-      "ticket_count": 77,
+      "guest_count": 78,
+      "ticket_count": 78,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-XdaUoDpaH3aAhp2",
+      "event": {
+        "api_id": "evt-XdaUoDpaH3aAhp2",
+        "calendar_api_id": "cal-k9t4yhxHGsmKHV8",
+        "end_at": "2026-12-19T11:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Christmas Coffee Drinks",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/p3/ad337c01-9f3e-49f3-82b6-f3d4e992ebcd.png",
+        "start_at": "2026-12-19T09:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "547nexdx",
+        "user_api_id": "usr-T9VWmGLqR1wu338",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Sera Eden",
+          "country": "Romania",
+          "place_id": "ChIJw90EY9L_sUARo6r9MIEWtKA",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Sera Eden",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Piața Romană",
+              "full_address": "Sera Eden, Strada C. A. Rosetti 37, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Strada C. A. Rosetti 37, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Piata Romana",
+          "country_code": "RO",
+          "full_address": "Sera Eden, Strada C. A. Rosetti 37, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada C. A. Rosetti 37, București",
+          "place_coordinate": {
+            "latitude": 44.4413389,
+            "longitude": 26.103825800000003
+          },
+          "apple_maps_place_id": "I40E460A75B1BECB6",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.103825800000003,
+          "latitude": 44.4413389
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-k9t4yhxHGsmKHV8",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Design Unfold",
+        "personal_user_api_id": null,
+        "slug": "designunfold",
+        "start_date": null,
+        "website": "https://designunfold.eu/",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2026-12-19T09:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-T9VWmGLqR1wu338",
+          "name": "Eliza Marin",
+          "username": "elizamarin"
+        },
+        {
+          "api_id": "usr-wTJtaIFCVIkvQ5G",
+          "name": "Tudor Juravlea",
+          "username": "tudor"
+        },
+        {
+          "api_id": "usr-NRZ7cm0ITO1ToLU",
+          "name": "Cristiana Chiriac",
+          "username": null
+        },
+        {
+          "api_id": "usr-LODAKSlK0MEINZw",
+          "name": "Raluca Mitarca",
+          "username": "myraluca"
+        }
+      ],
+      "guest_count": 7,
+      "ticket_count": 7,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2267,8 +2450,8 @@
           "username": null
         }
       ],
-      "guest_count": 6,
-      "ticket_count": 6,
+      "guest_count": 8,
+      "ticket_count": 8,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2388,8 +2571,8 @@
           "username": null
         }
       ],
-      "guest_count": 3,
-      "ticket_count": 3,
+      "guest_count": 4,
+      "ticket_count": 4,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2506,8 +2689,8 @@
           "username": null
         }
       ],
-      "guest_count": 6,
-      "ticket_count": 6,
+      "guest_count": 8,
+      "ticket_count": 8,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -3962,11 +4145,11 @@
         "event_type": "independent",
         "hide_rsvp": false,
         "location_type": "offline",
-        "name": "Cafeaua De Sâmbăta #10 | Brasov",
+        "name": "Cafeaua de Sâmbătă #10 Brașov | Social Meetup",
         "one_to_one": true,
         "recurrence_id": null,
         "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/rf/819720c0-ce08-4713-a371-5f7dc70825d4.png",
+        "social_image_url": "https://images.lumacdn.com/event-social/az/19ee5c76-e108-441b-a952-5daa898e3480.png",
         "start_at": "2026-12-19T11:00:00.000Z",
         "timezone": "Europe/Bucharest",
         "url": "58f9lqik",
@@ -4090,11 +4273,11 @@
         "event_type": "independent",
         "hide_rsvp": false,
         "location_type": "offline",
-        "name": "Cafeaua De Sâmbăta #8 | Ploiesti",
+        "name": "Cafeaua de Sâmbătă #8 Ploiești | Social Meetup",
         "one_to_one": true,
         "recurrence_id": null,
         "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/3g/950a4713-393f-47ef-a766-ed7288d6d8fc.png",
+        "social_image_url": "https://images.lumacdn.com/event-social/wt/dac2bb26-6702-40cd-894b-2a3502f4e1a4.png",
         "start_at": "2026-12-19T11:00:00.000Z",
         "timezone": "Europe/Bucharest",
         "url": "hna4tfvb",
@@ -4198,7 +4381,6 @@
         "price": null,
         "is_free": true,
         "max_price": null,
-        "is_sold_out": false,
         "require_approval": false
       },
       "registration_availability": "open",
@@ -4219,11 +4401,11 @@
         "event_type": "independent",
         "hide_rsvp": false,
         "location_type": "offline",
-        "name": "Cafeaua De Sâmbăta #35 | București",
+        "name": "Cafeaua de Sâmbătă #35 București | Social Meetup",
         "one_to_one": true,
         "recurrence_id": null,
         "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/n8/fa608494-40ad-499b-87eb-c34d3bb6e086.png",
+        "social_image_url": "https://images.lumacdn.com/event-social/8o/24166cc1-488b-406a-bd8b-10c89b7e4e19.png",
         "start_at": "2026-12-19T12:00:00.000Z",
         "timezone": "Europe/Bucharest",
         "url": "gcty5dua",
@@ -4352,11 +4534,11 @@
         "event_type": "independent",
         "hide_rsvp": false,
         "location_type": "offline",
-        "name": "Cafeaua De Sâmbăta #2 | Sibiu",
+        "name": "Cafeaua de Sâmbătă #2 Sibiu | Social Meetup",
         "one_to_one": true,
         "recurrence_id": null,
         "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/fd/04071123-efd2-4906-8188-631cb03c0668.png",
+        "social_image_url": "https://images.lumacdn.com/event-social/z8/8736b404-710c-4b11-83e3-395bb4913026.png",
         "start_at": "2026-12-19T12:00:00.000Z",
         "timezone": "Europe/Bucharest",
         "url": "p1lasp8m",
@@ -4480,11 +4662,11 @@
         "event_type": "independent",
         "hide_rsvp": false,
         "location_type": "offline",
-        "name": "Cafeaua De Sâmbăta #5 | Cluj",
+        "name": "Cafeaua de Sâmbătă #5 Cluj-Napoca | Social Meetup",
         "one_to_one": true,
         "recurrence_id": null,
         "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/s9/246889ff-77d5-4aea-a024-bdb2dbb35b4a.png",
+        "social_image_url": "https://images.lumacdn.com/event-social/8o/e3fb623c-e47a-423d-9873-958f905ae086.png",
         "start_at": "2026-12-19T12:00:00.000Z",
         "timezone": "Europe/Bucharest",
         "url": "nh90e3oi",
