@@ -4,27 +4,6 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Duminică, 13 decembrie
-
-- `09:00` [PAS CU SENS X 10k Pași Parc Lumea Copiilor](https://lu.ma/o6y1ugp9)  
-  <sub>PAS cu SENS · 10 participanți</sub>
-- `10:00` [2 ani de la prima Tură, ediție aniversară în Herăstrău](https://lu.ma/jg5u8wqq)  
-  <sub>Endi Ungureanu · 78 de participanți</sub>
-- `11:30` [📚 Silent Reading \| Birthday Edition + Donații pentru Pe Stop \| #22](https://lu.ma/lkmn7j75)  
-  <sub>Anda 🪷 · 19 participanți</sub>
-- `12:00` [Bookisim #6 : Sa nu ne uitam la ceas](https://lu.ma/ened033k)  
-  <sub>R.O.S.T. Specialty Coffeshop · 5 participanți</sub>
-- `13:00` [Compasiunea de Sine prin Mindful Art- Platesti cat consideri](https://lu.ma/xy559m17)  
-  <sub>Alina Manea · 4 participanți</sub>
-- `14:00` [ATELIER DE CRACIUN Decoratiuni metalice & coronite](https://lu.ma/3d2xkpvj)  
-  <sub>Diana Samoila · 5 participanți</sub>
-- `15:00` [STITCHY #2 — Deck the Felt feat. the Blanket Stitch](https://lu.ma/6kc88194)  
-  <sub>Daniela Manole · 11 participanți</sub>
-- `16:00` [BookLook - Workshop Crosetat](https://lu.ma/dvh6ascy)  
-  <sub>Alina Martin · 10 participanți</sub>
-- `17:00` [Candlelight Aerial Experience \| The Clique x Anamorphosis](https://lu.ma/ckuddtpw)  
-  <sub>The Clique · 12 participanți</sub>
-
 ### Luni, 14 decembrie
 
 - `15:00` [Drone & Sisteme Autonome \| Meetup Comunitate](https://lu.ma/1ujrl7vu)  
@@ -32,20 +11,20 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [Founders Club Bucharest](https://lu.ma/aumzsj2r)  
   <sub>ROTSA | Romanian Tech Startups Association</sub>
 - `19:00` [Remember the Future - Agile Minds Romania 2027 Retrospective](https://lu.ma/uzng90n8)  
-  <sub>Mihai Olaru · 13 participanți</sub>
+  <sub>Mihai Olaru · 12 participanți</sub>
 
 ### Marți, 15 decembrie
 
 - `17:00` [Christmas Gathering. Întâlnirea ONG-urilor din comunitatea AmpliFY](https://lu.ma/christmas_gathering_Amplify)  
   <sub>AmpliFY ONG · 3 participanți</sub>
 - `17:30` [Comets x Team1: Tax & Regulation for Traders](https://lu.ma/avg73te3)  
-  <sub>COMETS · 90 de participanți</sub>
+  <sub>COMETS · 91 de participanți</sub>
 - `18:00` [FLOW INTO RESTORE](https://lu.ma/j50pth4t)  
   <sub>Giulia Sima · 12 participanți</sub>
 - `18:00` [Formidable Christmas](https://lu.ma/vloftql5)  
   <sub>Gabriel Moncha · 88 de participanți</sub>
 - `18:00` [Leadership in the Age of AI](https://lu.ma/4xymup3t)  
-  <sub>Upskilling the Romanian IT Industry · 56 de participanți</sub>
+  <sub>Upskilling the Romanian IT Industry · 63 de participanți</sub>
 - `18:00` [Private Business Christmas Dinner WIN #40 x GIVENCHY](https://lu.ma/y2tvhqau)  
   <sub>Vlad RBC</sub>
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E19](https://lu.ma/6v1g1oqk)  
@@ -74,22 +53,22 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [DevNight#12 The Year-End Catch-Up](https://lu.ma/x3x6h1of)  
   <sub>Bogdan Iasinovschi</sub>
 - `18:30` [PULSE #65 - JINGLE RUN](https://lu.ma/asup7hbn)  
-  <sub>MuvOutside · 76 de participanți</sub>
+  <sub>MuvOutside · 77 de participanți</sub>
 
 ### Sâmbătă, 19 decembrie
 
 - `14:00` [Cafeaua De Sâmbăta #35 \| București](https://lu.ma/gcty5dua)  
   <sub>Ionut Alexandru Stanciu</sub>
 - `20:00` [Aspire Christmas Ball](https://lu.ma/hf06wl9u)  
-  <sub>Aspire · 67 de participanți</sub>
+  <sub>Aspire · 68 de participanți</sub>
 
 ### Duminică, 20 decembrie
 
-- `09:00` [Tura de duminică Herăstrău](https://lu.ma/hhoa88ee)  
-  <sub>Emily Merdus · 1 participant</sub>
 - `09:00` [Tura de duminică I.O.R.](https://lu.ma/tkr333pv)  
   <sub>Irina Tenovici</sub>
-- `09:00` [Tura de duminică Tineretului](https://lu.ma/7jgcdh67)  
+- `09:00` [Tura de mers Herăstrău](https://lu.ma/hhoa88ee)  
+  <sub>Emily Merdus · 6 participanți</sub>
+- `09:00` [Tura de mers Tineretului](https://lu.ma/7jgcdh67)  
   <sub>Nicoleta Ifrim · 3 participanți</sub>
 - `11:00` [Pauza de cafea… între fete și faptele bune 🐾](https://lu.ma/z9c51qma)  
   <sub>Mihailescu Floriana Elena · 6 participanți</sub>
@@ -117,11 +96,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-13)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-14)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-13)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-14)
 
 ## Despre
 
@@ -135,4 +114,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 13 decembrie 2026*
+*Actualizat: 14 decembrie 2026*
