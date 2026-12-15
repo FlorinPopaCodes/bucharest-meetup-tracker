@@ -4,25 +4,16 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Luni, 14 decembrie
-
-- `15:00` [Drone & Sisteme Autonome \| Meetup Comunitate](https://lu.ma/1ujrl7vu)  
-  <sub>Techcelerator</sub>
-- `18:30` [Founders Club Bucharest](https://lu.ma/aumzsj2r)  
-  <sub>ROTSA | Romanian Tech Startups Association</sub>
-- `19:00` [Remember the Future - Agile Minds Romania 2027 Retrospective](https://lu.ma/uzng90n8)  
-  <sub>Mihai Olaru · 12 participanți</sub>
-
 ### Marți, 15 decembrie
 
 - `17:00` [Christmas Gathering. Întâlnirea ONG-urilor din comunitatea AmpliFY](https://lu.ma/christmas_gathering_Amplify)  
   <sub>AmpliFY ONG · 3 participanți</sub>
 - `17:30` [Comets x Team1: Tax & Regulation for Traders](https://lu.ma/avg73te3)  
-  <sub>COMETS · 103 de participanți</sub>
+  <sub>COMETS · 108 de participanți</sub>
 - `18:00` [FLOW INTO RESTORE](https://lu.ma/j50pth4t)  
   <sub>Giulia Sima · 12 participanți</sub>
 - `18:00` [Formidable Christmas](https://lu.ma/vloftql5)  
-  <sub>Gabriel Moncha · 89 de participanți</sub>
+  <sub>Gabriel Moncha · 95 de participanți</sub>
 - `18:00` [Leadership in the Age of AI](https://lu.ma/4xymup3t)  
   <sub>Upskilling the Romanian IT Industry · 64 de participanți</sub>
 - `18:00` [Private Business Christmas Dinner WIN #40 x GIVENCHY](https://lu.ma/y2tvhqau)  
@@ -33,7 +24,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Miercuri, 16 decembrie
 
 - `18:30` [2026 în retrospectivă: ce a mers, ce m-a costat, ce schimb în 2027](https://lu.ma/n63dyfwg)  
-  <sub>Florentina Greger · 10 participanți</sub>
+  <sub>Florentina Greger · 9 participanți</sub>
 - `18:30` [Chess & Violin – The Christmas Edition](https://lu.ma/esbqa8a2)  
   <sub>THE SQUARE Chess Club</sub>
 - `19:30` [Christmas Get Together](https://lu.ma/z08lvqa2)  
@@ -44,7 +35,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `16:15` [Hacking HR Romania \| The Year-End Edition](https://lu.ma/lps6gp2q)  
   <sub>Luiza Sbircea · 15 participanți</sub>
 - `19:00` [321sport - Alergare pistă Lia Manoliu (avansați + începători) #dela1la21 S24E20](https://lu.ma/kk0ef02a)  
-  <sub>321sport · 7 participanți</sub>
+  <sub>321sport · 8 participanți</sub>
 - `20:00` [▲neomixers Christmas Masquerade 🎭](https://lu.ma/9u4va853)  
   <sub>neomixers by ▲promocrat</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/kpeo6gdg)  
@@ -55,7 +46,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [DevNight#12 The Year-End Catch-Up](https://lu.ma/x3x6h1of)  
   <sub>Bogdan Iasinovschi</sub>
 - `18:30` [PULSE #65 - JINGLE RUN](https://lu.ma/asup7hbn)  
-  <sub>MuvOutside · 78 de participanți</sub>
+  <sub>MuvOutside · 89 de participanți</sub>
 
 ### Sâmbătă, 19 decembrie
 
@@ -64,7 +55,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `14:00` [Cafeaua de Sâmbătă #35 București \| Social Meetup](https://lu.ma/gcty5dua)  
   <sub>Ionut Alexandru Stanciu</sub>
 - `20:00` [Aspire Christmas Ball](https://lu.ma/hf06wl9u)  
-  <sub>Aspire · 68 de participanți</sub>
+  <sub>Aspire · 67 de participanți</sub>
 
 ### Duminică, 20 decembrie
 
@@ -100,11 +91,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-14)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-15)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-14)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-15)
 
 ## Despre
 
@@ -118,4 +109,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 14 decembrie 2026*
+*Actualizat: 15 decembrie 2026*
