@@ -4,23 +4,6 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Marți, 15 decembrie
-
-- `17:00` [Christmas Gathering. Întâlnirea ONG-urilor din comunitatea AmpliFY](https://lu.ma/christmas_gathering_Amplify)  
-  <sub>AmpliFY ONG · 3 participanți</sub>
-- `17:30` [Comets x Team1: Tax & Regulation for Traders](https://lu.ma/avg73te3)  
-  <sub>COMETS · 118 de participanți</sub>
-- `18:00` [FLOW INTO RESTORE](https://lu.ma/j50pth4t)  
-  <sub>Giulia Sima · 13 participanți</sub>
-- `18:00` [Formidable Christmas](https://lu.ma/vloftql5)  
-  <sub>Gabriel Moncha · 106 de participanți</sub>
-- `18:00` [Leadership in the Age of AI](https://lu.ma/4xymup3t)  
-  <sub>Upskilling the Romanian IT Industry · 65 de participanți</sub>
-- `18:00` [Private Business Christmas Dinner WIN #40 x GIVENCHY](https://lu.ma/y2tvhqau)  
-  <sub>Vlad RBC</sub>
-- `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E19](https://lu.ma/6v1g1oqk)  
-  <sub>321sport · 14 participanți</sub>
-
 ### Miercuri, 16 decembrie
 
 - `18:30` [2026 în retrospectivă: ce a mers, ce m-a costat, ce schimb în 2027](https://lu.ma/n63dyfwg)  
@@ -28,7 +11,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [Chess & Violin – The Christmas Edition](https://lu.ma/esbqa8a2)  
   <sub>THE SQUARE Chess Club</sub>
 - `19:30` [Christmas Get Together](https://lu.ma/z08lvqa2)  
-  <sub>Madalina Vechiu · 30 de participanți</sub>
+  <sub>Madalina Vechiu · 32 de participanți</sub>
 
 ### Joi, 17 decembrie
 
@@ -46,7 +29,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [DevNight#12 The Year-End Catch-Up](https://lu.ma/x3x6h1of)  
   <sub>Bogdan Iasinovschi</sub>
 - `18:30` [PULSE #65 - JINGLE RUN](https://lu.ma/asup7hbn)  
-  <sub>MuvOutside · 100 de participanți</sub>
+  <sub>MuvOutside · 105 de participanți</sub>
 
 ### Sâmbătă, 19 decembrie
 
@@ -82,7 +65,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Marți, 22 decembrie
 
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E21](https://lu.ma/54cf173p)  
-  <sub>321sport · 3 participanți</sub>
+  <sub>321sport · 4 participanți</sub>
 
 ### Duminică, 27 decembrie
 
@@ -97,11 +80,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-15)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-16)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-15)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-16)
 
 ## Despre
 
@@ -115,4 +98,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 15 decembrie 2026*
+*Actualizat: 16 decembrie 2026*
