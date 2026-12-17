@@ -7,11 +7,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Joi, 17 decembrie
 
 - `16:15` [Hacking HR Romania \| The Year-End Edition](https://lu.ma/lps6gp2q)  
-  <sub>Luiza Sbircea · 15 participanți</sub>
+  <sub>Luiza Sbircea · 16 participanți</sub>
 - `18:00` [A Very Romanian Monkemas](https://lu.ma/ewmnq72f)  
   <sub>Bibsee MonkeDAO · 11 participanți</sub>
 - `19:00` [321sport - Alergare pistă Lia Manoliu (avansați + începători) #dela1la21 S24E20](https://lu.ma/kk0ef02a)  
-  <sub>321sport · 20 de participanți</sub>
+  <sub>321sport · 32 de participanți</sub>
 - `20:00` [▲neomixers Christmas Masquerade 🎭](https://lu.ma/9u4va853)  
   <sub>neomixers by ▲promocrat</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/kpeo6gdg)  
@@ -19,10 +19,12 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ### Vineri, 18 decembrie
 
+- `10:15` [Coffee-working session](https://lu.ma/7itfh1ld)  
+  <sub>Sebastian E. · 3 participanți</sub>
 - `18:30` [DevNight#12 The Year-End Catch-Up](https://lu.ma/x3x6h1of)  
   <sub>Bogdan Iasinovschi</sub>
 - `18:30` [PULSE #65 - JINGLE RUN](https://lu.ma/asup7hbn)  
-  <sub>MuvOutside · 121 de participanți</sub>
+  <sub>MuvOutside · 127 de participanți</sub>
 
 ### Sâmbătă, 19 decembrie
 
@@ -34,13 +36,15 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
   <sub>Opera Comică pentru Copii</sub>
 - `14:00` [Cafeaua de Sâmbătă #35 București \| Social Meetup](https://lu.ma/gcty5dua)  
   <sub>Ionut Alexandru Stanciu</sub>
+- `18:00` [Traders & Influencers](https://lu.ma/srgy9t84)  
+  <sub>Armando Goldman Laszlo</sub>
 - `20:00` [Aspire Christmas Ball](https://lu.ma/hf06wl9u)  
   <sub>Aspire · 69 de participanți</sub>
 
 ### Duminică, 20 decembrie
 
 - `09:00` [Alergare 321sport x Good Routine](https://lu.ma/p8fqvxyv)  
-  <sub>321sport · 19 participanți</sub>
+  <sub>321sport · 24 de participanți</sub>
 - `09:00` [Tura de mers Herăstrău](https://lu.ma/hhoa88ee)  
   <sub>Emily Merdus · 10 participanți</sub>
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/tkr333pv)  
@@ -48,13 +52,13 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `09:00` [Tura de mers Tineretului](https://lu.ma/7jgcdh67)  
   <sub>Nicoleta Ifrim · 6 participanți</sub>
 - `11:00` [🎨 Creative Connections – Christmas Edition: A Free Social Art Workshop 🎄](https://lu.ma/r0ry8d5m)  
-  <sub>Bucharest Urban Hikes and Heartfelt Conversations · 4 participanți</sub>
+  <sub>Bucharest Urban Hikes and Heartfelt Conversations · 6 participanți</sub>
 - `11:00` [Pauza de cafea… între fete și faptele bune 🐾](https://lu.ma/z9c51qma)  
-  <sub>Mihailescu Floriana Elena · 9 participanți</sub>
+  <sub>Mihailescu Floriana Elena · 10 participanți</sub>
 - `13:30` [FILM DUBLAT - Pinocchio](https://lu.ma/cj6aael2)  
   <sub>Opera Comică pentru Copii</sub>
 - `14:00` [Ice Skating Together](https://lu.ma/qja5vhm2)  
-  <sub>Oportune · 3 participanți</sub>
+  <sub>Oportune · 6 participanți</sub>
 
 ### Luni, 21 decembrie
 
@@ -68,7 +72,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `13:30` [FILM DUBLAT - Polar Express](https://lu.ma/wzh2xvqg)  
   <sub>Opera Comică pentru Copii</sub>
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E21](https://lu.ma/54cf173p)  
-  <sub>321sport · 5 participanți</sub>
+  <sub>321sport · 6 participanți</sub>
 
 ### Duminică, 27 decembrie
 
