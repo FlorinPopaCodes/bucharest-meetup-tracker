@@ -4,19 +4,6 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Joi, 17 decembrie
-
-- `16:15` [Hacking HR Romania \| The Year-End Edition](https://lu.ma/lps6gp2q)  
-  <sub>Luiza Sbircea · 16 participanți</sub>
-- `18:00` [A Very Romanian Monkemas](https://lu.ma/ewmnq72f)  
-  <sub>Bibsee MonkeDAO · 11 participanți</sub>
-- `19:00` [321sport - Alergare pistă Lia Manoliu (avansați + începători) #dela1la21 S24E20](https://lu.ma/kk0ef02a)  
-  <sub>321sport · 32 de participanți</sub>
-- `20:00` [▲neomixers Christmas Masquerade 🎭](https://lu.ma/9u4va853)  
-  <sub>neomixers by ▲promocrat</sub>
-- `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/kpeo6gdg)  
-  <sub>Sorin Matei · 11 participanți</sub>
-
 ### Vineri, 18 decembrie
 
 - `10:15` [Coffee-working session](https://lu.ma/7itfh1ld)  
@@ -24,7 +11,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [DevNight#12 The Year-End Catch-Up](https://lu.ma/x3x6h1of)  
   <sub>Bogdan Iasinovschi</sub>
 - `18:30` [PULSE #65 - JINGLE RUN](https://lu.ma/asup7hbn)  
-  <sub>MuvOutside · 127 de participanți</sub>
+  <sub>MuvOutside · 129 de participanți</sub>
 
 ### Sâmbătă, 19 decembrie
 
@@ -39,16 +26,16 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:00` [Traders & Influencers](https://lu.ma/srgy9t84)  
   <sub>Armando Goldman Laszlo</sub>
 - `20:00` [Aspire Christmas Ball](https://lu.ma/hf06wl9u)  
-  <sub>Aspire · 69 de participanți</sub>
+  <sub>Aspire · 70 de participanți</sub>
 
 ### Duminică, 20 decembrie
 
 - `09:00` [Alergare 321sport x Good Routine](https://lu.ma/p8fqvxyv)  
-  <sub>321sport · 24 de participanți</sub>
+  <sub>321sport · 28 de participanți</sub>
 - `09:00` [Tura de mers Herăstrău](https://lu.ma/hhoa88ee)  
-  <sub>Emily Merdus · 10 participanți</sub>
+  <sub>Emily Merdus · 11 participanți</sub>
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/tkr333pv)  
-  <sub>Irina Tenovici · 3 participanți</sub>
+  <sub>Irina Tenovici · 4 participanți</sub>
 - `09:00` [Tura de mers Tineretului](https://lu.ma/7jgcdh67)  
   <sub>Nicoleta Ifrim · 6 participanți</sub>
 - `11:00` [🎨 Creative Connections – Christmas Edition: A Free Social Art Workshop 🎄](https://lu.ma/r0ry8d5m)  
@@ -65,7 +52,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `13:30` [FILM DUBLAT - Primul Crăciun](https://lu.ma/umhisu0u)  
   <sub>Opera Comică pentru Copii</sub>
 - `19:00` [Tech Entrepreneurs 🚀](https://lu.ma/ouf9sr82)  
-  <sub>Alina Vandenberghe · 10 participanți</sub>
+  <sub>Alina Vandenberghe · 11 participanți</sub>
 
 ### Marți, 22 decembrie
 
@@ -87,11 +74,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-17)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-18)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-17)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-18)
 
 ## Despre
 
@@ -105,4 +92,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 17 decembrie 2026*
+*Actualizat: 18 decembrie 2026*
