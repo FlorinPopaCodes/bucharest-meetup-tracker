@@ -11,12 +11,12 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:30` [DevNight#12 The Year-End Catch-Up](https://lu.ma/x3x6h1of)  
   <sub>Bogdan Iasinovschi</sub>
 - `18:30` [PULSE #65 - JINGLE RUN](https://lu.ma/asup7hbn)  
-  <sub>MuvOutside · 129 de participanți</sub>
+  <sub>MuvOutside · 133 de participanți</sub>
 
 ### Sâmbătă, 19 decembrie
 
 - `10:15` [Bucharest Bookshop Trail: Winter Walk & 6 Bookshop Stops 📚☕✨🚶](https://lu.ma/mh4i0dgb)  
-  <sub>Bucharest Urban Hikes and Heartfelt Conversations · 6 participanți</sub>
+  <sub>Bucharest Urban Hikes and Heartfelt Conversations · 7 participanți</sub>
 - `11:30` [Christmas Coffee Drinks](https://lu.ma/547nexdx)  
   <sub>Eliza Marin · 7 participanți</sub>
 - `13:30` [FILM DUBLAT - Spărgătorul de Nuci și cele Patru Tărâmuri](https://lu.ma/uunhpnqj)  
@@ -31,17 +31,17 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Duminică, 20 decembrie
 
 - `09:00` [Alergare 321sport x Good Routine](https://lu.ma/p8fqvxyv)  
-  <sub>321sport · 28 de participanți</sub>
+  <sub>321sport · 31 de participanți</sub>
 - `09:00` [Tura de mers Herăstrău](https://lu.ma/hhoa88ee)  
-  <sub>Emily Merdus · 11 participanți</sub>
+  <sub>Emily Merdus · 14 participanți</sub>
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/tkr333pv)  
   <sub>Irina Tenovici · 4 participanți</sub>
 - `09:00` [Tura de mers Tineretului](https://lu.ma/7jgcdh67)  
-  <sub>Nicoleta Ifrim · 6 participanți</sub>
+  <sub>Nicoleta Ifrim · 7 participanți</sub>
 - `11:00` [🎨 Creative Connections – Christmas Edition: A Free Social Art Workshop 🎄](https://lu.ma/r0ry8d5m)  
   <sub>Bucharest Urban Hikes and Heartfelt Conversations · 6 participanți</sub>
 - `11:00` [Pauza de cafea… între fete și faptele bune 🐾](https://lu.ma/z9c51qma)  
-  <sub>Mihailescu Floriana Elena · 10 participanți</sub>
+  <sub>Mihailescu Floriana Elena · 11 participanți</sub>
 - `13:30` [FILM DUBLAT - Pinocchio](https://lu.ma/cj6aael2)  
   <sub>Opera Comică pentru Copii</sub>
 - `14:00` [Ice Skating Together](https://lu.ma/qja5vhm2)  
@@ -59,7 +59,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `13:30` [FILM DUBLAT - Polar Express](https://lu.ma/wzh2xvqg)  
   <sub>Opera Comică pentru Copii</sub>
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E21](https://lu.ma/54cf173p)  
-  <sub>321sport · 6 participanți</sub>
+  <sub>321sport · 7 participanți</sub>
 
 ### Duminică, 27 decembrie
 

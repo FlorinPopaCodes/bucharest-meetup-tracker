@@ -1,129 +1,6 @@
 {
   "geo": [
     {
-      "api_id": "evt-aP0sg3755snif2c",
-      "event": {
-        "api_id": "evt-aP0sg3755snif2c",
-        "calendar_api_id": "cal-6BGO6bOhfIM1vGg",
-        "end_at": "2026-12-18T13:00:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Coffee-working session",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": true,
-        "social_image_url": "https://images.lumacdn.com/event-social/my/b9fca8f7-9e3c-4298-a3f6-ec6512968307.png",
-        "start_at": "2026-12-18T08:15:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "7itfh1ld",
-        "user_api_id": "usr-ROzojvtgk309hC9",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "București",
-          "type": "google",
-          "region": "București",
-          "address": "Handsome Monk Coffee Roastery",
-          "country": "Romania",
-          "place_id": "ChIJy4s9aGr_sUAR4GGZTn4Kr-8",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": "București",
-              "address": "Handsome Monk Coffee Roastery",
-              "country": "România",
-              "city_state": "București, România",
-              "sublocality": "Bucureşti Sectorul 3",
-              "full_address": "Handsome Monk Coffee Roastery, Strada Dristorului 60, 031537 București, România",
-              "region_short": "București",
-              "short_address": "Strada Dristorului 60, București"
-            },
-            "en-GB": {
-              "city": "București",
-              "region": "București",
-              "address": "Handsome Monk Coffee Roastery",
-              "country": "Romania",
-              "city_state": "București, Romania",
-              "sublocality": "Bucureşti Sectorul 3",
-              "full_address": "Handsome Monk Coffee Roastery, Strada Dristorului 60, 031537 București, Romania",
-              "region_short": "București",
-              "short_address": "Strada Dristorului 60, București"
-            },
-            "en": {
-              "full_address": "Handsome Monk Coffee Roastery, Strada Dristorului 60, 031537 București, Romania",
-              "short_address": "Strada Dristorului 60, București",
-              "address": "Handsome Monk Coffee Roastery",
-              "sublocality": "Bucureşti Sectorul 3",
-              "city": "București",
-              "region": "București",
-              "country": "Romania",
-              "city_state": "București, Romania",
-              "region_short": "București"
-            }
-          },
-          "city_state": "București, Romania",
-          "description": "",
-          "sublocality": "Bucureşti Sectorul 3",
-          "country_code": "RO",
-          "full_address": "Handsome Monk Coffee Roastery, Strada Dristorului 60, 031537 București, Romania",
-          "region_short": "București",
-          "short_address": "Strada Dristorului 60, București",
-          "place_coordinate": {
-            "latitude": 44.426933399999996,
-            "longitude": 26.1344939
-          },
-          "apple_maps_place_id": "I9C3EFCB81E04FEF7",
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 26.1344939,
-          "latitude": 44.426933399999996
-        },
-        "waitlist_enabled": true,
-        "waitlist_status": "active"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-6BGO6bOhfIM1vGg",
-        "coordinate": null,
-        "description_short": "Compact coffee-working group for digital nomads",
-        "end_date": null,
-        "is_verified": false,
-        "location": null,
-        "name": "Nomad Coffee Sessions",
-        "personal_user_api_id": null,
-        "slug": "ncs",
-        "start_date": null,
-        "website": "https://bearou.com",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": null
-      },
-      "start_at": "2026-12-18T08:15:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-ROzojvtgk309hC9",
-          "name": "Sebastian E.",
-          "username": "seberh"
-        }
-      ],
-      "guest_count": 3,
-      "ticket_count": 3,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "require_approval": true
-      },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null
-    },
-    {
       "api_id": "evt-xlDRpeoCbJndfrG",
       "event": {
         "api_id": "evt-xlDRpeoCbJndfrG",
@@ -278,8 +155,8 @@
         "max_price": null,
         "require_approval": true
       },
-      "registration_availability": "open",
-      "waitlist_active": false,
+      "registration_availability": "waitlist",
+      "waitlist_active": true,
       "featured_city": null
     },
     {
@@ -308,40 +185,40 @@
           "city": "București",
           "type": "google",
           "region": "București",
-          "address": "Paine goala",
+          "address": "Holocaust-Mahnmal",
           "country": "Romania",
-          "place_id": "ChIJtbuUCQD_sUAR-DsBAuwMvkA",
+          "place_id": "ChIJzZJ3lkH_sUARjeATSPbXg5U",
           "localized": {
             "ro": {
               "city": "București",
               "region": "București",
-              "address": "Paine goala",
+              "address": "Holocaust-Mahnmal",
               "country": "România",
               "city_state": "București, România",
               "sublocality": "Bucureşti Sectorul 5",
-              "full_address": "Paine goala, Strada Ion Brezoianu 10, 030167 București, România",
+              "full_address": "Holocaust-Mahnmal, Strada Ion Brezoianu, 030167 București, România",
               "region_short": "București",
-              "short_address": "Strada Ion Brezoianu 10, București"
+              "short_address": "Strada Ion Brezoianu, București"
             }
           },
           "city_state": "București, Romania",
-          "description": "",
+          "description": "Strada Ion Brezoianu 2",
           "sublocality": "Bucureşti Sectorul 5",
           "country_code": "RO",
-          "full_address": "Paine goala, Strada Ion Brezoianu 10, 030167 București, Romania",
+          "full_address": "Holocaust-Mahnmal, Strada Ion Brezoianu, 030167 București, Romania",
           "region_short": "București",
-          "short_address": "Strada Ion Brezoianu 10, București",
+          "short_address": "Strada Ion Brezoianu, București",
           "place_coordinate": {
-            "latitude": 44.4339405,
-            "longitude": 26.095090499999998
+            "latitude": 44.432998399999995,
+            "longitude": 26.0942865
           },
-          "apple_maps_place_id": "IFE81B55FE099332A",
+          "apple_maps_place_id": null,
           "mode": "shown"
         },
         "geo_address_visibility": "public",
         "coordinate": {
-          "longitude": 26.095090499999998,
-          "latitude": 44.4339405
+          "longitude": 26.0942865,
+          "latitude": 44.432998399999995
         },
         "waitlist_enabled": false,
         "waitlist_status": "disabled"
@@ -375,8 +252,8 @@
           "username": "muvoutside"
         }
       ],
-      "guest_count": 129,
-      "ticket_count": 129,
+      "guest_count": 133,
+      "ticket_count": 133,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -394,7 +271,7 @@
         "calendar_api_id": "cal-SfBa10g2BlLhfsd",
         "end_at": "2026-12-19T11:15:00.000Z",
         "event_type": "independent",
-        "hide_rsvp": false,
+        "hide_rsvp": true,
         "location_type": "offline",
         "name": "Bucharest Bookshop Trail: Winter Walk & 6 Bookshop Stops 📚☕✨🚶",
         "one_to_one": true,
@@ -469,15 +346,15 @@
           "username": null
         }
       ],
-      "guest_count": 6,
-      "ticket_count": 6,
+      "guest_count": 7,
+      "ticket_count": 7,
       "ticket_info": {
         "price": null,
         "is_free": true,
         "max_price": null,
         "require_approval": true
       },
-      "registration_availability": "open",
+      "registration_availability": "sold-out",
       "waitlist_active": false,
       "featured_city": null
     },
@@ -488,7 +365,7 @@
         "calendar_api_id": "cal-ubQ6KdKP67V2NJD",
         "end_at": "2026-12-19T13:30:00.000Z",
         "event_type": "independent",
-        "hide_rsvp": false,
+        "hide_rsvp": true,
         "location_type": "offline",
         "name": "FILM DUBLAT - Spărgătorul de Nuci și cele Patru Tărâmuri",
         "one_to_one": true,
@@ -578,117 +455,7 @@
         "max_price": null,
         "require_approval": false
       },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null
-    },
-    {
-      "api_id": "evt-qgxBTovR6IqXoJX",
-      "event": {
-        "api_id": "evt-qgxBTovR6IqXoJX",
-        "calendar_api_id": "cal-rWlQe2vrdPtmXuZ",
-        "end_at": "2026-12-19T19:00:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Traders & Influencers",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/kd/a01fe9eb-65dc-424f-8993-9a010599fd90.png",
-        "start_at": "2026-12-19T16:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "srgy9t84",
-        "user_api_id": "usr-jnGXBvrQSJXRX3N",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "București",
-          "type": "google",
-          "region": "București",
-          "address": "The Vault",
-          "country": "Romania",
-          "place_id": "ChIJmyW_eh7_sUARm80WyYfdLeA",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": "București",
-              "address": "The Vault",
-              "country": "România",
-              "city_state": "București, România",
-              "sublocality": "Centrul Vechi",
-              "full_address": "The Vault, Strada Doamnei 2, 030167 București, România",
-              "region_short": "București",
-              "short_address": "Palatul Marmorosch Blank, Strada Doamnei 2, București"
-            }
-          },
-          "city_state": "București, Romania",
-          "description": "Hotel Marmorosch",
-          "sublocality": "Old Town",
-          "country_code": "RO",
-          "full_address": "The Vault, Strada Doamnei 2, 030167 București, Romania",
-          "region_short": "București",
-          "short_address": "Palatul Marmorosch Blank, Strada Doamnei 2, București",
-          "place_coordinate": {
-            "latitude": 44.4338671,
-            "longitude": 26.098886300000004
-          },
-          "apple_maps_place_id": "IAF07AFC07323F6E8",
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 26.098886300000004,
-          "latitude": 44.4338671
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-rWlQe2vrdPtmXuZ",
-        "coordinate": null,
-        "description_short": null,
-        "end_date": null,
-        "is_verified": false,
-        "location": null,
-        "name": "Personal",
-        "personal_user_api_id": "usr-jnGXBvrQSJXRX3N",
-        "slug": null,
-        "start_date": null,
-        "website": null,
-        "is_personal": true,
-        "personal_user": {
-          "api_id": "usr-jnGXBvrQSJXRX3N",
-          "name": "Armando Goldman Laszlo",
-          "username": "armandogoldman"
-        },
-        "timezone": null
-      },
-      "start_at": "2026-12-19T16:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-jnGXBvrQSJXRX3N",
-          "name": "Armando Goldman Laszlo",
-          "username": "armandogoldman"
-        },
-        {
-          "api_id": "usr-6nzAGY2SqxykCEO",
-          "name": "Bogdan-Nicolae Albu",
-          "username": null
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "require_approval": true
-      },
-      "registration_availability": "open",
+      "registration_availability": "sold-out",
       "waitlist_active": false,
       "featured_city": null
     },
@@ -947,8 +714,8 @@
           "username": "321sport"
         }
       ],
-      "guest_count": 28,
-      "ticket_count": 28,
+      "guest_count": 31,
+      "ticket_count": 31,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1029,8 +796,8 @@
           "username": null
         }
       ],
-      "guest_count": 11,
-      "ticket_count": 11,
+      "guest_count": 14,
+      "ticket_count": 14,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1251,8 +1018,8 @@
           "username": null
         }
       ],
-      "guest_count": 6,
-      "ticket_count": 6,
+      "guest_count": 7,
+      "ticket_count": 7,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1487,8 +1254,8 @@
           "username": null
         }
       ],
-      "guest_count": 10,
-      "ticket_count": 10,
+      "guest_count": 11,
+      "ticket_count": 11,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2149,8 +1916,8 @@
           "username": "321sport"
         }
       ],
-      "guest_count": 6,
-      "ticket_count": 6,
+      "guest_count": 7,
+      "ticket_count": 7,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2637,8 +2404,8 @@
           "username": null
         }
       ],
-      "guest_count": 8,
-      "ticket_count": 8,
+      "guest_count": 9,
+      "ticket_count": 9,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2907,6 +2674,131 @@
         "is_free": true,
         "max_price": null,
         "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-HXkVPXEnBaR3Pge",
+      "event": {
+        "api_id": "evt-HXkVPXEnBaR3Pge",
+        "calendar_api_id": "cal-i6safuEqWFPKO7T",
+        "end_at": "2027-01-26T18:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Growth, Tested: Would You Bet on This?",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/lv/8c7302dd-b2ce-4115-81b6-d2e67d3eb134.png",
+        "start_at": "2027-01-26T14:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "lp22zvou",
+        "user_api_id": "usr-Mnr3hR36QmD94oz",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "UiPath Robotic Process Automation",
+          "country": "Romania",
+          "place_id": "ChIJB7M9SlP_sUAR73noziUtCxM",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "UiPath Robotic Process Automation",
+              "country": "România",
+              "city_state": "București, București",
+              "sublocality": "Dorobanți",
+              "full_address": "UiPath Robotic Process Automation, Strada Căderea Bastiliei 39, 010613 București, România",
+              "short_address": "Strada Căderea Bastiliei 39, București"
+            }
+          },
+          "city_state": "București, București",
+          "description": "Enter through Intrarea Anasonului of the Landmark Office Building. The event will take place on the ground floor, near the reception area.",
+          "sublocality": "Dorobanți",
+          "country_code": "RO",
+          "full_address": "UiPath Robotic Process Automation, Strada Căderea Bastiliei 39, 010613 București, Romania",
+          "short_address": "Strada Căderea Bastiliei 39, București",
+          "place_coordinate": null,
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.095843799999997,
+          "latitude": 44.4503482
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-i6safuEqWFPKO7T",
+        "coordinate": {
+          "longitude": -0.12758619999999998,
+          "latitude": 51.5072178
+        },
+        "description_short": "",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "London",
+          "region": "England",
+          "country": "United Kingdom",
+          "place_id": "ChIJdd4hrwug2EcRmSrV3Vo6llI",
+          "timezone": "Europe/London",
+          "localized": {
+            "en-GB": {
+              "city": "London",
+              "region": "England",
+              "country": "United Kingdom"
+            }
+          },
+          "country_code": "GB"
+        },
+        "name": "BeeGlobal",
+        "personal_user_api_id": null,
+        "slug": "beeglobal",
+        "start_date": null,
+        "website": "https://beeglobal.co/",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/London"
+      },
+      "start_at": "2027-01-26T14:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-Mnr3hR36QmD94oz",
+          "name": "Calin Buzan",
+          "username": null
+        },
+        {
+          "api_id": "usr-ZoAyTGEG7G5tUnu",
+          "name": "Razvan Stoica",
+          "username": null
+        }
+      ],
+      "guest_count": 9,
+      "ticket_count": 9,
+      "ticket_info": {
+        "price": {
+          "cents": 5000,
+          "currency": "ron",
+          "is_flexible": false
+        },
+        "is_free": false,
+        "max_price": {
+          "cents": 12500,
+          "currency": "ron"
+        },
         "require_approval": false
       },
       "registration_availability": "open",
