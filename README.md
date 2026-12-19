@@ -17,18 +17,18 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `18:00` [Traders & Influencers](https://lu.ma/srgy9t84)  
   <sub>Armando Goldman Laszlo</sub>
 - `20:00` [Aspire Christmas Ball](https://lu.ma/hf06wl9u)  
-  <sub>Aspire · 71 de participanți</sub>
+  <sub>Aspire · 73 de participanți</sub>
 
 ### Duminică, 20 decembrie
 
 - `09:00` [Alergare 321sport x Good Routine](https://lu.ma/p8fqvxyv)  
-  <sub>321sport · 33 de participanți</sub>
+  <sub>321sport · 41 de participanți</sub>
 - `09:00` [Tura de mers Herăstrău](https://lu.ma/hhoa88ee)  
-  <sub>Emily Merdus · 12 participanți</sub>
+  <sub>Emily Merdus · 16 participanți</sub>
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/tkr333pv)  
-  <sub>Irina Tenovici · 4 participanți</sub>
+  <sub>Irina Tenovici · 11 participanți</sub>
 - `09:00` [Tura de mers Tineretului](https://lu.ma/7jgcdh67)  
-  <sub>Nicoleta Ifrim · 9 participanți</sub>
+  <sub>Nicoleta Ifrim · 14 participanți</sub>
 - `11:00` [🎨 Creative Connections – Christmas Edition: A Free Social Art Workshop 🎄](https://lu.ma/r0ry8d5m)  
   <sub>Bucharest Urban Hikes and Heartfelt Conversations · 8 participanți</sub>
 - `11:00` [Pauza de cafea… între fete și faptele bune 🐾](https://lu.ma/z9c51qma)  
@@ -36,7 +36,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `13:30` [FILM DUBLAT - Pinocchio](https://lu.ma/cj6aael2)  
   <sub>Opera Comică pentru Copii</sub>
 - `14:00` [Ice Skating Together](https://lu.ma/qja5vhm2)  
-  <sub>Oportune · 7 participanți</sub>
+  <sub>Oportune · 8 participanți</sub>
 
 ### Luni, 21 decembrie
 
@@ -57,7 +57,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Miercuri, 23 decembrie
 
 - `18:00` [PULSE #67 - Ugly Sweater Xmas Party](https://lu.ma/iq1cb5tl)  
-  <sub>MuvOutside · 17 participanți</sub>
+  <sub>MuvOutside · 31 de participanți</sub>
 
 ### Duminică, 27 decembrie
 

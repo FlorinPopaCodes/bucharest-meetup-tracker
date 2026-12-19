@@ -1,201 +1,6 @@
 {
   "geo": [
     {
-      "api_id": "evt-UHx7vjQWNMzQ3o4",
-      "event": {
-        "api_id": "evt-UHx7vjQWNMzQ3o4",
-        "calendar_api_id": "cal-SfBa10g2BlLhfsd",
-        "end_at": "2026-12-19T11:15:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": true,
-        "location_type": "offline",
-        "name": "Bucharest Bookshop Trail: Winter Walk & 6 Bookshop Stops 📚☕✨🚶",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": true,
-        "social_image_url": "https://images.lumacdn.com/event-social/d8/9439241d-4ab3-4073-9eff-c91027c58d90.png",
-        "start_at": "2026-12-19T08:15:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "mh4i0dgb",
-        "user_api_id": "usr-Clavlfj9CU0bQEW",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "mode": "obfuscated",
-          "city": "București",
-          "city_state": "București, Romania",
-          "sublocality": "Piata Romana",
-          "country": "Romania",
-          "country_code": "RO",
-          "region": "București",
-          "region_short": "București"
-        },
-        "geo_address_visibility": "guests-only",
-        "coordinate": {
-          "latitude": 44.44520938759002,
-          "longitude": 26.094997749854272
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-SfBa10g2BlLhfsd",
-        "coordinate": {
-          "longitude": 26.1025384,
-          "latitude": 44.426767399999996
-        },
-        "description_short": "Urban walks, hikes, social gatherings and creative workshops in Bucharest. Meet new people, make connections and enjoy new experiences together! 🎒🚶‍♀️🎨✨",
-        "end_date": null,
-        "is_verified": false,
-        "location": {
-          "city": "Bucharest",
-          "region": null,
-          "country": "Romania",
-          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
-          "timezone": "Europe/Bucharest",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": null,
-              "country": "România"
-            }
-          },
-          "country_code": "RO"
-        },
-        "name": "Bucharest Urban Hikes and Heartfelt Conversations",
-        "personal_user_api_id": null,
-        "slug": "bucharestheartfelt",
-        "start_date": null,
-        "website": null,
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": "Europe/Bucharest"
-      },
-      "start_at": "2026-12-19T08:15:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-Clavlfj9CU0bQEW",
-          "name": "Bucharest Urban Hikes and Heartfelt Conversations",
-          "username": null
-        }
-      ],
-      "guest_count": 7,
-      "ticket_count": 7,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "require_approval": true
-      },
-      "registration_availability": "sold-out",
-      "waitlist_active": false,
-      "featured_city": null
-    },
-    {
-      "api_id": "evt-jFDSNRB96Y9K7Al",
-      "event": {
-        "api_id": "evt-jFDSNRB96Y9K7Al",
-        "calendar_api_id": "cal-ubQ6KdKP67V2NJD",
-        "end_at": "2026-12-19T13:30:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": true,
-        "location_type": "offline",
-        "name": "FILM DUBLAT - Spărgătorul de Nuci și cele Patru Tărâmuri",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/26/491d237c-bc60-49e3-b8fe-f2a4b34722e8.png",
-        "start_at": "2026-12-19T11:30:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "uunhpnqj",
-        "user_api_id": "usr-HzqmGD8SKFaK1Gv",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "București",
-          "type": "google",
-          "region": "București",
-          "address": "Calea Giulești 16",
-          "country": "Romania",
-          "place_id": "ChIJW52jn4wBskARdni2Q9T6BZQ",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": "București",
-              "address": "Calea Giulești 16",
-              "country": "România",
-              "city_state": "București, România",
-              "sublocality": "Bucureşti Sectorul 6",
-              "full_address": "Calea Giulești 16, 060276 București, România",
-              "region_short": "București",
-              "short_address": "Calea Giulești 16, București"
-            }
-          },
-          "city_state": "București, Romania",
-          "description": "",
-          "sublocality": "Bucureşti Sectorul 6",
-          "country_code": "RO",
-          "full_address": "Calea Giulești 16, 060276 București, Romania",
-          "region_short": "București",
-          "short_address": "Calea Giulești 16, București",
-          "place_coordinate": {
-            "latitude": 44.4549965,
-            "longitude": 26.057503
-          },
-          "apple_maps_place_id": null,
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 26.057503,
-          "latitude": 44.4549965
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-ubQ6KdKP67V2NJD",
-        "coordinate": null,
-        "description_short": "Între 19 și 22 decembrie, vă invităm să descoperiți împreună patru povești de iarnă, pe marele ecran.\n\n🎟️ Participarea este gratuită, în baza înscrierii prealabile, în limita locurilor disponibile.",
-        "end_date": null,
-        "is_verified": false,
-        "location": null,
-        "name": "Cinema de Crăciun la Opera Comică pentru Copii",
-        "personal_user_api_id": null,
-        "slug": "FILMOCC",
-        "start_date": null,
-        "website": null,
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": null
-      },
-      "start_at": "2026-12-19T11:30:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-HzqmGD8SKFaK1Gv",
-          "name": "Opera Comică pentru Copii",
-          "username": null
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "require_approval": false
-      },
-      "registration_availability": "sold-out",
-      "waitlist_active": false,
-      "featured_city": null
-    },
-    {
       "api_id": "evt-xX7GxLZG6sCQE7f",
       "event": {
         "api_id": "evt-xX7GxLZG6sCQE7f",
@@ -310,8 +115,8 @@
           "username": null
         }
       ],
-      "guest_count": 71,
-      "ticket_count": 71,
+      "guest_count": 73,
+      "ticket_count": 73,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -450,8 +255,8 @@
           "username": "321sport"
         }
       ],
-      "guest_count": 33,
-      "ticket_count": 33,
+      "guest_count": 41,
+      "ticket_count": 41,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -532,8 +337,8 @@
           "username": null
         }
       ],
-      "guest_count": 12,
-      "ticket_count": 12,
+      "guest_count": 16,
+      "ticket_count": 16,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -633,8 +438,8 @@
           "username": null
         }
       ],
-      "guest_count": 4,
-      "ticket_count": 4,
+      "guest_count": 11,
+      "ticket_count": 11,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -754,8 +559,8 @@
           "username": null
         }
       ],
-      "guest_count": 9,
-      "ticket_count": 9,
+      "guest_count": 14,
+      "ticket_count": 14,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1009,7 +814,7 @@
         "calendar_api_id": "cal-ubQ6KdKP67V2NJD",
         "end_at": "2026-12-20T13:30:00.000Z",
         "event_type": "independent",
-        "hide_rsvp": false,
+        "hide_rsvp": true,
         "location_type": "offline",
         "name": "FILM DUBLAT - Pinocchio",
         "one_to_one": true,
@@ -1099,7 +904,7 @@
         "max_price": null,
         "require_approval": false
       },
-      "registration_availability": "open",
+      "registration_availability": "sold-out",
       "waitlist_active": false,
       "featured_city": null
     },
@@ -1207,8 +1012,8 @@
           "username": null
         }
       ],
-      "guest_count": 7,
-      "ticket_count": 7,
+      "guest_count": 8,
+      "ticket_count": 8,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1226,7 +1031,7 @@
         "calendar_api_id": "cal-ubQ6KdKP67V2NJD",
         "end_at": "2026-12-21T13:30:00.000Z",
         "event_type": "independent",
-        "hide_rsvp": false,
+        "hide_rsvp": true,
         "location_type": "offline",
         "name": "FILM DUBLAT - Primul Crăciun",
         "one_to_one": true,
@@ -1316,7 +1121,7 @@
         "max_price": null,
         "require_approval": false
       },
-      "registration_availability": "open",
+      "registration_availability": "sold-out",
       "waitlist_active": false,
       "featured_city": null
     },
@@ -1556,7 +1361,7 @@
         "calendar_api_id": "cal-ubQ6KdKP67V2NJD",
         "end_at": "2026-12-22T13:30:00.000Z",
         "event_type": "independent",
-        "hide_rsvp": false,
+        "hide_rsvp": true,
         "location_type": "offline",
         "name": "FILM DUBLAT - Polar Express",
         "one_to_one": true,
@@ -1646,7 +1451,7 @@
         "max_price": null,
         "require_approval": false
       },
-      "registration_availability": "open",
+      "registration_availability": "sold-out",
       "waitlist_active": false,
       "featured_city": null
     },
@@ -1880,8 +1685,8 @@
           "username": "muvoutside"
         }
       ],
-      "guest_count": 17,
-      "ticket_count": 17,
+      "guest_count": 31,
+      "ticket_count": 31,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -3338,8 +3143,8 @@
           "username": null
         }
       ],
-      "guest_count": 12,
-      "ticket_count": 12,
+      "guest_count": 13,
+      "ticket_count": 13,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -3352,651 +3157,5 @@
     }
   ],
   "calendar:turadeduminica": [],
-  "calendar:CafeauaDeSambata": [
-    {
-      "api_id": "calev-10koHACVVey1qFd",
-      "event": {
-        "api_id": "evt-MsJGKRqNhn57xn7",
-        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-        "end_at": "2026-12-19T14:00:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Cafeaua de Sâmbătă #10 Brașov | Social Meetup",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/az/19ee5c76-e108-441b-a952-5daa898e3480.png",
-        "start_at": "2026-12-19T11:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "58f9lqik",
-        "user_api_id": "usr-qvDXAFqTEFvT4tG",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "Brașov",
-          "type": "google",
-          "region": "Județul Brașov",
-          "address": "Purpur Coffee",
-          "country": "Romania",
-          "place_id": "ChIJqYuBs_lbs0ARSZJELd4v3y4",
-          "localized": {
-            "ro": {
-              "city": "Brașov",
-              "region": "Județul Brașov",
-              "address": "Purpur Coffee",
-              "country": "România",
-              "city_state": "Brașov, România",
-              "sublocality": "Centrul Nou",
-              "full_address": "Purpur Coffee, Bulevardul 15 Noiembrie 25, 500096 Brașov, România",
-              "region_short": "BV",
-              "short_address": "Bulevardul 15 Noiembrie 25, Brașov"
-            }
-          },
-          "city_state": "Brașov, Romania",
-          "description": "",
-          "sublocality": "Centrul Nou",
-          "country_code": "RO",
-          "full_address": "Purpur Coffee, Bulevardul 15 Noiembrie 25, 500096 Brașov, Romania",
-          "region_short": "BV",
-          "short_address": "Bulevardul 15 Noiembrie 25, Brașov",
-          "place_coordinate": {
-            "latitude": 45.647468499999995,
-            "longitude": 25.6022119
-          },
-          "apple_maps_place_id": "I3AFE3200861AD780",
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 25.6022119,
-          "latitude": 45.647468499999995
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-EoV2Bj45CjQhWF3",
-        "coordinate": {
-          "longitude": 26.1025384,
-          "latitude": 44.426767399999996
-        },
-        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
-        "end_date": null,
-        "is_verified": false,
-        "location": {
-          "city": "Bucharest",
-          "region": null,
-          "country": "Romania",
-          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
-          "timezone": "Europe/Bucharest",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": null,
-              "country": "România"
-            }
-          },
-          "country_code": "RO"
-        },
-        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
-        "personal_user_api_id": null,
-        "slug": "CafeauaDeSambata",
-        "start_date": null,
-        "website": "https://cafeauadesambata.ro",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": "Europe/Bucharest"
-      },
-      "start_at": "2026-12-19T11:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-qvDXAFqTEFvT4tG",
-          "name": "Ionut Alexandru Stanciu",
-          "username": "alexstanciu"
-        },
-        {
-          "api_id": "usr-d5LUqEPbebpVMpL",
-          "name": "Teodora Pamfile",
-          "username": "teodorapamfile"
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "require_approval": false
-      },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null,
-      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-      "is_manager": true,
-      "platform": "luma",
-      "status": "approved",
-      "tags": []
-    },
-    {
-      "api_id": "calev-etuRRkhppkkh0Cg",
-      "event": {
-        "api_id": "evt-4acRae6E92CEkjS",
-        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-        "end_at": "2026-12-19T14:00:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Cafeaua de Sâmbătă #8 Ploiești | Social Meetup",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/wt/dac2bb26-6702-40cd-894b-2a3502f4e1a4.png",
-        "start_at": "2026-12-19T11:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "hna4tfvb",
-        "user_api_id": "usr-qvDXAFqTEFvT4tG",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "Ploiești",
-          "type": "google",
-          "region": "Județul Prahova",
-          "address": "Loc de Firesc",
-          "country": "Romania",
-          "place_id": "ChIJT5CK1DxJskARE9Jz6JLOHPM",
-          "localized": {
-            "ro": {
-              "city": "Ploiești",
-              "region": "Județul Prahova",
-              "address": "Loc de Firesc",
-              "country": "România",
-              "city_state": "Ploiești, România",
-              "sublocality": "Ana Ipătescu",
-              "full_address": "Loc de Firesc, Strada Rudului 80, 100310 Ploiești, România",
-              "region_short": "PH",
-              "short_address": "Strada Rudului 80, Ploiești"
-            }
-          },
-          "city_state": "Ploiești, Romania",
-          "description": "",
-          "sublocality": "Ana Ipătescu",
-          "country_code": "RO",
-          "full_address": "Loc de Firesc, Strada Rudului 80, 100310 Ploiești, Romania",
-          "region_short": "PH",
-          "short_address": "Strada Rudului 80, Ploiești",
-          "place_coordinate": {
-            "latitude": 44.932334999999995,
-            "longitude": 26.0196951
-          },
-          "apple_maps_place_id": null,
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 26.0196951,
-          "latitude": 44.932334999999995
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-EoV2Bj45CjQhWF3",
-        "coordinate": {
-          "longitude": 26.1025384,
-          "latitude": 44.426767399999996
-        },
-        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
-        "end_date": null,
-        "is_verified": false,
-        "location": {
-          "city": "Bucharest",
-          "region": null,
-          "country": "Romania",
-          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
-          "timezone": "Europe/Bucharest",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": null,
-              "country": "România"
-            }
-          },
-          "country_code": "RO"
-        },
-        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
-        "personal_user_api_id": null,
-        "slug": "CafeauaDeSambata",
-        "start_date": null,
-        "website": "https://cafeauadesambata.ro",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": "Europe/Bucharest"
-      },
-      "start_at": "2026-12-19T11:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-qvDXAFqTEFvT4tG",
-          "name": "Ionut Alexandru Stanciu",
-          "username": "alexstanciu"
-        },
-        {
-          "api_id": "usr-sVFFKe3jlfDTcVF",
-          "name": "Elena Penescu",
-          "username": null
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "require_approval": false
-      },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null,
-      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-      "is_manager": true,
-      "platform": "luma",
-      "status": "approved",
-      "tags": []
-    },
-    {
-      "api_id": "calev-boQPVN1wmKGB4ks",
-      "event": {
-        "api_id": "evt-4icKLQwMOpskboC",
-        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-        "end_at": "2026-12-19T15:30:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Cafeaua de Sâmbătă #35 București | Social Meetup",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/8o/24166cc1-488b-406a-bd8b-10c89b7e4e19.png",
-        "start_at": "2026-12-19T12:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "gcty5dua",
-        "user_api_id": "usr-qvDXAFqTEFvT4tG",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "București",
-          "type": "google",
-          "region": "București",
-          "address": "Nookyard | Daytime Private Member's Club",
-          "country": "Romania",
-          "place_id": "ChIJrSWbeRn_sUARuiMGwHGPYYg",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": "București",
-              "address": "Nookyard | Daytime Private Member's Club",
-              "country": "România",
-              "city_state": "București, România",
-              "sublocality": "Bucureşti Sectorul 3",
-              "full_address": "Nookyard | Daytime Private Member's Club, Strada Oltarului 3, 030167 București, România",
-              "region_short": "București",
-              "short_address": "Strada Oltarului 3, București"
-            }
-          },
-          "city_state": "București, Romania",
-          "description": "",
-          "sublocality": "Bucureşti Sectorul 3",
-          "country_code": "RO",
-          "full_address": "Nookyard | Daytime Private Member's Club, Strada Oltarului 3, 030167 București, Romania",
-          "region_short": "București",
-          "short_address": "Strada Oltarului 3, București",
-          "place_coordinate": {
-            "latitude": 44.4420794,
-            "longitude": 26.116931700000002
-          },
-          "apple_maps_place_id": null,
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 26.116931700000002,
-          "latitude": 44.4420794
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-EoV2Bj45CjQhWF3",
-        "coordinate": {
-          "longitude": 26.1025384,
-          "latitude": 44.426767399999996
-        },
-        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
-        "end_date": null,
-        "is_verified": false,
-        "location": {
-          "city": "Bucharest",
-          "region": null,
-          "country": "Romania",
-          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
-          "timezone": "Europe/Bucharest",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": null,
-              "country": "România"
-            }
-          },
-          "country_code": "RO"
-        },
-        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
-        "personal_user_api_id": null,
-        "slug": "CafeauaDeSambata",
-        "start_date": null,
-        "website": "https://cafeauadesambata.ro",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": "Europe/Bucharest"
-      },
-      "start_at": "2026-12-19T12:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-qvDXAFqTEFvT4tG",
-          "name": "Ionut Alexandru Stanciu",
-          "username": "alexstanciu"
-        },
-        {
-          "api_id": "usr-dGeFgt7aJlXHHeB",
-          "name": "Alina Canura - Anghel",
-          "username": "alinaxanghel"
-        },
-        {
-          "api_id": "usr-w0OAEd8IDXZJblV",
-          "name": "Valentin Vlad",
-          "username": null
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "require_approval": false
-      },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null,
-      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-      "is_manager": true,
-      "platform": "luma",
-      "status": "approved",
-      "tags": []
-    },
-    {
-      "api_id": "calev-jYFDnO7DuAiyuFf",
-      "event": {
-        "api_id": "evt-swnu1sIDhOhqDzI",
-        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-        "end_at": "2026-12-19T14:00:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Cafeaua de Sâmbătă #2 Sibiu | Social Meetup",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/z8/8736b404-710c-4b11-83e3-395bb4913026.png",
-        "start_at": "2026-12-19T12:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "p1lasp8m",
-        "user_api_id": "usr-qvDXAFqTEFvT4tG",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "Sibiu",
-          "type": "google",
-          "region": "Județul Sibiu",
-          "address": "Anima Cafe",
-          "country": "Romania",
-          "place_id": "ChIJrTJ7AQBnTEcRoB-7179kljU",
-          "localized": {
-            "ro": {
-              "city": "Sibiu",
-              "region": "Județul Sibiu",
-              "address": "Anima Cafe",
-              "country": "România",
-              "city_state": "Sibiu, România",
-              "sublocality": "Orașul de Jos",
-              "full_address": "Anima Cafe, Strada Ocnei 5-7, 550188 Sibiu, România",
-              "region_short": "SB",
-              "short_address": "Strada Ocnei 5-7, Sibiu"
-            }
-          },
-          "city_state": "Sibiu, Romania",
-          "description": "",
-          "sublocality": "The Lower Town",
-          "country_code": "RO",
-          "full_address": "Anima Cafe, Strada Ocnei 5-7, 550188 Sibiu, Romania",
-          "region_short": "SB",
-          "short_address": "Strada Ocnei 5-7, Sibiu",
-          "place_coordinate": {
-            "latitude": 45.7998148,
-            "longitude": 24.150319099999997
-          },
-          "apple_maps_place_id": "I7DDFB9601C9A7C84",
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 24.150319099999997,
-          "latitude": 45.7998148
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-EoV2Bj45CjQhWF3",
-        "coordinate": {
-          "longitude": 26.1025384,
-          "latitude": 44.426767399999996
-        },
-        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
-        "end_date": null,
-        "is_verified": false,
-        "location": {
-          "city": "Bucharest",
-          "region": null,
-          "country": "Romania",
-          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
-          "timezone": "Europe/Bucharest",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": null,
-              "country": "România"
-            }
-          },
-          "country_code": "RO"
-        },
-        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
-        "personal_user_api_id": null,
-        "slug": "CafeauaDeSambata",
-        "start_date": null,
-        "website": "https://cafeauadesambata.ro",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": "Europe/Bucharest"
-      },
-      "start_at": "2026-12-19T12:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-qvDXAFqTEFvT4tG",
-          "name": "Ionut Alexandru Stanciu",
-          "username": "alexstanciu"
-        },
-        {
-          "api_id": "usr-KvAsz2C6LHoxyvl",
-          "name": "Simona Iacoban",
-          "username": null
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "require_approval": false
-      },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null,
-      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-      "is_manager": true,
-      "platform": "luma",
-      "status": "approved",
-      "tags": []
-    },
-    {
-      "api_id": "calev-ozvOFnCCIQV3sf7",
-      "event": {
-        "api_id": "evt-TC3VWtzXFZcvz1g",
-        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-        "end_at": "2026-12-19T15:30:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Cafeaua de Sâmbătă #5 Cluj-Napoca | Social Meetup",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": false,
-        "social_image_url": "https://images.lumacdn.com/event-social/8o/e3fb623c-e47a-423d-9873-958f905ae086.png",
-        "start_at": "2026-12-19T12:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "nh90e3oi",
-        "user_api_id": "usr-qvDXAFqTEFvT4tG",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "Cluj-Napoca",
-          "type": "google",
-          "region": "Județul Cluj",
-          "address": "Picaro Restaurant Spaniol ,Cluj-Napoca",
-          "country": "Romania",
-          "place_id": "ChIJRfmwlmsNSUcRx9keX4Sig4U",
-          "localized": {
-            "ro": {
-              "city": "Cluj-Napoca",
-              "region": "Județul Cluj",
-              "address": "Picaro Restaurant Spaniol ,Cluj-Napoca",
-              "country": "România",
-              "city_state": "Cluj-Napoca, România",
-              "sublocality": "Centru",
-              "full_address": "Picaro Restaurant Spaniol ,Cluj-Napoca, Calea Dorobanților 7, 400394 Cluj-Napoca, România",
-              "region_short": "CJ",
-              "short_address": "Calea Dorobanților 7, Cluj-Napoca"
-            }
-          },
-          "city_state": "Cluj-Napoca, Romania",
-          "description": "",
-          "sublocality": "Old Town",
-          "country_code": "RO",
-          "full_address": "Picaro Restaurant Spaniol ,Cluj-Napoca, Calea Dorobanților 7, 400394 Cluj-Napoca, Romania",
-          "region_short": "CJ",
-          "short_address": "Calea Dorobanților 7, Cluj-Napoca",
-          "place_coordinate": {
-            "latitude": 46.7714918,
-            "longitude": 23.5995596
-          },
-          "apple_maps_place_id": "I52BA9333A28763C5",
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 23.5995596,
-          "latitude": 46.7714918
-        },
-        "waitlist_enabled": false,
-        "waitlist_status": "disabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-EoV2Bj45CjQhWF3",
-        "coordinate": {
-          "longitude": 26.1025384,
-          "latitude": 44.426767399999996
-        },
-        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
-        "end_date": null,
-        "is_verified": false,
-        "location": {
-          "city": "Bucharest",
-          "region": null,
-          "country": "Romania",
-          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
-          "timezone": "Europe/Bucharest",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": null,
-              "country": "România"
-            }
-          },
-          "country_code": "RO"
-        },
-        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
-        "personal_user_api_id": null,
-        "slug": "CafeauaDeSambata",
-        "start_date": null,
-        "website": "https://cafeauadesambata.ro",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": "Europe/Bucharest"
-      },
-      "start_at": "2026-12-19T12:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-qvDXAFqTEFvT4tG",
-          "name": "Ionut Alexandru Stanciu",
-          "username": "alexstanciu"
-        },
-        {
-          "api_id": "usr-FUN738nSMGBA2ro",
-          "name": "Geovana Babas",
-          "username": null
-        }
-      ],
-      "guest_count": 0,
-      "ticket_count": 0,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "require_approval": false
-      },
-      "registration_availability": "open",
-      "waitlist_active": false,
-      "featured_city": null,
-      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
-      "is_manager": true,
-      "platform": "luma",
-      "status": "approved",
-      "tags": []
-    }
-  ]
+  "calendar:CafeauaDeSambata": []
 }
