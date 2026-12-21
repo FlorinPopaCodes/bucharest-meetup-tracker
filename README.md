@@ -18,21 +18,21 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `13:30` [FILM DUBLAT - Polar Express](https://lu.ma/wzh2xvqg)  
   <sub>Opera Comică pentru Copii</sub>
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E21](https://lu.ma/54cf173p)  
-  <sub>321sport · 11 participanți</sub>
+  <sub>321sport · 13 participanți</sub>
 
 ### Miercuri, 23 decembrie
 
 - `18:00` [PULSE #67 - Ugly Sweater Xmas Party](https://lu.ma/iq1cb5tl)  
-  <sub>MuvOutside · 44 de participanți</sub>
+  <sub>MuvOutside · 54 de participanți</sub>
 
 ### Duminică, 27 decembrie
 
-- `09:00` [Tura de duminică Herăstrău](https://lu.ma/wwkf6fem)  
-  <sub>Emily Merdus</sub>
 - `09:00` [Tura de duminică I.O.R.](https://lu.ma/dmqg6mcr)  
   <sub>Irina Tenovici</sub>
 - `09:00` [Tura de duminică Tineretului](https://lu.ma/tbq7h1dj)  
   <sub>Nicoleta Ifrim</sub>
+- `09:00` [Tura de mers Herăstrău](https://lu.ma/wwkf6fem)  
+  <sub>Emily Merdus · 3 participanți</sub>
 
 ## Activitate (ultimele 365 de zile)
 
