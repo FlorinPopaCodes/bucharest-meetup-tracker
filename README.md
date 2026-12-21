@@ -4,25 +4,6 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Duminică, 20 decembrie
-
-- `09:00` [Alergare 321sport x Good Routine](https://lu.ma/p8fqvxyv)  
-  <sub>321sport · 44 de participanți</sub>
-- `09:00` [Tura de mers Herăstrău](https://lu.ma/hhoa88ee)  
-  <sub>Emily Merdus · 21 de participanți</sub>
-- `09:00` [Tura de mers I.O.R.](https://lu.ma/tkr333pv)  
-  <sub>Irina Tenovici · 13 participanți</sub>
-- `09:00` [Tura de mers Tineretului](https://lu.ma/7jgcdh67)  
-  <sub>Nicoleta Ifrim · 18 participanți</sub>
-- `11:00` [🎨 Creative Connections – Christmas Edition: A Free Social Art Workshop 🎄](https://lu.ma/r0ry8d5m)  
-  <sub>Bucharest Urban Hikes and Heartfelt Conversations · 8 participanți</sub>
-- `11:00` [Pauza de cafea… între fete și faptele bune 🐾](https://lu.ma/z9c51qma)  
-  <sub>Mihailescu Floriana Elena · 12 participanți</sub>
-- `13:30` [FILM DUBLAT - Pinocchio](https://lu.ma/cj6aael2)  
-  <sub>Opera Comică pentru Copii</sub>
-- `14:00` [Ice Skating Together](https://lu.ma/qja5vhm2)  
-  <sub>Oportune · 7 participanți</sub>
-
 ### Luni, 21 decembrie
 
 - `13:30` [FILM DUBLAT - Primul Crăciun](https://lu.ma/umhisu0u)  
@@ -42,7 +23,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Miercuri, 23 decembrie
 
 - `18:00` [PULSE #67 - Ugly Sweater Xmas Party](https://lu.ma/iq1cb5tl)  
-  <sub>MuvOutside · 43 de participanți</sub>
+  <sub>MuvOutside · 44 de participanți</sub>
 
 ### Duminică, 27 decembrie
 
@@ -57,11 +38,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-20)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-21)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-20)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-21)
 
 ## Despre
 
@@ -75,4 +56,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 20 decembrie 2026*
+*Actualizat: 21 decembrie 2026*
