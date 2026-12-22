@@ -4,15 +4,6 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Luni, 21 decembrie
-
-- `13:30` [FILM DUBLAT - Primul Crăciun](https://lu.ma/umhisu0u)  
-  <sub>Opera Comică pentru Copii</sub>
-- `19:00` [Tech Entrepreneurs 🚀](https://lu.ma/ouf9sr82)  
-  <sub>Alina Vandenberghe · 12 participanți</sub>
-- `20:30` [Patineaza cu CSO](https://lu.ma/sa86zybb)  
-  <sub>Club Sportiv Ocazional</sub>
-
 ### Marți, 22 decembrie
 
 - `13:30` [FILM DUBLAT - Polar Express](https://lu.ma/wzh2xvqg)  
@@ -23,7 +14,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Miercuri, 23 decembrie
 
 - `18:00` [PULSE #67 - Ugly Sweater Xmas Party](https://lu.ma/iq1cb5tl)  
-  <sub>MuvOutside · 54 de participanți</sub>
+  <sub>MuvOutside · 53 de participanți</sub>
 
 ### Duminică, 27 decembrie
 
@@ -38,11 +29,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-21)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-22)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-21)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-22)
 
 ## Despre
 
@@ -56,4 +47,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 21 decembrie 2026*
+*Actualizat: 22 decembrie 2026*
