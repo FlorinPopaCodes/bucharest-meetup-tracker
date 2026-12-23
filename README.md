@@ -4,17 +4,10 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Marți, 22 decembrie
-
-- `13:30` [FILM DUBLAT - Polar Express](https://lu.ma/wzh2xvqg)  
-  <sub>Opera Comică pentru Copii</sub>
-- `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E21](https://lu.ma/54cf173p)  
-  <sub>321sport · 14 participanți</sub>
-
 ### Miercuri, 23 decembrie
 
 - `18:00` [PULSE #67 - Ugly Sweater Xmas Party](https://lu.ma/iq1cb5tl)  
-  <sub>MuvOutside · 55 de participanți</sub>
+  <sub>MuvOutside · 56 de participanți</sub>
 
 ### Duminică, 27 decembrie
 
@@ -29,11 +22,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-22)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-23)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-22)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-23)
 
 ## Despre
 
@@ -47,4 +40,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 22 decembrie 2026*
+*Actualizat: 23 decembrie 2026*
