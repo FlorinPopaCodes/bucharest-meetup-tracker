@@ -7,7 +7,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Miercuri, 23 decembrie
 
 - `18:00` [PULSE #67 - Ugly Sweater Xmas Party](https://lu.ma/iq1cb5tl)  
-  <sub>MuvOutside · 56 de participanți</sub>
+  <sub>MuvOutside · 59 de participanți</sub>
 
 ### Duminică, 27 decembrie
 
