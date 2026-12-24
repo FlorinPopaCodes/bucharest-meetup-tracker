@@ -70,8 +70,109 @@
           "username": null
         }
       ],
-      "guest_count": 3,
-      "ticket_count": 3,
+      "guest_count": 4,
+      "ticket_count": 4,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-Q3bsMSXAMFUSaLM",
+      "event": {
+        "api_id": "evt-Q3bsMSXAMFUSaLM",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-27T08:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de mers I.O.R.",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/9v/0e538b61-57b7-44ce-ba8a-079fbf24c311.png",
+        "start_at": "2026-12-27T07:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "dmqg6mcr",
+        "user_api_id": "usr-Ae5XksaorB3dWjB",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Alexandru Ioan Cuza Statuie",
+          "country": "Romania",
+          "place_id": "ChIJI6vF30j_sUARHE1eXV2_RKc",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Alexandru Ioan Cuza Statuie",
+              "country": "România",
+              "city_state": "București, București",
+              "sublocality": "Titan",
+              "full_address": "Alexandru Ioan Cuza Statuie, Unnamed Road, București, România",
+              "short_address": "Unnamed Road, București"
+            }
+          },
+          "city_state": "București, București",
+          "description": "",
+          "sublocality": "Titan",
+          "country_code": "RO",
+          "full_address": "Alexandru Ioan Cuza Statuie, Unnamed Road, București, Romania",
+          "short_address": "Unnamed Road, București",
+          "place_coordinate": null,
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.150153,
+          "latitude": 44.425902
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de mers",
+        "personal_user_api_id": null,
+        "slug": "turademers",
+        "start_date": null,
+        "website": "https://turademers.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-27T07:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-Ae5XksaorB3dWjB",
+          "name": "Irina Tenovici",
+          "username": "irinatenovici"
+        },
+        {
+          "api_id": "usr-yomhnvpt5g17mhz",
+          "name": "Emily Merdus",
+          "username": null
+        }
+      ],
+      "guest_count": 5,
+      "ticket_count": 5,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -207,8 +308,124 @@
           "username": "321sport"
         }
       ],
-      "guest_count": 3,
-      "ticket_count": 3,
+      "guest_count": 4,
+      "ticket_count": 4,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-B2Ckw2xEXhuXZWo",
+      "event": {
+        "api_id": "evt-B2Ckw2xEXhuXZWo",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-31T09:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de mers, ediție specială de Revelion: Herăstrău",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/8o/3b64e671-f059-4aa5-af78-f400497452cd.png",
+        "start_at": "2026-12-31T08:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "282itgua",
+        "user_api_id": "usr-VFzvpYr0VoLoSce",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Statue of Charles De Gaulle",
+          "country": "Romania",
+          "place_id": "ChIJ3QTW6BECskARp5Y5jlub2ok",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Statuia lui Charles De Gaulle",
+              "country": "România",
+              "city_state": "București, București",
+              "sublocality": "Bucureşti Sectorul 1",
+              "full_address": "Statuia lui Charles De Gaulle, Piața Charles de Gaulle 3, București, România",
+              "short_address": "Piața Charles de Gaulle 3, București"
+            },
+            "en-GB": {
+              "city": "București",
+              "region": "București",
+              "address": "Statue of Charles De Gaulle",
+              "country": "Romania",
+              "city_state": "București, București",
+              "sublocality": "Sector 1",
+              "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+              "short_address": "Piața Charles de Gaulle 3, București"
+            },
+            "en": {
+              "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+              "short_address": "Piața Charles de Gaulle 3, București",
+              "address": "Statue of Charles De Gaulle",
+              "sublocality": "Sector 1",
+              "city": "București",
+              "region": "București",
+              "country": "Romania",
+              "city_state": "București, București"
+            }
+          },
+          "city_state": "București, București",
+          "description": "",
+          "sublocality": "Sector 1",
+          "country_code": "RO",
+          "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+          "short_address": "Piața Charles de Gaulle 3, București",
+          "place_coordinate": null,
+          "apple_maps_place_id": "I5B5C74F2088B28AA",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.085720199999997,
+          "latitude": 44.4669898
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de mers",
+        "personal_user_api_id": null,
+        "slug": "turademers",
+        "start_date": null,
+        "website": "https://turademers.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-31T08:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-VFzvpYr0VoLoSce",
+          "name": "Endi Ungureanu",
+          "username": "endi"
+        }
+      ],
+      "guest_count": 7,
+      "ticket_count": 7,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -332,6 +549,124 @@
         "is_free": true,
         "max_price": null,
         "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-0W4IOGIujeyCiHt",
+      "event": {
+        "api_id": "evt-0W4IOGIujeyCiHt",
+        "calendar_api_id": "cal-GTAaZGitEZ430lT",
+        "end_at": "2027-01-10T15:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Pauza de cafea… între fete | Vision Board Edition",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/n3/c6c7415d-7186-4ae7-9c15-f87c25fa5613.png",
+        "start_at": "2027-01-10T11:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "c2qy0xst",
+        "user_api_id": "usr-cxKTbDoLiArV2S7",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Jungle Café",
+          "country": "Romania",
+          "place_id": "ChIJfwrcvzH5sUARfV6TqT3ozpU",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Jungle Café",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Tei",
+              "full_address": "Jungle Café, Str. Barbu Văcărescu 19, 020271 București, România",
+              "region_short": "București",
+              "short_address": "Str. Barbu Văcărescu 19, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Tei",
+          "country_code": "RO",
+          "full_address": "Jungle Café, Str. Barbu Văcărescu 19, 020271 București, Romania",
+          "region_short": "București",
+          "short_address": "Str. Barbu Văcărescu 19, București",
+          "place_coordinate": {
+            "latitude": 44.4541695,
+            "longitude": 26.104627299999997
+          },
+          "apple_maps_place_id": "IA925B94A955F96CA",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.104627299999997,
+          "latitude": 44.4541695
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-GTAaZGitEZ430lT",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Eveniment de socializare între fete",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Pauza de cafea… între fete",
+        "personal_user_api_id": null,
+        "slug": "pauzadecafea",
+        "start_date": null,
+        "website": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-10T11:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-cxKTbDoLiArV2S7",
+          "name": "Mihailescu Floriana Elena",
+          "username": null
+        }
+      ],
+      "guest_count": 8,
+      "ticket_count": 8,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
         "require_approval": false
       },
       "registration_availability": "open",
@@ -583,6 +918,111 @@
         "is_free": true,
         "max_price": null,
         "require_approval": true
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-fIzAbDjnG7Bzg4d",
+      "event": {
+        "api_id": "evt-fIzAbDjnG7Bzg4d",
+        "calendar_api_id": "cal-mOfjWUHJcGQxNpY",
+        "end_at": "2027-01-14T19:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "The Great Marketing Reboot",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/p2/48c75c1b-7b57-4325-84fe-d0cc3d87a8a3.png",
+        "start_at": "2027-01-14T16:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "77o4fp7g",
+        "user_api_id": "usr-BRHZkpXDFPoBeN3",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Bulevardul Pache Protopopescu 66",
+          "country": "Romania",
+          "place_id": "ChIJTwLzyi3_sUAREq_rGVXlRzg",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Bulevardul Pache Protopopescu 66",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Sectorul 2",
+              "full_address": "Bulevardul Pache Protopopescu 66, 021414 București, România",
+              "region_short": "București",
+              "short_address": "Bulevardul Pache Protopopescu 66, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Sectorul 2",
+          "country_code": "RO",
+          "full_address": "Bulevardul Pache Protopopescu 66, 021414 București, Romania",
+          "region_short": "București",
+          "short_address": "Bulevardul Pache Protopopescu 66, București",
+          "place_coordinate": {
+            "latitude": 44.4396361,
+            "longitude": 26.1259235
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1259235,
+          "latitude": 44.4396361
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-mOfjWUHJcGQxNpY",
+        "coordinate": null,
+        "description_short": null,
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Personal",
+        "personal_user_api_id": "usr-BRHZkpXDFPoBeN3",
+        "slug": null,
+        "start_date": null,
+        "website": null,
+        "is_personal": true,
+        "personal_user": {
+          "api_id": "usr-BRHZkpXDFPoBeN3",
+          "name": "Digitario",
+          "username": "digitario"
+        },
+        "timezone": null
+      },
+      "start_at": "2027-01-14T16:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-BRHZkpXDFPoBeN3",
+          "name": "Digitario",
+          "username": "digitario"
+        }
+      ],
+      "guest_count": 9,
+      "ticket_count": 9,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
       },
       "registration_availability": "open",
       "waitlist_active": false,
