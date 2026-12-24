@@ -4,11 +4,6 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Miercuri, 23 decembrie
-
-- `18:00` [PULSE #67 - Ugly Sweater Xmas Party](https://lu.ma/iq1cb5tl)  
-  <sub>MuvOutside · 59 de participanți</sub>
-
 ### Duminică, 27 decembrie
 
 - `09:00` [Tura de duminică I.O.R.](https://lu.ma/dmqg6mcr)  
@@ -18,15 +13,25 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `09:00` [Tura de mers Herăstrău](https://lu.ma/wwkf6fem)  
   <sub>Emily Merdus · 3 participanți</sub>
 
+### Marți, 29 decembrie
+
+- `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E22](https://lu.ma/xdfy2ek9)  
+  <sub>321sport · 3 participanți</sub>
+
+### Joi, 7 ianuarie
+
+- `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/7lr3ekr0)  
+  <sub>Sorin Matei · 10 participanți</sub>
+
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-23)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-24)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-23)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-24)
 
 ## Despre
 
@@ -40,4 +45,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 23 decembrie 2026*
+*Actualizat: 24 decembrie 2026*
