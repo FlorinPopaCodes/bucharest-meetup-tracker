@@ -7,11 +7,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Duminică, 27 decembrie
 
 - `09:00` [Tura de mers Herăstrău](https://lu.ma/wwkf6fem)  
-  <sub>Emily Merdus · 4 participanți</sub>
+  <sub>Emily Merdus · 5 participanți</sub>
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/dmqg6mcr)  
   <sub>Irina Tenovici · 7 participanți</sub>
 - `09:00` [Tura de mers Tineretului](https://lu.ma/tbq7h1dj)  
-  <sub>Nicoleta Ifrim · 3 participanți</sub>
+  <sub>Nicoleta Ifrim · 5 participanți</sub>
 
 ### Marți, 29 decembrie
 
@@ -21,7 +21,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Joi, 31 decembrie
 
 - `10:00` [Tura de mers, ediție specială de Revelion: Herăstrău](https://lu.ma/282itgua)  
-  <sub>Endi Ungureanu · 9 participanți</sub>
+  <sub>Endi Ungureanu · 10 participanți</sub>
 
 ### Joi, 7 ianuarie
 

@@ -70,8 +70,8 @@
           "username": null
         }
       ],
-      "guest_count": 4,
-      "ticket_count": 4,
+      "guest_count": 5,
+      "ticket_count": 5,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -292,8 +292,8 @@
           "username": null
         }
       ],
-      "guest_count": 3,
-      "ticket_count": 3,
+      "guest_count": 5,
+      "ticket_count": 5,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -545,8 +545,8 @@
           "username": "endi"
         }
       ],
-      "guest_count": 9,
-      "ticket_count": 9,
+      "guest_count": 10,
+      "ticket_count": 10,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1070,18 +1070,18 @@
           "city": "București",
           "type": "google",
           "region": "București",
-          "address": "Bulevardul Pache Protopopescu 66",
+          "address": "EFdeN",
           "country": "Romania",
-          "place_id": "ChIJTwLzyi3_sUAREq_rGVXlRzg",
+          "place_id": "ChIJwSXbKrz4sUARTTRix-B07w4",
           "localized": {
             "ro": {
               "city": "București",
               "region": "București",
-              "address": "Bulevardul Pache Protopopescu 66",
+              "address": "EFdeN Sustainable City",
               "country": "România",
               "city_state": "București, România",
               "sublocality": "Sectorul 2",
-              "full_address": "Bulevardul Pache Protopopescu 66, 021414 București, România",
+              "full_address": "EFdeN Sustainable City, Bulevardul Pache Protopopescu 66, 030167 București, România",
               "region_short": "București",
               "short_address": "Bulevardul Pache Protopopescu 66, București"
             }
@@ -1090,20 +1090,20 @@
           "description": "",
           "sublocality": "Sectorul 2",
           "country_code": "RO",
-          "full_address": "Bulevardul Pache Protopopescu 66, 021414 București, Romania",
+          "full_address": "EFdeN, Bulevardul Pache Protopopescu 66, 030167 București, Romania",
           "region_short": "București",
           "short_address": "Bulevardul Pache Protopopescu 66, București",
           "place_coordinate": {
-            "latitude": 44.4396361,
-            "longitude": 26.1259235
+            "latitude": 44.439572,
+            "longitude": 26.1270527
           },
           "apple_maps_place_id": null,
           "mode": "shown"
         },
         "geo_address_visibility": "public",
         "coordinate": {
-          "longitude": 26.1259235,
-          "latitude": 44.4396361
+          "longitude": 26.1270527,
+          "latitude": 44.439572
         },
         "waitlist_enabled": false,
         "waitlist_status": "disabled"
@@ -1137,8 +1137,8 @@
           "username": "digitario"
         }
       ],
-      "guest_count": 10,
-      "ticket_count": 10,
+      "guest_count": 12,
+      "ticket_count": 12,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2996,8 +2996,8 @@
           "username": null
         }
       ],
-      "guest_count": 1,
-      "ticket_count": 1,
+      "guest_count": 2,
+      "ticket_count": 2,
       "ticket_info": {
         "price": null,
         "is_free": true,
