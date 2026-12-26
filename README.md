@@ -7,7 +7,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Duminică, 27 decembrie
 
 - `09:00` [Tura de mers Herăstrău](https://lu.ma/wwkf6fem)  
-  <sub>Emily Merdus · 5 participanți</sub>
+  <sub>Emily Merdus · 6 participanți</sub>
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/dmqg6mcr)  
   <sub>Irina Tenovici · 7 participanți</sub>
 - `09:00` [Tura de mers Tineretului](https://lu.ma/tbq7h1dj)  
@@ -21,22 +21,27 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Joi, 31 decembrie
 
 - `10:00` [Tura de mers, ediție specială de Revelion: Herăstrău](https://lu.ma/282itgua)  
-  <sub>Endi Ungureanu · 10 participanți</sub>
+  <sub>Endi Ungureanu · 11 participanți</sub>
 
 ### Joi, 7 ianuarie
 
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/7lr3ekr0)  
   <sub>Sorin Matei · 10 participanți</sub>
 
+### Sâmbătă, 9 ianuarie
+
+- `14:00` [Cafeaua de Sâmbătă #36 București \| Social Meetup](https://lu.ma/2msl9o0x)  
+  <sub>Ionut Alexandru Stanciu</sub>
+
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-25)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-26)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-25)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-26)
 
 ## Despre
 
@@ -50,4 +55,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 25 decembrie 2026*
+*Actualizat: 26 decembrie 2026*

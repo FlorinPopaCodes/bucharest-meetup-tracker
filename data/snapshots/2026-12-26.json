@@ -1,0 +1,3017 @@
+{
+  "geo": [
+    {
+      "api_id": "evt-nKrS5vwhLcSwwIp",
+      "event": {
+        "api_id": "evt-nKrS5vwhLcSwwIp",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-27T08:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de mers Herăstrău",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/py/a8bc4738-008c-40b6-8c8f-181489679782.png",
+        "start_at": "2026-12-27T07:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "wwkf6fem",
+        "user_api_id": "usr-yomhnvpt5g17mhz",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Statue of Charles De Gaulle",
+          "country": "Romania",
+          "place_id": "ChIJ3QTW6BECskARp5Y5jlub2ok",
+          "city_state": "București, București",
+          "description": "",
+          "country_code": "RO",
+          "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+          "place_coordinate": null,
+          "apple_maps_place_id": "I5B5C74F2088B28AA",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.08572,
+          "latitude": 44.46699
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de mers",
+        "personal_user_api_id": null,
+        "slug": "turademers",
+        "start_date": null,
+        "website": "https://turademers.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-27T07:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-yomhnvpt5g17mhz",
+          "name": "Emily Merdus",
+          "username": null
+        }
+      ],
+      "guest_count": 6,
+      "ticket_count": 6,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-Q3bsMSXAMFUSaLM",
+      "event": {
+        "api_id": "evt-Q3bsMSXAMFUSaLM",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-27T08:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de mers I.O.R.",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/9v/0e538b61-57b7-44ce-ba8a-079fbf24c311.png",
+        "start_at": "2026-12-27T07:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "dmqg6mcr",
+        "user_api_id": "usr-Ae5XksaorB3dWjB",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Alexandru Ioan Cuza Statuie",
+          "country": "Romania",
+          "place_id": "ChIJI6vF30j_sUARHE1eXV2_RKc",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Alexandru Ioan Cuza Statuie",
+              "country": "România",
+              "city_state": "București, București",
+              "sublocality": "Titan",
+              "full_address": "Alexandru Ioan Cuza Statuie, Unnamed Road, București, România",
+              "short_address": "Unnamed Road, București"
+            }
+          },
+          "city_state": "București, București",
+          "description": "",
+          "sublocality": "Titan",
+          "country_code": "RO",
+          "full_address": "Alexandru Ioan Cuza Statuie, Unnamed Road, București, Romania",
+          "short_address": "Unnamed Road, București",
+          "place_coordinate": null,
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.150153,
+          "latitude": 44.425902
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de mers",
+        "personal_user_api_id": null,
+        "slug": "turademers",
+        "start_date": null,
+        "website": "https://turademers.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-27T07:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-Ae5XksaorB3dWjB",
+          "name": "Irina Tenovici",
+          "username": "irinatenovici"
+        },
+        {
+          "api_id": "usr-yomhnvpt5g17mhz",
+          "name": "Emily Merdus",
+          "username": null
+        }
+      ],
+      "guest_count": 7,
+      "ticket_count": 7,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-iSENfHJ1IeePGRj",
+      "event": {
+        "api_id": "evt-iSENfHJ1IeePGRj",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-27T08:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de mers Tineretului",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/4j/422f720c-f1c0-4edb-a5a8-9a3c3a36e25a.png",
+        "start_at": "2026-12-27T07:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "tbq7h1dj",
+        "user_api_id": "usr-04pRO5uWe6ODtE4",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Bucharest",
+          "type": "google",
+          "region": "Bucharest",
+          "address": "Tineretului Park clock",
+          "country": "Romania",
+          "place_id": "ChIJKTQEbT3_sUAR86e5V_Rdafw",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "ceasul din Parcul Tineretului",
+              "country": "România",
+              "city_state": "București, București",
+              "sublocality": "Bucureşti Sectorul 4",
+              "full_address": "ceasul din Parcul Tineretului, Bucureşti Sectorul 4, București, România",
+              "short_address": "București"
+            },
+            "en-GB": {
+              "city": "Bucharest",
+              "region": "Bucharest",
+              "address": "Tineretului Park clock",
+              "country": "Romania",
+              "city_state": "Bucharest, Bucharest",
+              "sublocality": "Sector 4",
+              "full_address": "Tineretului Park clock, Sector 4, Bucharest, Romania",
+              "short_address": "Bucharest"
+            },
+            "en": {
+              "full_address": "Tineretului Park clock, Sector 4, Bucharest, Romania",
+              "short_address": "Bucharest",
+              "address": "Tineretului Park clock",
+              "sublocality": "Sector 4",
+              "city": "Bucharest",
+              "region": "Bucharest",
+              "country": "Romania",
+              "city_state": "Bucharest, Bucharest"
+            }
+          },
+          "city_state": "Bucharest, Bucharest",
+          "description": "",
+          "sublocality": "Sector 4",
+          "country_code": "RO",
+          "full_address": "Tineretului Park clock, Sector 4, Bucharest, Romania",
+          "short_address": "Bucharest",
+          "place_coordinate": null,
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1043384,
+          "latitude": 44.4136227
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de mers",
+        "personal_user_api_id": null,
+        "slug": "turademers",
+        "start_date": null,
+        "website": "https://turademers.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-27T07:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-04pRO5uWe6ODtE4",
+          "name": "Nicoleta Ifrim",
+          "username": null
+        },
+        {
+          "api_id": "usr-yomhnvpt5g17mhz",
+          "name": "Emily Merdus",
+          "username": null
+        }
+      ],
+      "guest_count": 5,
+      "ticket_count": 5,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-nYE2gJXzgFDQ793",
+      "event": {
+        "api_id": "evt-nYE2gJXzgFDQ793",
+        "calendar_api_id": "cal-2IEiwmiOVdw7mWt",
+        "end_at": "2026-12-29T19:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "321sport - Alergare Herăstrău (începători) #dela1la21 S24E22",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/uy/07342a1a-8235-4267-ad6a-8e704c4d991c.png",
+        "start_at": "2026-12-29T17:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "xdfy2ek9",
+        "user_api_id": "usr-tO8x9AVXxlXajv7",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Statue of Charles De Gaulle",
+          "country": "Romania",
+          "place_id": "ChIJ3QTW6BECskARp5Y5jlub2ok",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Statuia lui Charles De Gaulle",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 1",
+              "full_address": "Statuia lui Charles De Gaulle, Piața Charles de Gaulle 3, București, România",
+              "region_short": "București",
+              "short_address": "Piața Charles de Gaulle 3, București"
+            },
+            "en-GB": {
+              "city": "București",
+              "region": "București",
+              "address": "Statue of Charles De Gaulle",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "sublocality": "Bucureşti Sectorul 1",
+              "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+              "region_short": "București",
+              "short_address": "Piața Charles de Gaulle 3, București"
+            },
+            "en": {
+              "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+              "short_address": "Piața Charles de Gaulle 3, București",
+              "address": "Statue of Charles De Gaulle",
+              "sublocality": "Bucureşti Sectorul 1",
+              "city": "București",
+              "region": "București",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "region_short": "București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Bucureşti Sectorul 1",
+          "country_code": "RO",
+          "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+          "region_short": "București",
+          "short_address": "Piața Charles de Gaulle 3, București",
+          "place_coordinate": null,
+          "apple_maps_place_id": "I5B5C74F2088B28AA",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.085720199999997,
+          "latitude": 44.4669898
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-2IEiwmiOVdw7mWt",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "321sport este o comunitate de alergare fondată în 2015, care aduce împreună oameni din toate categoriile sociale prin evenimente organizate offline sau online.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Calendar 321sport",
+        "personal_user_api_id": null,
+        "slug": "321sport",
+        "start_date": null,
+        "website": "https://www.321sport.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2026-12-29T17:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-tO8x9AVXxlXajv7",
+          "name": "321sport",
+          "username": "321sport"
+        }
+      ],
+      "guest_count": 5,
+      "ticket_count": 5,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-B2Ckw2xEXhuXZWo",
+      "event": {
+        "api_id": "evt-B2Ckw2xEXhuXZWo",
+        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
+        "end_at": "2026-12-31T09:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Tura de mers, ediție specială de Revelion: Herăstrău",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/8o/3b64e671-f059-4aa5-af78-f400497452cd.png",
+        "start_at": "2026-12-31T08:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "282itgua",
+        "user_api_id": "usr-VFzvpYr0VoLoSce",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Statue of Charles De Gaulle",
+          "country": "Romania",
+          "place_id": "ChIJ3QTW6BECskARp5Y5jlub2ok",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Statuia lui Charles De Gaulle",
+              "country": "România",
+              "city_state": "București, București",
+              "sublocality": "Bucureşti Sectorul 1",
+              "full_address": "Statuia lui Charles De Gaulle, Piața Charles de Gaulle 3, București, România",
+              "short_address": "Piața Charles de Gaulle 3, București"
+            },
+            "en-GB": {
+              "city": "București",
+              "region": "București",
+              "address": "Statue of Charles De Gaulle",
+              "country": "Romania",
+              "city_state": "București, București",
+              "sublocality": "Sector 1",
+              "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+              "short_address": "Piața Charles de Gaulle 3, București"
+            },
+            "en": {
+              "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+              "short_address": "Piața Charles de Gaulle 3, București",
+              "address": "Statue of Charles De Gaulle",
+              "sublocality": "Sector 1",
+              "city": "București",
+              "region": "București",
+              "country": "Romania",
+              "city_state": "București, București"
+            }
+          },
+          "city_state": "București, București",
+          "description": "",
+          "sublocality": "Sector 1",
+          "country_code": "RO",
+          "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+          "short_address": "Piața Charles de Gaulle 3, București",
+          "place_coordinate": null,
+          "apple_maps_place_id": "I5B5C74F2088B28AA",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.085720199999997,
+          "latitude": 44.4669898
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Su3WAWlpDDLutSO",
+        "coordinate": null,
+        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Tura de mers",
+        "personal_user_api_id": null,
+        "slug": "turademers",
+        "start_date": null,
+        "website": "https://turademers.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-31T08:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-VFzvpYr0VoLoSce",
+          "name": "Endi Ungureanu",
+          "username": "endi"
+        }
+      ],
+      "guest_count": 11,
+      "ticket_count": 11,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-14yeBWi4GsgfIMV",
+      "event": {
+        "api_id": "evt-14yeBWi4GsgfIMV",
+        "calendar_api_id": "cal-QAjYEl4RoN2BcmH",
+        "end_at": "2027-01-07T20:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/r9/d4c005d9-fc05-4321-8fbe-17f44a2aa964.png",
+        "start_at": "2027-01-07T19:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "7lr3ekr0",
+        "user_api_id": "usr-nxYo1MzDedQUAkw",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+          "country": "Romania",
+          "place_id": "ChIJVUMARhr_sUARqt2s55MjLhQ",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 4",
+              "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Strada Tăbăcarilor 7, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "Urmează pinul de pe Google: https://g.page/KravMagaTineretului. Când ieși din gang, este prima ușă pe dreapta. Vino cu 15 minute înainte. Parcarea pe stradă, în zona Pieței Bucur, nu se plătește, iar de acolo ajungi la sală în 30 de secunde. Te rog nu parca pe strada Verzișori. Ești la circa 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului.",
+          "sublocality": "Bucureşti Sectorul 4",
+          "country_code": "RO",
+          "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada Tăbăcarilor 7, București",
+          "place_coordinate": {
+            "latitude": 44.4209586,
+            "longitude": 26.1079372
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1079372,
+          "latitude": 44.4209586
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-QAjYEl4RoN2BcmH",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Artă marțială de autoapărare la Tineretului. Te antrenezi cu mine, Sorin Matei, instructor centură neagră, la 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului. Prima lecție 50 lei.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+        "personal_user_api_id": null,
+        "slug": "kravmaga-bucuresti",
+        "start_date": null,
+        "website": "https://bukan.ro/team/sorin-matei",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-07T19:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-nxYo1MzDedQUAkw",
+          "name": "Sorin Matei",
+          "username": null
+        }
+      ],
+      "guest_count": 10,
+      "ticket_count": 10,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-0W4IOGIujeyCiHt",
+      "event": {
+        "api_id": "evt-0W4IOGIujeyCiHt",
+        "calendar_api_id": "cal-GTAaZGitEZ430lT",
+        "end_at": "2027-01-10T15:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Pauza de cafea… între fete | Vision Board Edition",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/n3/c6c7415d-7186-4ae7-9c15-f87c25fa5613.png",
+        "start_at": "2027-01-10T11:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "c2qy0xst",
+        "user_api_id": "usr-cxKTbDoLiArV2S7",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Jungle Café",
+          "country": "Romania",
+          "place_id": "ChIJfwrcvzH5sUARfV6TqT3ozpU",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Jungle Café",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Tei",
+              "full_address": "Jungle Café, Str. Barbu Văcărescu 19, 020271 București, România",
+              "region_short": "București",
+              "short_address": "Str. Barbu Văcărescu 19, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Tei",
+          "country_code": "RO",
+          "full_address": "Jungle Café, Str. Barbu Văcărescu 19, 020271 București, Romania",
+          "region_short": "București",
+          "short_address": "Str. Barbu Văcărescu 19, București",
+          "place_coordinate": {
+            "latitude": 44.4541695,
+            "longitude": 26.104627299999997
+          },
+          "apple_maps_place_id": "IA925B94A955F96CA",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.104627299999997,
+          "latitude": 44.4541695
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-GTAaZGitEZ430lT",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Eveniment de socializare între fete",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Pauza de cafea… între fete",
+        "personal_user_api_id": null,
+        "slug": "pauzadecafea",
+        "start_date": null,
+        "website": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-10T11:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-cxKTbDoLiArV2S7",
+          "name": "Mihailescu Floriana Elena",
+          "username": null
+        }
+      ],
+      "guest_count": 8,
+      "ticket_count": 8,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-Jnm2qwOiVN8lGJV",
+      "event": {
+        "api_id": "evt-Jnm2qwOiVN8lGJV",
+        "calendar_api_id": "cal-7bXIsT7PRi1t4un",
+        "end_at": "2027-01-12T20:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "WIN #44 – Curajul de a construi un business autentic - Alina Donici",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/ev/9d17947a-9a20-4807-911d-3cb484909afe.png",
+        "start_at": "2027-01-12T16:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "n7bh65u7",
+        "user_api_id": "usr-rA1ejFsLe5mSkP4",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "the N space.",
+          "country": "Romania",
+          "place_id": "ChIJLRD1Ab8DskAR3mhCV43SCbY",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "the N space.",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Aviatorilor",
+              "full_address": "the N space., Strada Alexandrina 38, 011441 București, România",
+              "region_short": "București",
+              "short_address": "Strada Alexandrina 38, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Aviatorilor",
+          "country_code": "RO",
+          "full_address": "the N space., Strada Alexandrina 38, 011441 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada Alexandrina 38, București",
+          "place_coordinate": {
+            "latitude": 44.4661289,
+            "longitude": 26.0832993
+          },
+          "apple_maps_place_id": "IF8F0B50D250922A6",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.0832993,
+          "latitude": 44.4661289
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-7bXIsT7PRi1t4un",
+        "coordinate": null,
+        "description_short": "Women in Charge the first premium networking club only for Women. 1st edition 28th July 2027 - IHG Intercontinental Palace Athene.",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "WIN community",
+        "personal_user_api_id": null,
+        "slug": null,
+        "start_date": null,
+        "website": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2027-01-12T16:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-rA1ejFsLe5mSkP4",
+          "name": "Vlad RBC",
+          "username": null
+        },
+        {
+          "api_id": "usr-olanw6mBUmJpLS2",
+          "name": "Amalia Mihalachioiu",
+          "username": null
+        },
+        {
+          "api_id": "usr-YoHNXg63tgIruJm",
+          "name": "Amalia Mihalachioiu",
+          "username": null
+        },
+        {
+          "api_id": "usr-iVZqVPeCHTSr0UV",
+          "name": "Andrada Zidaru",
+          "username": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": {
+          "cents": 7800,
+          "currency": "ron",
+          "is_flexible": false
+        },
+        "is_free": false,
+        "max_price": {
+          "cents": 24800,
+          "currency": "ron"
+        },
+        "require_approval": true
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-e8oQTPBo3nxl0mx",
+      "event": {
+        "api_id": "evt-e8oQTPBo3nxl0mx",
+        "calendar_api_id": "cal-APlv4Fq23BYihMs",
+        "end_at": "2027-01-13T19:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Off the record #4 • Discuții sincere pentru oameni de marketing",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/48/29f36841-bb0f-489c-b140-71083ae360ec.png",
+        "start_at": "2027-01-13T16:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "9k3gdq5n",
+        "user_api_id": "usr-H6dqC2kyqcwpcW5",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Random House",
+          "country": "Romania",
+          "place_id": "ChIJ4-PpUwD_sUARq8cUpsl14FY",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Random House",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Sectorul 2",
+              "full_address": "Random House, Strada Vasile Lascăr 69, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Strada Vasile Lascăr 69, București"
+            },
+            "en-GB": {
+              "city": "București",
+              "region": "București",
+              "address": "Random House",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "sublocality": "Sectorul 2",
+              "full_address": "Random House, Strada Vasile Lascăr 69, 030167 București, Romania",
+              "region_short": "București",
+              "short_address": "Strada Vasile Lascăr 69, București"
+            },
+            "en": {
+              "full_address": "Random House, Strada Vasile Lascăr 69, 030167 București, Romania",
+              "short_address": "Strada Vasile Lascăr 69, București",
+              "address": "Random House",
+              "sublocality": "Sectorul 2",
+              "city": "București",
+              "region": "București",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "region_short": "București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Sectorul 2",
+          "country_code": "RO",
+          "full_address": "Random House, Strada Vasile Lascăr 69, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada Vasile Lascăr 69, București",
+          "place_coordinate": {
+            "latitude": 44.443151,
+            "longitude": 26.110019800000003
+          },
+          "apple_maps_place_id": "I6827F90685F39107",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.110019800000003,
+          "latitude": 44.443151
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-APlv4Fq23BYihMs",
+        "coordinate": null,
+        "description_short": null,
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Personal",
+        "personal_user_api_id": "usr-H6dqC2kyqcwpcW5",
+        "slug": null,
+        "start_date": null,
+        "website": null,
+        "is_personal": true,
+        "personal_user": {
+          "api_id": "usr-H6dqC2kyqcwpcW5",
+          "name": "Teodora Ionescu",
+          "username": null
+        },
+        "timezone": null
+      },
+      "start_at": "2027-01-13T16:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-H6dqC2kyqcwpcW5",
+          "name": "Teodora Ionescu",
+          "username": null
+        }
+      ],
+      "guest_count": 14,
+      "ticket_count": 14,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": true
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-fIzAbDjnG7Bzg4d",
+      "event": {
+        "api_id": "evt-fIzAbDjnG7Bzg4d",
+        "calendar_api_id": "cal-mOfjWUHJcGQxNpY",
+        "end_at": "2027-01-14T19:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "The Great Marketing Reboot",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/p2/48c75c1b-7b57-4325-84fe-d0cc3d87a8a3.png",
+        "start_at": "2027-01-14T16:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "77o4fp7g",
+        "user_api_id": "usr-BRHZkpXDFPoBeN3",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "EFdeN",
+          "country": "Romania",
+          "place_id": "ChIJwSXbKrz4sUARTTRix-B07w4",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "EFdeN Sustainable City",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Sectorul 2",
+              "full_address": "EFdeN Sustainable City, Bulevardul Pache Protopopescu 66, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Bulevardul Pache Protopopescu 66, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Sectorul 2",
+          "country_code": "RO",
+          "full_address": "EFdeN, Bulevardul Pache Protopopescu 66, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Bulevardul Pache Protopopescu 66, București",
+          "place_coordinate": {
+            "latitude": 44.439572,
+            "longitude": 26.1270527
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1270527,
+          "latitude": 44.439572
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-mOfjWUHJcGQxNpY",
+        "coordinate": null,
+        "description_short": null,
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Personal",
+        "personal_user_api_id": "usr-BRHZkpXDFPoBeN3",
+        "slug": null,
+        "start_date": null,
+        "website": null,
+        "is_personal": true,
+        "personal_user": {
+          "api_id": "usr-BRHZkpXDFPoBeN3",
+          "name": "Digitario",
+          "username": "digitario"
+        },
+        "timezone": null
+      },
+      "start_at": "2027-01-14T16:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-BRHZkpXDFPoBeN3",
+          "name": "Digitario",
+          "username": "digitario"
+        }
+      ],
+      "guest_count": 12,
+      "ticket_count": 12,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-qImYOfXUpQzYXHD",
+      "event": {
+        "api_id": "evt-qImYOfXUpQzYXHD",
+        "calendar_api_id": "cal-QAjYEl4RoN2BcmH",
+        "end_at": "2027-01-14T20:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/jl/9f5e9ec2-f6b6-4475-9028-34c25cf09d71.png",
+        "start_at": "2027-01-14T19:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "atwrem0o",
+        "user_api_id": "usr-nxYo1MzDedQUAkw",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+          "country": "Romania",
+          "place_id": "ChIJVUMARhr_sUARqt2s55MjLhQ",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 4",
+              "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Strada Tăbăcarilor 7, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "Urmează pinul de pe Google: https://g.page/KravMagaTineretului. Când ieși din gang, este prima ușă pe dreapta. Vino cu 15 minute înainte. Parcarea pe stradă, în zona Pieței Bucur, nu se plătește, iar de acolo ajungi la sală în 30 de secunde. Te rog nu parca pe strada Verzișori. Ești la circa 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului.",
+          "sublocality": "Bucureşti Sectorul 4",
+          "country_code": "RO",
+          "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada Tăbăcarilor 7, București",
+          "place_coordinate": {
+            "latitude": 44.4209586,
+            "longitude": 26.1079372
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1079372,
+          "latitude": 44.4209586
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-QAjYEl4RoN2BcmH",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Artă marțială de autoapărare la Tineretului. Te antrenezi cu mine, Sorin Matei, instructor centură neagră, la 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului. Prima lecție 50 lei.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+        "personal_user_api_id": null,
+        "slug": "kravmaga-bucuresti",
+        "start_date": null,
+        "website": "https://bukan.ro/team/sorin-matei",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-14T19:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-nxYo1MzDedQUAkw",
+          "name": "Sorin Matei",
+          "username": null
+        }
+      ],
+      "guest_count": 10,
+      "ticket_count": 10,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-D2U169tAAPhFpYQ",
+      "event": {
+        "api_id": "evt-D2U169tAAPhFpYQ",
+        "calendar_api_id": "cal-mktOF2RZZ0PyyVV",
+        "end_at": "2027-01-16T18:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Kirtan: Ecstatic Chanting & Dancing",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/15/6cd20d1d-73fd-43db-ab49-5b57d831b217.png",
+        "start_at": "2027-01-16T16:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "h4gzdk5b",
+        "user_api_id": "usr-HbGMpM5vva3ALlH",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Ekam Yoga Studio",
+          "country": "Romania",
+          "place_id": "ChIJhfX5acr5sUARd32R7PEWgIs",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Ekam Yoga Studio",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Sectorul 2",
+              "full_address": "Ekam Yoga Studio, Dacia Bd 56, 020061 București, România",
+              "region_short": "București",
+              "short_address": "Dacia Bd 56, București"
+            },
+            "en-GB": {
+              "city": "București",
+              "region": "București",
+              "address": "Ekam Yoga Studio",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "sublocality": "Sectorul 2",
+              "full_address": "Ekam Yoga Studio, Dacia Bd 56, 020061 București, Romania",
+              "region_short": "București",
+              "short_address": "Dacia Bd 56, București"
+            },
+            "en": {
+              "full_address": "Ekam Yoga Studio, Dacia Bd 56, 020061 București, Romania",
+              "short_address": "Dacia Bd 56, București",
+              "address": "Ekam Yoga Studio",
+              "sublocality": "Sectorul 2",
+              "city": "București",
+              "region": "București",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "region_short": "București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Sectorul 2",
+          "country_code": "RO",
+          "full_address": "Ekam Yoga Studio, Dacia Bd 56, 020061 București, Romania",
+          "region_short": "București",
+          "short_address": "Dacia Bd 56, București",
+          "place_coordinate": {
+            "latitude": 44.4461595,
+            "longitude": 26.1049845
+          },
+          "apple_maps_place_id": "I3591C599C8177091",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1049845,
+          "latitude": 44.4461595
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-mktOF2RZZ0PyyVV",
+        "coordinate": null,
+        "description_short": null,
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Personal",
+        "personal_user_api_id": "usr-HbGMpM5vva3ALlH",
+        "slug": null,
+        "start_date": null,
+        "website": null,
+        "is_personal": true,
+        "personal_user": {
+          "api_id": "usr-HbGMpM5vva3ALlH",
+          "name": "Dana Nedelcu",
+          "username": null
+        },
+        "timezone": null
+      },
+      "start_at": "2027-01-16T16:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-HbGMpM5vva3ALlH",
+          "name": "Dana Nedelcu",
+          "username": null
+        }
+      ],
+      "guest_count": 10,
+      "ticket_count": 10,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-wO23aLuBrP6LVpG",
+      "event": {
+        "api_id": "evt-wO23aLuBrP6LVpG",
+        "calendar_api_id": "cal-hFZuEqq0OsK9LZy",
+        "end_at": "2027-01-19T18:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "EIS Talks #5: Marketing în era AI: Cum dai voce inițiativelor de sustenabilitate",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/ab/c60c32aa-7f73-4486-bf97-06c3f1d30f5b.png",
+        "start_at": "2027-01-19T16:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "wjbxt10y",
+        "user_api_id": "usr-chBMaq2EHDQmPco",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "EFdeN",
+          "country": "Romania",
+          "place_id": "ChIJwSXbKrz4sUARTTRix-B07w4",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "EFdeN Sustainable City",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Sectorul 2",
+              "full_address": "EFdeN Sustainable City, Bulevardul Pache Protopopescu 66, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Bulevardul Pache Protopopescu 66, București"
+            },
+            "en-GB": {
+              "city": "București",
+              "region": "București",
+              "address": "EFdeN",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "sublocality": "Sectorul 2",
+              "full_address": "EFdeN, Bulevardul Pache Protopopescu 66, 030167 București, Romania",
+              "region_short": "București",
+              "short_address": "Bulevardul Pache Protopopescu 66, București"
+            },
+            "en": {
+              "full_address": "EFdeN, Bulevardul Pache Protopopescu 66, 030167 București, Romania",
+              "short_address": "Bulevardul Pache Protopopescu 66, București",
+              "address": "EFdeN",
+              "sublocality": "Sectorul 2",
+              "city": "București",
+              "region": "București",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "region_short": "București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "EFdeN este situat în zona din spate a incintei Facultății de Inginerie a Instalațiilor, spre partea stângă a curții, accesul realizându-se dinspre Bulevardul Pache Protopopescu, prin curtea campusului.",
+          "sublocality": "Sectorul 2",
+          "country_code": "RO",
+          "full_address": "EFdeN, Bulevardul Pache Protopopescu 66, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Bulevardul Pache Protopopescu 66, București",
+          "place_coordinate": {
+            "latitude": 44.439572,
+            "longitude": 26.1270527
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1270527,
+          "latitude": 44.439572
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-hFZuEqq0OsK9LZy",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "The shared calendar for the EIS community: official EIS events, sessions and gatherings, plus anything our wolves are hosting or joining across the sustainability ecosystem. 🐾",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "EIS by EFdeN - Pack Calendar",
+        "personal_user_api_id": null,
+        "slug": "EISbyEFdeNEvents",
+        "start_date": null,
+        "website": "https://eisbyefden.org/",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-19T16:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-chBMaq2EHDQmPco",
+          "name": "Beatrice Horvath",
+          "username": null
+        },
+        {
+          "api_id": "usr-iZJIdc3Oa85tveK",
+          "name": "Ioana Mihăilescu",
+          "username": null
+        }
+      ],
+      "guest_count": 19,
+      "ticket_count": 19,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": true
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-RXpY9vg9yH6FCNa",
+      "event": {
+        "api_id": "evt-RXpY9vg9yH6FCNa",
+        "calendar_api_id": "cal-QAjYEl4RoN2BcmH",
+        "end_at": "2027-01-21T20:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/m5/cdefbfbb-77c2-4b22-809b-156e3d94e741.png",
+        "start_at": "2027-01-21T19:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "471az94g",
+        "user_api_id": "usr-nxYo1MzDedQUAkw",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+          "country": "Romania",
+          "place_id": "ChIJVUMARhr_sUARqt2s55MjLhQ",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 4",
+              "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Strada Tăbăcarilor 7, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "Urmează pinul de pe Google: https://g.page/KravMagaTineretului. Când ieși din gang, este prima ușă pe dreapta. Vino cu 15 minute înainte. Parcarea pe stradă, în zona Pieței Bucur, nu se plătește, iar de acolo ajungi la sală în 30 de secunde. Te rog nu parca pe strada Verzișori. Ești la circa 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului.",
+          "sublocality": "Bucureşti Sectorul 4",
+          "country_code": "RO",
+          "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada Tăbăcarilor 7, București",
+          "place_coordinate": {
+            "latitude": 44.4209586,
+            "longitude": 26.1079372
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1079372,
+          "latitude": 44.4209586
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-QAjYEl4RoN2BcmH",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Artă marțială de autoapărare la Tineretului. Te antrenezi cu mine, Sorin Matei, instructor centură neagră, la 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului. Prima lecție 50 lei.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+        "personal_user_api_id": null,
+        "slug": "kravmaga-bucuresti",
+        "start_date": null,
+        "website": "https://bukan.ro/team/sorin-matei",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-21T19:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-nxYo1MzDedQUAkw",
+          "name": "Sorin Matei",
+          "username": null
+        }
+      ],
+      "guest_count": 11,
+      "ticket_count": 11,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-HXkVPXEnBaR3Pge",
+      "event": {
+        "api_id": "evt-HXkVPXEnBaR3Pge",
+        "calendar_api_id": "cal-i6safuEqWFPKO7T",
+        "end_at": "2027-01-26T18:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Growth, Tested: Would You Bet on This?",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/lv/8c7302dd-b2ce-4115-81b6-d2e67d3eb134.png",
+        "start_at": "2027-01-26T14:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "lp22zvou",
+        "user_api_id": "usr-Mnr3hR36QmD94oz",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "UiPath Robotic Process Automation",
+          "country": "Romania",
+          "place_id": "ChIJB7M9SlP_sUAR73noziUtCxM",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "UiPath Robotic Process Automation",
+              "country": "România",
+              "city_state": "București, București",
+              "sublocality": "Dorobanți",
+              "full_address": "UiPath Robotic Process Automation, Strada Căderea Bastiliei 39, 010613 București, România",
+              "short_address": "Strada Căderea Bastiliei 39, București"
+            }
+          },
+          "city_state": "București, București",
+          "description": "Enter through Intrarea Anasonului of the Landmark Office Building. The event will take place on the ground floor, near the reception area.",
+          "sublocality": "Dorobanți",
+          "country_code": "RO",
+          "full_address": "UiPath Robotic Process Automation, Strada Căderea Bastiliei 39, 010613 București, Romania",
+          "short_address": "Strada Căderea Bastiliei 39, București",
+          "place_coordinate": null,
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.095843799999997,
+          "latitude": 44.4503482
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-i6safuEqWFPKO7T",
+        "coordinate": {
+          "longitude": -0.12758619999999998,
+          "latitude": 51.5072178
+        },
+        "description_short": "",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "London",
+          "region": "England",
+          "country": "United Kingdom",
+          "place_id": "ChIJdd4hrwug2EcRmSrV3Vo6llI",
+          "timezone": "Europe/London",
+          "localized": {
+            "en-GB": {
+              "city": "London",
+              "region": "England",
+              "country": "United Kingdom"
+            }
+          },
+          "country_code": "GB"
+        },
+        "name": "BeeGlobal",
+        "personal_user_api_id": null,
+        "slug": "beeglobal",
+        "start_date": null,
+        "website": "https://beeglobal.co/",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/London"
+      },
+      "start_at": "2027-01-26T14:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-Mnr3hR36QmD94oz",
+          "name": "Calin Buzan",
+          "username": null
+        },
+        {
+          "api_id": "usr-ZoAyTGEG7G5tUnu",
+          "name": "Razvan Stoica",
+          "username": null
+        }
+      ],
+      "guest_count": 16,
+      "ticket_count": 16,
+      "ticket_info": {
+        "price": {
+          "cents": 7500,
+          "currency": "ron",
+          "is_flexible": false
+        },
+        "is_free": false,
+        "max_price": {
+          "cents": 12500,
+          "currency": "ron"
+        },
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-boW5vQPF8SHW4oB",
+      "event": {
+        "api_id": "evt-boW5vQPF8SHW4oB",
+        "calendar_api_id": "cal-QAjYEl4RoN2BcmH",
+        "end_at": "2027-01-28T20:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/4w/bef729f7-d168-40db-95b9-a04491b634e9.png",
+        "start_at": "2027-01-28T19:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "krrwzuri",
+        "user_api_id": "usr-nxYo1MzDedQUAkw",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+          "country": "Romania",
+          "place_id": "ChIJVUMARhr_sUARqt2s55MjLhQ",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 4",
+              "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Strada Tăbăcarilor 7, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "Urmează pinul de pe Google: https://g.page/KravMagaTineretului. Când ieși din gang, este prima ușă pe dreapta. Vino cu 15 minute înainte. Parcarea pe stradă, în zona Pieței Bucur, nu se plătește, iar de acolo ajungi la sală în 30 de secunde. Te rog nu parca pe strada Verzișori. Ești la circa 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului.",
+          "sublocality": "Bucureşti Sectorul 4",
+          "country_code": "RO",
+          "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada Tăbăcarilor 7, București",
+          "place_coordinate": {
+            "latitude": 44.4209586,
+            "longitude": 26.1079372
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1079372,
+          "latitude": 44.4209586
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-QAjYEl4RoN2BcmH",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Artă marțială de autoapărare la Tineretului. Te antrenezi cu mine, Sorin Matei, instructor centură neagră, la 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului. Prima lecție 50 lei.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+        "personal_user_api_id": null,
+        "slug": "kravmaga-bucuresti",
+        "start_date": null,
+        "website": "https://bukan.ro/team/sorin-matei",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-28T19:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-nxYo1MzDedQUAkw",
+          "name": "Sorin Matei",
+          "username": null
+        }
+      ],
+      "guest_count": 10,
+      "ticket_count": 10,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-jMYD3tudRvEGutF",
+      "event": {
+        "api_id": "evt-jMYD3tudRvEGutF",
+        "calendar_api_id": "cal-QAjYEl4RoN2BcmH",
+        "end_at": "2027-02-04T20:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/o4/9f55187d-6d4a-495a-af15-dae2cc60c0bb.png",
+        "start_at": "2027-02-04T19:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "sj6l1uoo",
+        "user_api_id": "usr-nxYo1MzDedQUAkw",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+          "country": "Romania",
+          "place_id": "ChIJVUMARhr_sUARqt2s55MjLhQ",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 4",
+              "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Strada Tăbăcarilor 7, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "Urmează pinul de pe Google: https://g.page/KravMagaTineretului. Când ieși din gang, este prima ușă pe dreapta. Vino cu 15 minute înainte. Parcarea pe stradă, în zona Pieței Bucur, nu se plătește, iar de acolo ajungi la sală în 30 de secunde. Te rog nu parca pe strada Verzișori. Ești la circa 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului.",
+          "sublocality": "Bucureşti Sectorul 4",
+          "country_code": "RO",
+          "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada Tăbăcarilor 7, București",
+          "place_coordinate": {
+            "latitude": 44.4209586,
+            "longitude": 26.1079372
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1079372,
+          "latitude": 44.4209586
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-QAjYEl4RoN2BcmH",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Artă marțială de autoapărare la Tineretului. Te antrenezi cu mine, Sorin Matei, instructor centură neagră, la 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului. Prima lecție 50 lei.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+        "personal_user_api_id": null,
+        "slug": "kravmaga-bucuresti",
+        "start_date": null,
+        "website": "https://bukan.ro/team/sorin-matei",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-02-04T19:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-nxYo1MzDedQUAkw",
+          "name": "Sorin Matei",
+          "username": null
+        }
+      ],
+      "guest_count": 10,
+      "ticket_count": 10,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-jQJZstSnFiD06wm",
+      "event": {
+        "api_id": "evt-jQJZstSnFiD06wm",
+        "calendar_api_id": "cal-QAjYEl4RoN2BcmH",
+        "end_at": "2027-02-11T20:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/l7/9e8257f8-f66f-4e35-bbb1-cdc0fccdf275.png",
+        "start_at": "2027-02-11T19:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "fx8a6wv3",
+        "user_api_id": "usr-nxYo1MzDedQUAkw",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+          "country": "Romania",
+          "place_id": "ChIJVUMARhr_sUARqt2s55MjLhQ",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 4",
+              "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Strada Tăbăcarilor 7, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "Urmează pinul de pe Google: https://g.page/KravMagaTineretului. Când ieși din gang, este prima ușă pe dreapta. Vino cu 15 minute înainte. Parcarea pe stradă, în zona Pieței Bucur, nu se plătește, iar de acolo ajungi la sală în 30 de secunde. Te rog nu parca pe strada Verzișori. Ești la circa 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului.",
+          "sublocality": "Bucureşti Sectorul 4",
+          "country_code": "RO",
+          "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada Tăbăcarilor 7, București",
+          "place_coordinate": {
+            "latitude": 44.4209586,
+            "longitude": 26.1079372
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1079372,
+          "latitude": 44.4209586
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-QAjYEl4RoN2BcmH",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Artă marțială de autoapărare la Tineretului. Te antrenezi cu mine, Sorin Matei, instructor centură neagră, la 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului. Prima lecție 50 lei.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+        "personal_user_api_id": null,
+        "slug": "kravmaga-bucuresti",
+        "start_date": null,
+        "website": "https://bukan.ro/team/sorin-matei",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-02-11T19:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-nxYo1MzDedQUAkw",
+          "name": "Sorin Matei",
+          "username": null
+        }
+      ],
+      "guest_count": 10,
+      "ticket_count": 10,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-XBG6AnEWT3UUJgF",
+      "event": {
+        "api_id": "evt-XBG6AnEWT3UUJgF",
+        "calendar_api_id": "cal-QAjYEl4RoN2BcmH",
+        "end_at": "2027-02-18T20:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/2c/98256a8e-0176-4de2-9058-607a528d47cf.png",
+        "start_at": "2027-02-18T19:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "uvgph4u3",
+        "user_api_id": "usr-nxYo1MzDedQUAkw",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+          "country": "Romania",
+          "place_id": "ChIJVUMARhr_sUARqt2s55MjLhQ",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 4",
+              "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Strada Tăbăcarilor 7, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "Urmează pinul de pe Google: https://g.page/KravMagaTineretului. Când ieși din gang, este prima ușă pe dreapta. Vino cu 15 minute înainte. Parcarea pe stradă, în zona Pieței Bucur, nu se plătește, iar de acolo ajungi la sală în 30 de secunde. Te rog nu parca pe strada Verzișori. Ești la circa 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului.",
+          "sublocality": "Bucureşti Sectorul 4",
+          "country_code": "RO",
+          "full_address": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo, Strada Tăbăcarilor 7, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada Tăbăcarilor 7, București",
+          "place_coordinate": {
+            "latitude": 44.4209586,
+            "longitude": 26.1079372
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.1079372,
+          "latitude": 44.4209586
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-QAjYEl4RoN2BcmH",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "Artă marțială de autoapărare la Tineretului. Te antrenezi cu mine, Sorin Matei, instructor centură neagră, la 8 minute pe jos de metrou Unirii, Timpuri Noi sau Tineretului. Prima lecție 50 lei.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Scoala Bukan de Krav Maga Bucuresti - Tineretului Dojo",
+        "personal_user_api_id": null,
+        "slug": "kravmaga-bucuresti",
+        "start_date": null,
+        "website": "https://bukan.ro/team/sorin-matei",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-02-18T19:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-nxYo1MzDedQUAkw",
+          "name": "Sorin Matei",
+          "username": null
+        }
+      ],
+      "guest_count": 10,
+      "ticket_count": 10,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-q5WlHcmOLGf5z7c",
+      "event": {
+        "api_id": "evt-q5WlHcmOLGf5z7c",
+        "calendar_api_id": "cal-ApwmamLKRa49VHn",
+        "end_at": "2027-04-18T15:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "COFFeEAST Festival 2027",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/1d/93a72583-cdc8-4a73-be00-421afdd54a5f.png",
+        "start_at": "2027-04-16T07:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "ceg4emqt",
+        "user_api_id": "usr-n8WBIqZqvMrkE8C",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Romexpo",
+          "country": "Romania",
+          "place_id": "ChIJr88jHTgCskARoPZY762tzIA",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Romexpo",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 1",
+              "full_address": "Romexpo, Bulevardul Mărăști 65-67, 011465 București, România",
+              "region_short": "București",
+              "short_address": "Bulevardul Mărăști 65-67, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Bucureşti Sectorul 1",
+          "country_code": "RO",
+          "full_address": "Romexpo, Bulevardul Mărăști 65-67, 011465 București, Romania",
+          "region_short": "București",
+          "short_address": "Bulevardul Mărăști 65-67, București",
+          "place_coordinate": {
+            "latitude": 44.4761824,
+            "longitude": 26.0650893
+          },
+          "apple_maps_place_id": "I465DEA690E8B67",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.0650893,
+          "latitude": 44.4761824
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-ApwmamLKRa49VHn",
+        "coordinate": null,
+        "description_short": null,
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Personal",
+        "personal_user_api_id": "usr-n8WBIqZqvMrkE8C",
+        "slug": null,
+        "start_date": null,
+        "website": null,
+        "is_personal": true,
+        "personal_user": {
+          "api_id": "usr-n8WBIqZqvMrkE8C",
+          "name": "COFFeEAST",
+          "username": null
+        },
+        "timezone": null
+      },
+      "start_at": "2027-04-16T07:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-n8WBIqZqvMrkE8C",
+          "name": "COFFeEAST",
+          "username": null
+        }
+      ],
+      "guest_count": 16,
+      "ticket_count": 16,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    }
+  ],
+  "calendar:turadeduminica": [],
+  "calendar:CafeauaDeSambata": [
+    {
+      "api_id": "calev-b8oy6q8pokdoOHD",
+      "event": {
+        "api_id": "evt-1FHwRZy5HEyVwgM",
+        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
+        "end_at": "2027-01-09T14:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Cafeaua de Sâmbătă #11 Brașov | Social Meetup",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/w9/d3914680-5cbe-4db0-8aa6-2de5bd228cae.png",
+        "start_at": "2027-01-09T11:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "emry5uyb",
+        "user_api_id": "usr-qvDXAFqTEFvT4tG",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Brașov",
+          "type": "google",
+          "region": "Județul Brașov",
+          "address": "Purpur Coffee",
+          "country": "Romania",
+          "place_id": "ChIJqYuBs_lbs0ARSZJELd4v3y4",
+          "localized": {
+            "ro": {
+              "city": "Brașov",
+              "region": "Județul Brașov",
+              "address": "Purpur Coffee",
+              "country": "România",
+              "city_state": "Brașov, România",
+              "sublocality": "Centrul Nou",
+              "full_address": "Purpur Coffee, Bulevardul 15 Noiembrie 25, 500096 Brașov, România",
+              "region_short": "BV",
+              "short_address": "Bulevardul 15 Noiembrie 25, Brașov"
+            }
+          },
+          "city_state": "Brașov, Romania",
+          "description": "",
+          "sublocality": "Centrul Nou",
+          "country_code": "RO",
+          "full_address": "Purpur Coffee, Bulevardul 15 Noiembrie 25, 500096 Brașov, Romania",
+          "region_short": "BV",
+          "short_address": "Bulevardul 15 Noiembrie 25, Brașov",
+          "place_coordinate": {
+            "latitude": 45.647468499999995,
+            "longitude": 25.6022119
+          },
+          "apple_maps_place_id": "I3AFE3200861AD780",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 25.6022119,
+          "latitude": 45.647468499999995
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-EoV2Bj45CjQhWF3",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
+        "personal_user_api_id": null,
+        "slug": "CafeauaDeSambata",
+        "start_date": null,
+        "website": "https://cafeauadesambata.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-09T11:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-qvDXAFqTEFvT4tG",
+          "name": "Ionut Alexandru Stanciu",
+          "username": "alexstanciu"
+        },
+        {
+          "api_id": "usr-d5LUqEPbebpVMpL",
+          "name": "Teodora Pamfile",
+          "username": "teodorapamfile"
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null,
+      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
+      "is_manager": true,
+      "platform": "luma",
+      "status": "approved",
+      "tags": []
+    },
+    {
+      "api_id": "calev-ZCbG0Jn35zVmiON",
+      "event": {
+        "api_id": "evt-XCNgKz9NznRRM9C",
+        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
+        "end_at": "2027-01-09T14:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Cafeaua de Sâmbătă #9 Ploiești | Social Meetup",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/ex/291f1e32-8568-4c4c-8a05-c4a9f6aab639.png",
+        "start_at": "2027-01-09T11:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "7h9h9svv",
+        "user_api_id": "usr-qvDXAFqTEFvT4tG",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Ploiești",
+          "type": "google",
+          "region": "Județul Prahova",
+          "address": "Loc de Firesc",
+          "country": "Romania",
+          "place_id": "ChIJT5CK1DxJskARE9Jz6JLOHPM",
+          "localized": {
+            "ro": {
+              "city": "Ploiești",
+              "region": "Județul Prahova",
+              "address": "Loc de Firesc",
+              "country": "România",
+              "city_state": "Ploiești, România",
+              "sublocality": "Ana Ipătescu",
+              "full_address": "Loc de Firesc, Strada Rudului 80, 100310 Ploiești, România",
+              "region_short": "PH",
+              "short_address": "Strada Rudului 80, Ploiești"
+            }
+          },
+          "city_state": "Ploiești, Romania",
+          "description": "",
+          "sublocality": "Ana Ipătescu",
+          "country_code": "RO",
+          "full_address": "Loc de Firesc, Strada Rudului 80, 100310 Ploiești, Romania",
+          "region_short": "PH",
+          "short_address": "Strada Rudului 80, Ploiești",
+          "place_coordinate": {
+            "latitude": 44.932334999999995,
+            "longitude": 26.0196951
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.0196951,
+          "latitude": 44.932334999999995
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-EoV2Bj45CjQhWF3",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
+        "personal_user_api_id": null,
+        "slug": "CafeauaDeSambata",
+        "start_date": null,
+        "website": "https://cafeauadesambata.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-09T11:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-qvDXAFqTEFvT4tG",
+          "name": "Ionut Alexandru Stanciu",
+          "username": "alexstanciu"
+        },
+        {
+          "api_id": "usr-sVFFKe3jlfDTcVF",
+          "name": "Elena Penescu",
+          "username": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null,
+      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
+      "is_manager": true,
+      "platform": "luma",
+      "status": "approved",
+      "tags": []
+    },
+    {
+      "api_id": "calev-cIJde37RF7bwGV3",
+      "event": {
+        "api_id": "evt-EzNA7vkGPgFhfTy",
+        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
+        "end_at": "2027-01-09T15:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Cafeaua de Sâmbătă #36 București | Social Meetup",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/dq/ae351333-bcdc-42ec-9db2-5cad2d591662.png",
+        "start_at": "2027-01-09T12:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "2msl9o0x",
+        "user_api_id": "usr-qvDXAFqTEFvT4tG",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Nookyard | Daytime Private Member's Club",
+          "country": "Romania",
+          "place_id": "ChIJrSWbeRn_sUARuiMGwHGPYYg",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Nookyard | Daytime Private Member's Club",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 3",
+              "full_address": "Nookyard | Daytime Private Member's Club, Strada Oltarului 3, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Strada Oltarului 3, București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Bucureşti Sectorul 3",
+          "country_code": "RO",
+          "full_address": "Nookyard | Daytime Private Member's Club, Strada Oltarului 3, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada Oltarului 3, București",
+          "place_coordinate": {
+            "latitude": 44.4420794,
+            "longitude": 26.116931700000002
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.116931700000002,
+          "latitude": 44.4420794
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-EoV2Bj45CjQhWF3",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
+        "personal_user_api_id": null,
+        "slug": "CafeauaDeSambata",
+        "start_date": null,
+        "website": "https://cafeauadesambata.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-09T12:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-qvDXAFqTEFvT4tG",
+          "name": "Ionut Alexandru Stanciu",
+          "username": "alexstanciu"
+        },
+        {
+          "api_id": "usr-dGeFgt7aJlXHHeB",
+          "name": "Alina Canura - Anghel",
+          "username": "alinaxanghel"
+        },
+        {
+          "api_id": "usr-w0OAEd8IDXZJblV",
+          "name": "Valentin Vlad",
+          "username": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null,
+      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
+      "is_manager": true,
+      "platform": "luma",
+      "status": "approved",
+      "tags": []
+    },
+    {
+      "api_id": "calev-DOd9OXnyL64FKe4",
+      "event": {
+        "api_id": "evt-gcFogW1iqK9uh4F",
+        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
+        "end_at": "2027-01-09T14:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Cafeaua de Sâmbătă #3 Sibiu | Social Meetup",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/ob/7830f8a4-37bf-493a-8807-66f70aa899bd.png",
+        "start_at": "2027-01-09T12:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "zmwgauwq",
+        "user_api_id": "usr-qvDXAFqTEFvT4tG",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Sibiu",
+          "type": "google",
+          "region": "Județul Sibiu",
+          "address": "Anima Cafe",
+          "country": "Romania",
+          "place_id": "ChIJrTJ7AQBnTEcRoB-7179kljU",
+          "localized": {
+            "ro": {
+              "city": "Sibiu",
+              "region": "Județul Sibiu",
+              "address": "Anima Cafe",
+              "country": "România",
+              "city_state": "Sibiu, România",
+              "sublocality": "Orașul de Jos",
+              "full_address": "Anima Cafe, Strada Ocnei 5-7, 550188 Sibiu, România",
+              "region_short": "SB",
+              "short_address": "Strada Ocnei 5-7, Sibiu"
+            }
+          },
+          "city_state": "Sibiu, Romania",
+          "description": "",
+          "sublocality": "The Lower Town",
+          "country_code": "RO",
+          "full_address": "Anima Cafe, Strada Ocnei 5-7, 550188 Sibiu, Romania",
+          "region_short": "SB",
+          "short_address": "Strada Ocnei 5-7, Sibiu",
+          "place_coordinate": {
+            "latitude": 45.7998148,
+            "longitude": 24.150319099999997
+          },
+          "apple_maps_place_id": "I7DDFB9601C9A7C84",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 24.150319099999997,
+          "latitude": 45.7998148
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-EoV2Bj45CjQhWF3",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
+        "personal_user_api_id": null,
+        "slug": "CafeauaDeSambata",
+        "start_date": null,
+        "website": "https://cafeauadesambata.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-09T12:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-qvDXAFqTEFvT4tG",
+          "name": "Ionut Alexandru Stanciu",
+          "username": "alexstanciu"
+        },
+        {
+          "api_id": "usr-KvAsz2C6LHoxyvl",
+          "name": "Simona Iacoban",
+          "username": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null,
+      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
+      "is_manager": true,
+      "platform": "luma",
+      "status": "approved",
+      "tags": []
+    },
+    {
+      "api_id": "calev-HatNzAGrryqIwEj",
+      "event": {
+        "api_id": "evt-HJJ1cOcntWkzHGM",
+        "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
+        "end_at": "2027-01-09T15:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Cafeaua de Sâmbătă #7 Timișoara | Social Meetup",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/o5/80047703-c7e9-40b8-8460-7445355e8b48.png",
+        "start_at": "2027-01-09T12:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "kdcdrnld",
+        "user_api_id": "usr-qvDXAFqTEFvT4tG",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Timișoara",
+          "type": "google",
+          "region": "Județul Timiș",
+          "address": "Street Coffee Roasters",
+          "country": "Romania",
+          "place_id": "ChIJhaUAYwBnRUcRJT1NnIicR7c",
+          "localized": {
+            "ro": {
+              "city": "Timișoara",
+              "region": "Județul Timiș",
+              "address": "Street Coffee Roasters",
+              "country": "România",
+              "city_state": "Timișoara, România",
+              "sublocality": "Bastion",
+              "full_address": "Street Coffee Roasters, Bulevardul Take Ionescu 46, Timișoara, România",
+              "region_short": "TM",
+              "short_address": "Bulevardul Take Ionescu 46, Timișoara"
+            }
+          },
+          "city_state": "Timișoara, Romania",
+          "description": "",
+          "sublocality": "Bastion",
+          "country_code": "RO",
+          "full_address": "Street Coffee Roasters, Bulevardul Take Ionescu 46, Timișoara, Romania",
+          "region_short": "TM",
+          "short_address": "Bulevardul Take Ionescu 46, Timișoara",
+          "place_coordinate": {
+            "latitude": 45.760312299999995,
+            "longitude": 21.242977
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 21.242977,
+          "latitude": 45.760312299999995
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-EoV2Bj45CjQhWF3",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "​Nu vindem nimic. Nu facem networking forțat. Nu există presiunea de a impresiona pe nimeni.\n\n​Ne vedem pur și simplu la o cafea, ne relaxăm, râdem, glumim și ieșim puțin din rutina de zi cu zi.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Cafeaua De Sâmbătă (CafeauaDeSambata.ro)",
+        "personal_user_api_id": null,
+        "slug": "CafeauaDeSambata",
+        "start_date": null,
+        "website": "https://cafeauadesambata.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-09T12:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-qvDXAFqTEFvT4tG",
+          "name": "Ionut Alexandru Stanciu",
+          "username": "alexstanciu"
+        },
+        {
+          "api_id": "usr-8q6zWvyob6XcrAT",
+          "name": "Andreea Miclaus",
+          "username": null
+        }
+      ],
+      "guest_count": 2,
+      "ticket_count": 2,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null,
+      "calendar_api_id": "cal-EoV2Bj45CjQhWF3",
+      "is_manager": true,
+      "platform": "luma",
+      "status": "approved",
+      "tags": []
+    }
+  ]
+}
