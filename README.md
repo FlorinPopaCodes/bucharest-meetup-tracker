@@ -7,11 +7,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Duminică, 27 decembrie
 
 - `09:00` [Tura de mers Herăstrău](https://lu.ma/wwkf6fem)  
-  <sub>Emily Merdus · 9 participanți</sub>
+  <sub>Emily Merdus · 14 participanți</sub>
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/dmqg6mcr)  
-  <sub>Irina Tenovici · 11 participanți</sub>
+  <sub>Irina Tenovici · 10 participanți</sub>
 - `09:00` [Tura de mers Tineretului](https://lu.ma/tbq7h1dj)  
-  <sub>Nicoleta Ifrim · 7 participanți</sub>
+  <sub>Nicoleta Ifrim · 8 participanți</sub>
 
 ### Marți, 29 decembrie
 
@@ -21,7 +21,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Joi, 31 decembrie
 
 - `10:00` [Tura de mers, ediție specială de Revelion: Herăstrău](https://lu.ma/282itgua)  
-  <sub>Endi Ungureanu · 14 participanți</sub>
+  <sub>Endi Ungureanu · 18 participanți</sub>
 
 ### Joi, 7 ianuarie
 
@@ -33,15 +33,20 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `14:00` [Cafeaua de Sâmbătă #36 București \| Social Meetup](https://lu.ma/2msl9o0x)  
   <sub>Ionut Alexandru Stanciu</sub>
 
+### Duminică, 10 ianuarie
+
+- `13:00` [Pauza de cafea… între fete \| Vision Board Edition](https://lu.ma/c2qy0xst)  
+  <sub>Mihailescu Floriana Elena · 8 participanți</sub>
+
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-26)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-27)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-26)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-27)
 
 ## Despre
 
@@ -55,4 +60,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 26 decembrie 2026*
+*Actualizat: 27 decembrie 2026*
