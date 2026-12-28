@@ -128,8 +128,8 @@
           "username": "321sport"
         }
       ],
-      "guest_count": 6,
-      "ticket_count": 6,
+      "guest_count": 7,
+      "ticket_count": 7,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -247,13 +247,271 @@
           "username": "endi"
         }
       ],
-      "guest_count": 59,
-      "ticket_count": 59,
+      "guest_count": 84,
+      "ticket_count": 84,
       "ticket_info": {
         "price": null,
         "is_free": true,
         "max_price": null,
         "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-ie5Gu9SDBJA9zFm",
+      "event": {
+        "api_id": "evt-ie5Gu9SDBJA9zFm",
+        "calendar_api_id": "cal-Zz8nwW1HYg9nsmu",
+        "end_at": "2027-01-01T12:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "111 RUN by RunSummit",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/7t/cc07e2f1-2769-42d7-b761-f4fdd6867ad2.png",
+        "start_at": "2027-01-01T11:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "2cyoz713",
+        "user_api_id": "usr-pEuVQqDYoTe46Rv",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Bucharest",
+          "type": "google",
+          "region": "Bucharest",
+          "address": "Tineretului Park",
+          "country": "Romania",
+          "place_id": "ChIJ_9zV0qr_sUARjk_kKHWdIpw",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Parcul Tineretului",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 4",
+              "full_address": "Parcul Tineretului, Bucureşti Sectorul 4, București, România",
+              "region_short": "București",
+              "short_address": "București"
+            },
+            "en-GB": {
+              "city": "Bucharest",
+              "region": "Bucharest",
+              "address": "Tineretului Park",
+              "country": "Romania",
+              "city_state": "Bucharest, Romania",
+              "sublocality": "Sector 4",
+              "full_address": "Tineretului Park, Sector 4, Bucharest, Romania",
+              "region_short": "Bucharest",
+              "short_address": "Bucharest"
+            },
+            "en": {
+              "full_address": "Tineretului Park, Sector 4, Bucharest, Romania",
+              "short_address": "Bucharest",
+              "address": "Tineretului Park",
+              "sublocality": "Sector 4",
+              "city": "Bucharest",
+              "region": "Bucharest",
+              "country": "Romania",
+              "city_state": "Bucharest, Romania",
+              "region_short": "Bucharest"
+            }
+          },
+          "city_state": "Bucharest, Romania",
+          "description": "",
+          "sublocality": "Sector 4",
+          "country_code": "RO",
+          "full_address": "Tineretului Park, Sector 4, Bucharest, Romania",
+          "region_short": "Bucharest",
+          "short_address": "Bucharest",
+          "place_coordinate": {
+            "latitude": 44.4078666,
+            "longitude": 26.1050687
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.104569903131193,
+          "latitude": 44.41368128820698
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Zz8nwW1HYg9nsmu",
+        "coordinate": null,
+        "description_short": null,
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Personal",
+        "personal_user_api_id": "usr-pEuVQqDYoTe46Rv",
+        "slug": null,
+        "start_date": null,
+        "website": null,
+        "is_personal": true,
+        "personal_user": {
+          "api_id": "usr-pEuVQqDYoTe46Rv",
+          "name": "Silviu Popescu",
+          "username": null
+        },
+        "timezone": null
+      },
+      "start_at": "2027-01-01T11:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-pEuVQqDYoTe46Rv",
+          "name": "Silviu Popescu",
+          "username": null
+        }
+      ],
+      "guest_count": 16,
+      "ticket_count": 16,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-mN034BPm6cLrqaH",
+      "event": {
+        "api_id": "evt-mN034BPm6cLrqaH",
+        "calendar_api_id": "cal-vtTRvYx8UKwi3cp",
+        "end_at": "2027-01-05T19:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Think Beyond: The Square Chess Salon",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/ol/8681da73-3851-4fcf-ad75-9e449b87fc37.png",
+        "start_at": "2027-01-05T16:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "wm3wlkl4",
+        "user_api_id": "usr-B0mYjwQfFHKwJRE",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Mélange Café",
+          "country": "Romania",
+          "place_id": "ChIJ744zvFT_sUARqHmA4rPmrbo",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Mélange Café",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Sectorul 2",
+              "full_address": "Mélange Café, Strada Oltarului 3, 030167 București, România",
+              "region_short": "București",
+              "short_address": "Strada Oltarului 3, București"
+            },
+            "en-GB": {
+              "city": "București",
+              "region": "București",
+              "address": "Mélange Café",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "sublocality": "Sectorul 2",
+              "full_address": "Mélange Café, Strada Oltarului 3, 030167 București, Romania",
+              "region_short": "București",
+              "short_address": "Strada Oltarului 3, București"
+            },
+            "en": {
+              "full_address": "Mélange Café, Strada Oltarului 3, 030167 București, Romania",
+              "short_address": "Strada Oltarului 3, București",
+              "address": "Mélange Café",
+              "sublocality": "Sectorul 2",
+              "city": "București",
+              "region": "București",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "region_short": "București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Sectorul 2",
+          "country_code": "RO",
+          "full_address": "Mélange Café, Strada Oltarului 3, 030167 București, Romania",
+          "region_short": "București",
+          "short_address": "Strada Oltarului 3, București",
+          "place_coordinate": {
+            "latitude": 44.4420794,
+            "longitude": 26.116931700000002
+          },
+          "apple_maps_place_id": "ICEAD269819C1EDE4",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.116931700000002,
+          "latitude": 44.4420794
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-vtTRvYx8UKwi3cp",
+        "coordinate": null,
+        "description_short": null,
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Personal",
+        "personal_user_api_id": "usr-B0mYjwQfFHKwJRE",
+        "slug": null,
+        "start_date": null,
+        "website": null,
+        "is_personal": true,
+        "personal_user": {
+          "api_id": "usr-B0mYjwQfFHKwJRE",
+          "name": "THE SQUARE Chess Club",
+          "username": null
+        },
+        "timezone": null
+      },
+      "start_at": "2027-01-05T16:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-B0mYjwQfFHKwJRE",
+          "name": "THE SQUARE Chess Club",
+          "username": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": {
+          "cents": 7500,
+          "currency": "ron",
+          "is_flexible": false
+        },
+        "is_free": false,
+        "max_price": null,
+        "require_approval": true
       },
       "registration_availability": "open",
       "waitlist_active": false,
@@ -839,8 +1097,8 @@
           "username": "digitario"
         }
       ],
-      "guest_count": 15,
-      "ticket_count": 15,
+      "guest_count": 18,
+      "ticket_count": 18,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1243,6 +1501,148 @@
       "featured_city": null
     },
     {
+      "api_id": "evt-rmeUYAGEfGUjs7E",
+      "event": {
+        "api_id": "evt-rmeUYAGEfGUjs7E",
+        "calendar_api_id": "cal-opK22VKTJQAgh6J",
+        "end_at": "2027-01-21T21:30:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "AI Social - Conversations Above The City",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/dh/9d788b15-2b22-4471-9a82-9caabf7f634d.png",
+        "start_at": "2027-01-21T16:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "q5b7igop",
+        "user_api_id": "usr-gqX3jR27DYowL2R",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Linea | Closer To The Moon",
+          "country": "Romania",
+          "place_id": "ChIJZQYfWED_sUARfz4m1Cr6Krw",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Linea | Closer To The Moon",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 3",
+              "full_address": "Linea | Closer To The Moon, Strada Lipscani 17, Fifth Floor, 050071 București, România",
+              "region_short": "București",
+              "short_address": "Magazinul Victoria, Strada Lipscani 17, Fifth Floor, București"
+            },
+            "en-GB": {
+              "city": "București",
+              "region": "București",
+              "address": "Linea | Closer To The Moon",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "sublocality": "Bucureşti Sectorul 3",
+              "full_address": "Linea | Closer To The Moon, Strada Lipscani 17, Fifth Floor, 050071 București, Romania",
+              "region_short": "București",
+              "short_address": "Victoria Store, Strada Lipscani 17, Fifth Floor, București"
+            },
+            "en": {
+              "full_address": "Linea | Closer To The Moon, Strada Lipscani 17, Fifth Floor, 050071 București, Romania",
+              "short_address": "Victoria Store, Strada Lipscani 17, Fifth Floor, București",
+              "address": "Linea | Closer To The Moon",
+              "sublocality": "Bucureşti Sectorul 3",
+              "city": "București",
+              "region": "București",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "region_short": "București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Bucureşti Sectorul 3",
+          "country_code": "RO",
+          "full_address": "Linea | Closer To The Moon, Strada Lipscani 17, Fifth Floor, 050071 București, Romania",
+          "region_short": "București",
+          "short_address": "Victoria Store, Strada Lipscani 17, Fifth Floor, București",
+          "place_coordinate": {
+            "latitude": 44.4329793,
+            "longitude": 26.096957600000003
+          },
+          "apple_maps_place_id": "I966572A85F0B78CB",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.096957600000003,
+          "latitude": 44.4329793
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-opK22VKTJQAgh6J",
+        "coordinate": null,
+        "description_short": null,
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Personal",
+        "personal_user_api_id": "usr-gqX3jR27DYowL2R",
+        "slug": null,
+        "start_date": null,
+        "website": null,
+        "is_personal": true,
+        "personal_user": {
+          "api_id": "usr-gqX3jR27DYowL2R",
+          "name": "Ioana Ioanas",
+          "username": null
+        },
+        "timezone": null
+      },
+      "start_at": "2027-01-21T16:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-gqX3jR27DYowL2R",
+          "name": "Ioana Ioanas",
+          "username": null
+        },
+        {
+          "api_id": "usr-W0QIRNpVwCr9HbJ",
+          "name": "The AI Collective",
+          "username": "aicollective"
+        },
+        {
+          "api_id": "usr-eQYiUHKUHVfpTvB",
+          "name": "Irina Raicu",
+          "username": "irinaraicu"
+        },
+        {
+          "api_id": "usr-OgcjWQOzfin8CDg",
+          "name": "Matei Ștefan",
+          "username": "MateiSeneca"
+        }
+      ],
+      "guest_count": 9,
+      "ticket_count": 9,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": true
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
       "api_id": "evt-RXpY9vg9yH6FCNa",
       "event": {
         "api_id": "evt-RXpY9vg9yH6FCNa",
@@ -1356,6 +1756,92 @@
         "max_price": null,
         "is_sold_out": false,
         "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-tBGAyG2pPAj0DIs",
+      "event": {
+        "api_id": "evt-tBGAyG2pPAj0DIs",
+        "calendar_api_id": "cal-q7QkLqYZ6lDnxEF",
+        "end_at": "2027-01-22T17:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "New Year, New Me: Building with Claude",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/0x/c47895eb-f230-4841-b7d3-2dec7d599250.png",
+        "start_at": "2027-01-22T13:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "07538rvr",
+        "user_api_id": "usr-JpiiUELEpuT1UYf",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "mode": "obfuscated",
+          "city": "București",
+          "city_state": "București, Romania",
+          "sublocality": "Tei",
+          "country": "Romania",
+          "country_code": "RO",
+          "region": "București",
+          "region_short": "București"
+        },
+        "geo_address_visibility": "guests-only",
+        "coordinate": {
+          "latitude": 44.47479915264398,
+          "longitude": 26.106427671194524
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-q7QkLqYZ6lDnxEF",
+        "coordinate": null,
+        "description_short": null,
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "Personal",
+        "personal_user_api_id": "usr-JpiiUELEpuT1UYf",
+        "slug": null,
+        "start_date": null,
+        "website": null,
+        "is_personal": true,
+        "personal_user": {
+          "api_id": "usr-JpiiUELEpuT1UYf",
+          "name": "Mihai Mochnacs",
+          "username": "mihaimochnacs"
+        },
+        "timezone": null
+      },
+      "start_at": "2027-01-22T13:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-JpiiUELEpuT1UYf",
+          "name": "Mihai Mochnacs",
+          "username": "mihaimochnacs"
+        },
+        {
+          "api_id": "usr-Vmgi8X3tUpMtsPY",
+          "name": "Amalia-Elena Mochnacs",
+          "username": null
+        }
+      ],
+      "guest_count": 10,
+      "ticket_count": 10,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": true
       },
       "registration_availability": "open",
       "waitlist_active": false,

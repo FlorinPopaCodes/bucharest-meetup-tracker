@@ -7,12 +7,22 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Marți, 29 decembrie
 
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E22](https://lu.ma/xdfy2ek9)  
-  <sub>321sport · 6 participanți</sub>
+  <sub>321sport · 7 participanți</sub>
 
 ### Joi, 31 decembrie
 
 - `10:00` [Tura de mers, ediție specială de Revelion: Herăstrău](https://lu.ma/282itgua)  
-  <sub>Endi Ungureanu · 59 de participanți</sub>
+  <sub>Endi Ungureanu · 84 de participanți</sub>
+
+### Vineri, 1 ianuarie
+
+- `13:00` [111 RUN by RunSummit](https://lu.ma/2cyoz713)  
+  <sub>Silviu Popescu · 16 participanți</sub>
+
+### Marți, 5 ianuarie
+
+- `18:30` [Think Beyond: The Square Chess Salon](https://lu.ma/wm3wlkl4)  
+  <sub>THE SQUARE Chess Club</sub>
 
 ### Joi, 7 ianuarie
 
