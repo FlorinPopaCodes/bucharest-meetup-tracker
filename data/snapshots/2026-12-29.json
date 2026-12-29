@@ -128,8 +128,8 @@
           "username": "321sport"
         }
       ],
-      "guest_count": 7,
-      "ticket_count": 7,
+      "guest_count": 8,
+      "ticket_count": 8,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -249,8 +249,8 @@
           "username": "endi"
         }
       ],
-      "guest_count": 97,
-      "ticket_count": 97,
+      "guest_count": 119,
+      "ticket_count": 119,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -378,8 +378,8 @@
           "username": null
         }
       ],
-      "guest_count": 31,
-      "ticket_count": 31,
+      "guest_count": 40,
+      "ticket_count": 40,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -484,8 +484,8 @@
           "username": null
         }
       ],
-      "guest_count": 3,
-      "ticket_count": 3,
+      "guest_count": 5,
+      "ticket_count": 5,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1112,8 +1112,8 @@
           "username": null
         }
       ],
-      "guest_count": 15,
-      "ticket_count": 15,
+      "guest_count": 16,
+      "ticket_count": 16,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1194,21 +1194,17 @@
         "access_level": "public",
         "api_id": "cal-mOfjWUHJcGQxNpY",
         "coordinate": null,
-        "description_short": null,
+        "description_short": "",
         "end_date": null,
         "is_verified": false,
         "location": null,
-        "name": "Personal",
-        "personal_user_api_id": "usr-BRHZkpXDFPoBeN3",
+        "name": "Digitario",
+        "personal_user_api_id": null,
         "slug": null,
         "start_date": null,
         "website": null,
-        "is_personal": true,
-        "personal_user": {
-          "api_id": "usr-BRHZkpXDFPoBeN3",
-          "name": "Digitario",
-          "username": "digitario"
-        },
+        "is_personal": false,
+        "personal_user": null,
         "timezone": null
       },
       "start_at": "2027-01-14T16:30:00.000Z",
@@ -1219,8 +1215,8 @@
           "username": "digitario"
         }
       ],
-      "guest_count": 18,
-      "ticket_count": 18,
+      "guest_count": 21,
+      "ticket_count": 21,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1469,8 +1465,8 @@
           "username": null
         }
       ],
-      "guest_count": 10,
-      "ticket_count": 10,
+      "guest_count": 11,
+      "ticket_count": 11,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1760,8 +1756,8 @@
           "username": "MateiSeneca"
         }
       ],
-      "guest_count": 9,
-      "ticket_count": 9,
+      "guest_count": 16,
+      "ticket_count": 16,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -2690,8 +2686,8 @@
           "username": null
         }
       ],
-      "guest_count": 17,
-      "ticket_count": 17,
+      "guest_count": 18,
+      "ticket_count": 18,
       "ticket_info": {
         "price": null,
         "is_free": true,

@@ -7,22 +7,22 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Marți, 29 decembrie
 
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E22](https://lu.ma/xdfy2ek9)  
-  <sub>321sport · 7 participanți</sub>
+  <sub>321sport · 8 participanți</sub>
 
 ### Joi, 31 decembrie
 
 - `10:00` [Tura de mers, ediție specială de Revelion: Herăstrău](https://lu.ma/282itgua)  
-  <sub>Endi Ungureanu · 97 de participanți</sub>
+  <sub>Endi Ungureanu · 119 de participanți</sub>
 
 ### Vineri, 1 ianuarie
 
 - `13:00` [111 RUN by RunSummit](https://lu.ma/2cyoz713)  
-  <sub>Silviu Popescu · 31 de participanți</sub>
+  <sub>Silviu Popescu · 40 de participanți</sub>
 
 ### Duminică, 3 ianuarie
 
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/52t5xo7w)  
-  <sub>Irina Tenovici · 3 participanți</sub>
+  <sub>Irina Tenovici · 5 participanți</sub>
 
 ### Marți, 5 ianuarie
 
