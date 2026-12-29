@@ -12,12 +12,17 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Joi, 31 decembrie
 
 - `10:00` [Tura de mers, ediție specială de Revelion: Herăstrău](https://lu.ma/282itgua)  
-  <sub>Endi Ungureanu · 84 de participanți</sub>
+  <sub>Endi Ungureanu · 97 de participanți</sub>
 
 ### Vineri, 1 ianuarie
 
 - `13:00` [111 RUN by RunSummit](https://lu.ma/2cyoz713)  
-  <sub>Silviu Popescu · 16 participanți</sub>
+  <sub>Silviu Popescu · 31 de participanți</sub>
+
+### Duminică, 3 ianuarie
+
+- `09:00` [Tura de mers I.O.R.](https://lu.ma/52t5xo7w)  
+  <sub>Irina Tenovici · 3 participanți</sub>
 
 ### Marți, 5 ianuarie
 
@@ -39,15 +44,20 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 - `13:00` [Pauza de cafea… între fete \| Vision Board Edition](https://lu.ma/c2qy0xst)  
   <sub>Mihailescu Floriana Elena · 8 participanți</sub>
 
+### Marți, 12 ianuarie
+
+- `18:00` [WIN #44 – Curajul de a construi un business autentic - Alina Donici](https://lu.ma/n7bh65u7)  
+  <sub>Vlad RBC</sub>
+
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-28)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-29)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-28)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-29)
 
 ## Despre
 
@@ -61,4 +71,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 28 decembrie 2026*
+*Actualizat: 29 decembrie 2026*
