@@ -4,25 +4,20 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Marți, 29 decembrie
-
-- `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E22](https://lu.ma/xdfy2ek9)  
-  <sub>321sport · 8 participanți</sub>
-
 ### Joi, 31 decembrie
 
 - `10:00` [Tura de mers, ediție specială de Revelion: Herăstrău](https://lu.ma/282itgua)  
-  <sub>Endi Ungureanu · 119 de participanți</sub>
+  <sub>Endi Ungureanu · 142 de participanți</sub>
 
 ### Vineri, 1 ianuarie
 
 - `13:00` [111 RUN by RunSummit](https://lu.ma/2cyoz713)  
-  <sub>Silviu Popescu · 40 de participanți</sub>
+  <sub>Silviu Popescu · 42 de participanți</sub>
 
 ### Duminică, 3 ianuarie
 
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/52t5xo7w)  
-  <sub>Irina Tenovici · 5 participanți</sub>
+  <sub>Irina Tenovici · 6 participanți</sub>
 
 ### Marți, 5 ianuarie
 
@@ -42,22 +37,29 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Duminică, 10 ianuarie
 
 - `13:00` [Pauza de cafea… între fete \| Vision Board Edition](https://lu.ma/c2qy0xst)  
-  <sub>Mihailescu Floriana Elena · 8 participanți</sub>
+  <sub>Mihailescu Floriana Elena · 9 participanți</sub>
 
 ### Marți, 12 ianuarie
 
 - `18:00` [WIN #44 – Curajul de a construi un business autentic - Alina Donici](https://lu.ma/n7bh65u7)  
   <sub>Vlad RBC</sub>
 
+### Miercuri, 13 ianuarie
+
+- `17:30` [Între cafele \| Primul ajutor - învață să salvezi o viață](https://lu.ma/383mf4uu)  
+  <sub>Ionut Alexandru Stanciu · 5 participanți</sub>
+- `18:30` [Off the record #4 • Discuții sincere pentru oameni de marketing](https://lu.ma/9k3gdq5n)  
+  <sub>Teodora Ionescu · 17 participanți</sub>
+
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-29)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-30)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-29)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-30)
 
 ## Despre
 
@@ -71,4 +73,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 29 decembrie 2026*
+*Actualizat: 30 decembrie 2026*
