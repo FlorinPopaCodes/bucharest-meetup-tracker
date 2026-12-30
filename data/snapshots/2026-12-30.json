@@ -107,8 +107,8 @@
           "username": "endi"
         }
       ],
-      "guest_count": 142,
-      "ticket_count": 142,
+      "guest_count": 171,
+      "ticket_count": 171,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -236,8 +236,8 @@
           "username": null
         }
       ],
-      "guest_count": 42,
-      "ticket_count": 42,
+      "guest_count": 47,
+      "ticket_count": 47,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -342,8 +342,8 @@
           "username": null
         }
       ],
-      "guest_count": 6,
-      "ticket_count": 6,
+      "guest_count": 7,
+      "ticket_count": 7,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -361,7 +361,7 @@
       "event": {
         "api_id": "evt-mN034BPm6cLrqaH",
         "calendar_api_id": "cal-vtTRvYx8UKwi3cp",
-        "end_at": "2027-01-05T19:30:00.000Z",
+        "end_at": "2027-01-05T20:00:00.000Z",
         "event_type": "independent",
         "hide_rsvp": false,
         "location_type": "offline",
@@ -370,7 +370,7 @@
         "recurrence_id": null,
         "show_guest_list": false,
         "social_image_url": "https://images.lumacdn.com/event-social/ol/8681da73-3851-4fcf-ad75-9e449b87fc37.png",
-        "start_at": "2027-01-05T16:30:00.000Z",
+        "start_at": "2027-01-05T17:00:00.000Z",
         "timezone": "Europe/Bucharest",
         "url": "wm3wlkl4",
         "user_api_id": "usr-B0mYjwQfFHKwJRE",
@@ -463,7 +463,7 @@
         },
         "timezone": null
       },
-      "start_at": "2027-01-05T16:30:00.000Z",
+      "start_at": "2027-01-05T17:00:00.000Z",
       "hosts": [
         {
           "api_id": "usr-B0mYjwQfFHKwJRE",
@@ -971,8 +971,8 @@
           "username": null
         }
       ],
-      "guest_count": 5,
-      "ticket_count": 5,
+      "guest_count": 10,
+      "ticket_count": 10,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1203,8 +1203,8 @@
           "username": "digitario"
         }
       ],
-      "guest_count": 22,
-      "ticket_count": 22,
+      "guest_count": 23,
+      "ticket_count": 23,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1744,8 +1744,8 @@
           "username": "MateiSeneca"
         }
       ],
-      "guest_count": 16,
-      "ticket_count": 16,
+      "guest_count": 17,
+      "ticket_count": 17,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1953,8 +1953,8 @@
           "username": null
         }
       ],
-      "guest_count": 11,
-      "ticket_count": 11,
+      "guest_count": 12,
+      "ticket_count": 12,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -3462,8 +3462,8 @@
           "username": null
         }
       ],
-      "guest_count": 5,
-      "ticket_count": 5,
+      "guest_count": 10,
+      "ticket_count": 10,
       "ticket_info": {
         "price": null,
         "is_free": true,

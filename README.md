@@ -7,21 +7,21 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Joi, 31 decembrie
 
 - `10:00` [Tura de mers, ediție specială de Revelion: Herăstrău](https://lu.ma/282itgua)  
-  <sub>Endi Ungureanu · 142 de participanți</sub>
+  <sub>Endi Ungureanu · 171 de participanți</sub>
 
 ### Vineri, 1 ianuarie
 
 - `13:00` [111 RUN by RunSummit](https://lu.ma/2cyoz713)  
-  <sub>Silviu Popescu · 42 de participanți</sub>
+  <sub>Silviu Popescu · 47 de participanți</sub>
 
 ### Duminică, 3 ianuarie
 
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/52t5xo7w)  
-  <sub>Irina Tenovici · 6 participanți</sub>
+  <sub>Irina Tenovici · 7 participanți</sub>
 
 ### Marți, 5 ianuarie
 
-- `18:30` [Think Beyond: The Square Chess Salon](https://lu.ma/wm3wlkl4)  
+- `19:00` [Think Beyond: The Square Chess Salon](https://lu.ma/wm3wlkl4)  
   <sub>THE SQUARE Chess Club</sub>
 
 ### Joi, 7 ianuarie
@@ -47,7 +47,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Miercuri, 13 ianuarie
 
 - `17:30` [Între cafele \| Primul ajutor - învață să salvezi o viață](https://lu.ma/383mf4uu)  
-  <sub>Ionut Alexandru Stanciu · 5 participanți</sub>
+  <sub>Ionut Alexandru Stanciu · 10 participanți</sub>
 - `18:30` [Off the record #4 • Discuții sincere pentru oameni de marketing](https://lu.ma/9k3gdq5n)  
   <sub>Teodora Ionescu · 17 participanți</sub>
 
