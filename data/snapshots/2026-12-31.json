@@ -1,127 +1,6 @@
 {
   "geo": [
     {
-      "api_id": "evt-B2Ckw2xEXhuXZWo",
-      "event": {
-        "api_id": "evt-B2Ckw2xEXhuXZWo",
-        "calendar_api_id": "cal-Su3WAWlpDDLutSO",
-        "end_at": "2026-12-31T09:30:00.000Z",
-        "event_type": "independent",
-        "hide_rsvp": false,
-        "location_type": "offline",
-        "name": "Tura de mers, ediție specială de Revelion: Herăstrău",
-        "one_to_one": true,
-        "recurrence_id": null,
-        "show_guest_list": true,
-        "social_image_url": "https://images.lumacdn.com/event-social/8o/3b64e671-f059-4aa5-af78-f400497452cd.png",
-        "start_at": "2026-12-31T08:00:00.000Z",
-        "timezone": "Europe/Bucharest",
-        "url": "282itgua",
-        "user_api_id": "usr-VFzvpYr0VoLoSce",
-        "visibility": "public",
-        "virtual_info": {
-          "has_access": false
-        },
-        "geo_address_info": {
-          "city": "București",
-          "type": "google",
-          "region": "București",
-          "address": "Statue of Charles De Gaulle",
-          "country": "Romania",
-          "place_id": "ChIJ3QTW6BECskARp5Y5jlub2ok",
-          "localized": {
-            "ro": {
-              "city": "București",
-              "region": "București",
-              "address": "Statuia lui Charles De Gaulle",
-              "country": "România",
-              "city_state": "București, București",
-              "sublocality": "Bucureşti Sectorul 1",
-              "full_address": "Statuia lui Charles De Gaulle, Piața Charles de Gaulle 3, București, România",
-              "short_address": "Piața Charles de Gaulle 3, București"
-            },
-            "en-GB": {
-              "city": "București",
-              "region": "București",
-              "address": "Statue of Charles De Gaulle",
-              "country": "Romania",
-              "city_state": "București, București",
-              "sublocality": "Sector 1",
-              "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
-              "short_address": "Piața Charles de Gaulle 3, București"
-            },
-            "en": {
-              "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
-              "short_address": "Piața Charles de Gaulle 3, București",
-              "address": "Statue of Charles De Gaulle",
-              "sublocality": "Sector 1",
-              "city": "București",
-              "region": "București",
-              "country": "Romania",
-              "city_state": "București, București"
-            }
-          },
-          "city_state": "București, București",
-          "description": "",
-          "sublocality": "Sector 1",
-          "country_code": "RO",
-          "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
-          "short_address": "Piața Charles de Gaulle 3, București",
-          "place_coordinate": {
-            "latitude": 44.4669898,
-            "longitude": 26.085720199999997
-          },
-          "apple_maps_place_id": "I5B5C74F2088B28AA",
-          "mode": "shown"
-        },
-        "geo_address_visibility": "public",
-        "coordinate": {
-          "longitude": 26.085720199999997,
-          "latitude": 44.4669898
-        },
-        "waitlist_enabled": true,
-        "waitlist_status": "enabled"
-      },
-      "calendar": {
-        "access_level": "public",
-        "api_id": "cal-Su3WAWlpDDLutSO",
-        "coordinate": null,
-        "description_short": "În fiecare duminică dimineață ne vedem la o tură de parc. Mers, nu alergat. Departe de ecrane, aproape de oameni! Face bine la cap, suflet și trup!\n\nSubscribe la calendar = subscribe la newsletter",
-        "end_date": null,
-        "is_verified": false,
-        "location": null,
-        "name": "Tura de mers",
-        "personal_user_api_id": null,
-        "slug": "turademers",
-        "start_date": null,
-        "website": "https://turademers.ro",
-        "is_personal": false,
-        "personal_user": null,
-        "timezone": null
-      },
-      "start_at": "2026-12-31T08:00:00.000Z",
-      "hosts": [
-        {
-          "api_id": "usr-VFzvpYr0VoLoSce",
-          "name": "Endi Ungureanu",
-          "username": "endi"
-        }
-      ],
-      "guest_count": 181,
-      "ticket_count": 181,
-      "ticket_info": {
-        "price": null,
-        "is_free": true,
-        "max_price": null,
-        "require_approval": false
-      },
-      "registration_availability": "open",
-      "is_bookmarked": false,
-      "can_bookmark": true,
-      "waitlist_active": false,
-      "featured_city": null
-    },
-    {
       "api_id": "evt-ie5Gu9SDBJA9zFm",
       "event": {
         "api_id": "evt-ie5Gu9SDBJA9zFm",
@@ -236,8 +115,8 @@
           "username": null
         }
       ],
-      "guest_count": 52,
-      "ticket_count": 52,
+      "guest_count": 59,
+      "ticket_count": 59,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -342,8 +221,8 @@
           "username": null
         }
       ],
-      "guest_count": 7,
-      "ticket_count": 7,
+      "guest_count": 11,
+      "ticket_count": 11,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -482,6 +361,148 @@
         "is_free": false,
         "max_price": null,
         "require_approval": true
+      },
+      "registration_availability": "open",
+      "is_bookmarked": false,
+      "can_bookmark": true,
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-OzPppAxePv9CWMJ",
+      "event": {
+        "api_id": "evt-OzPppAxePv9CWMJ",
+        "calendar_api_id": "cal-2IEiwmiOVdw7mWt",
+        "end_at": "2027-01-05T19:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "321sport - Alergare Herăstrău (începători) #dela1la21 S24E23",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/sr/16a65e04-2c37-4ee0-b335-a9cb86803018.png",
+        "start_at": "2027-01-05T17:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "zop9qk0a",
+        "user_api_id": "usr-tO8x9AVXxlXajv7",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "București",
+          "type": "google",
+          "region": "București",
+          "address": "Statue of Charles De Gaulle",
+          "country": "Romania",
+          "place_id": "ChIJ3QTW6BECskARp5Y5jlub2ok",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": "București",
+              "address": "Statuia lui Charles De Gaulle",
+              "country": "România",
+              "city_state": "București, România",
+              "sublocality": "Bucureşti Sectorul 1",
+              "full_address": "Statuia lui Charles De Gaulle, Piața Charles de Gaulle 3, București, România",
+              "region_short": "București",
+              "short_address": "Piața Charles de Gaulle 3, București"
+            },
+            "en-GB": {
+              "city": "București",
+              "region": "București",
+              "address": "Statue of Charles De Gaulle",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "sublocality": "Bucureşti Sectorul 1",
+              "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+              "region_short": "București",
+              "short_address": "Piața Charles de Gaulle 3, București"
+            },
+            "en": {
+              "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+              "short_address": "Piața Charles de Gaulle 3, București",
+              "address": "Statue of Charles De Gaulle",
+              "sublocality": "Bucureşti Sectorul 1",
+              "city": "București",
+              "region": "București",
+              "country": "Romania",
+              "city_state": "București, Romania",
+              "region_short": "București"
+            }
+          },
+          "city_state": "București, Romania",
+          "description": "",
+          "sublocality": "Bucureşti Sectorul 1",
+          "country_code": "RO",
+          "full_address": "Statue of Charles De Gaulle, Piața Charles de Gaulle 3, București, Romania",
+          "region_short": "București",
+          "short_address": "Piața Charles de Gaulle 3, București",
+          "place_coordinate": {
+            "latitude": 44.4669898,
+            "longitude": 26.085720199999997
+          },
+          "apple_maps_place_id": "I5B5C74F2088B28AA",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 26.085720199999997,
+          "latitude": 44.4669898
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-2IEiwmiOVdw7mWt",
+        "coordinate": {
+          "longitude": 26.1025384,
+          "latitude": 44.426767399999996
+        },
+        "description_short": "321sport este o comunitate de alergare fondată în 2015, care aduce împreună oameni din toate categoriile sociale prin evenimente organizate offline sau online.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Bucharest",
+          "region": null,
+          "country": "Romania",
+          "place_id": "ChIJT608vzr5sUARKKacfOMyBqw",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "București",
+              "region": null,
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "Calendar 321sport",
+        "personal_user_api_id": null,
+        "slug": "321sport",
+        "start_date": null,
+        "website": "https://www.321sport.ro",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-01-05T17:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-tO8x9AVXxlXajv7",
+          "name": "321sport",
+          "username": "321sport"
+        }
+      ],
+      "guest_count": 3,
+      "ticket_count": 3,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
       },
       "registration_availability": "open",
       "is_bookmarked": false,
@@ -716,8 +737,8 @@
           "username": null
         }
       ],
-      "guest_count": 10,
-      "ticket_count": 10,
+      "guest_count": 11,
+      "ticket_count": 11,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1203,8 +1224,8 @@
           "username": "digitario"
         }
       ],
-      "guest_count": 26,
-      "ticket_count": 26,
+      "guest_count": 28,
+      "ticket_count": 28,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1600,8 +1621,8 @@
           "username": null
         }
       ],
-      "guest_count": 21,
-      "ticket_count": 21,
+      "guest_count": 22,
+      "ticket_count": 22,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1744,8 +1765,8 @@
           "username": "MateiSeneca"
         }
       ],
-      "guest_count": 21,
-      "ticket_count": 21,
+      "guest_count": 24,
+      "ticket_count": 24,
       "ticket_info": {
         "price": null,
         "is_free": true,
@@ -1953,8 +1974,8 @@
           "username": null
         }
       ],
-      "guest_count": 12,
-      "ticket_count": 12,
+      "guest_count": 16,
+      "ticket_count": 16,
       "ticket_info": {
         "price": null,
         "is_free": true,

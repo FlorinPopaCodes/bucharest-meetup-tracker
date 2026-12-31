@@ -12,17 +12,19 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Vineri, 1 ianuarie
 
 - `13:00` [111 RUN by RunSummit](https://lu.ma/2cyoz713)  
-  <sub>Silviu Popescu · 52 de participanți</sub>
+  <sub>Silviu Popescu · 59 de participanți</sub>
 
 ### Duminică, 3 ianuarie
 
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/52t5xo7w)  
-  <sub>Irina Tenovici · 7 participanți</sub>
+  <sub>Irina Tenovici · 11 participanți</sub>
 
 ### Marți, 5 ianuarie
 
 - `19:00` [Think Beyond: The Square Chess Salon](https://lu.ma/wm3wlkl4)  
   <sub>THE SQUARE Chess Club</sub>
+- `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E23](https://lu.ma/zop9qk0a)  
+  <sub>321sport · 3 participanți</sub>
 
 ### Joi, 7 ianuarie
 
@@ -37,7 +39,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Duminică, 10 ianuarie
 
 - `13:00` [Pauza de cafea… între fete \| Vision Board Edition](https://lu.ma/c2qy0xst)  
-  <sub>Mihailescu Floriana Elena · 10 participanți</sub>
+  <sub>Mihailescu Floriana Elena · 11 participanți</sub>
 
 ### Marți, 12 ianuarie
 
@@ -54,7 +56,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Joi, 14 ianuarie
 
 - `18:30` [The Great Marketing Reboot](https://lu.ma/77o4fp7g)  
-  <sub>Digitario · 26 de participanți</sub>
+  <sub>Digitario · 28 de participanți</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/atwrem0o)  
   <sub>Sorin Matei · 10 participanți</sub>
 
