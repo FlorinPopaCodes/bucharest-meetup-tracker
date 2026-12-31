@@ -7,12 +7,12 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Joi, 31 decembrie
 
 - `10:00` [Tura de mers, ediție specială de Revelion: Herăstrău](https://lu.ma/282itgua)  
-  <sub>Endi Ungureanu · 171 de participanți</sub>
+  <sub>Endi Ungureanu · 181 de participanți</sub>
 
 ### Vineri, 1 ianuarie
 
 - `13:00` [111 RUN by RunSummit](https://lu.ma/2cyoz713)  
-  <sub>Silviu Popescu · 47 de participanți</sub>
+  <sub>Silviu Popescu · 52 de participanți</sub>
 
 ### Duminică, 3 ianuarie
 
@@ -37,7 +37,7 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Duminică, 10 ianuarie
 
 - `13:00` [Pauza de cafea… între fete \| Vision Board Edition](https://lu.ma/c2qy0xst)  
-  <sub>Mihailescu Floriana Elena · 9 participanți</sub>
+  <sub>Mihailescu Floriana Elena · 10 participanți</sub>
 
 ### Marți, 12 ianuarie
 
@@ -47,19 +47,26 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Miercuri, 13 ianuarie
 
 - `17:30` [Între cafele \| Primul ajutor - învață să salvezi o viață](https://lu.ma/383mf4uu)  
-  <sub>Ionut Alexandru Stanciu · 10 participanți</sub>
+  <sub>Ionut Alexandru Stanciu · 11 participanți</sub>
 - `18:30` [Off the record #4 • Discuții sincere pentru oameni de marketing](https://lu.ma/9k3gdq5n)  
   <sub>Teodora Ionescu · 17 participanți</sub>
+
+### Joi, 14 ianuarie
+
+- `18:30` [The Great Marketing Reboot](https://lu.ma/77o4fp7g)  
+  <sub>Digitario · 26 de participanți</sub>
+- `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/atwrem0o)  
+  <sub>Sorin Matei · 10 participanți</sub>
 
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-30)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-31)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-30)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-31)
 
 ## Despre
 
@@ -73,4 +80,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 30 decembrie 2026*
+*Actualizat: 31 decembrie 2026*
