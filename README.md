@@ -12,14 +12,16 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Duminică, 3 ianuarie
 
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/52t5xo7w)  
-  <sub>Irina Tenovici · 14 participanți</sub>
+  <sub>Irina Tenovici · 16 participanți</sub>
+- `09:00` [Tura de mers Tineretului](https://lu.ma/y25tnqa9)  
+  <sub>Nicoleta Ifrim · 5 participanți</sub>
 
 ### Marți, 5 ianuarie
 
 - `19:00` [Think Beyond: The Square Chess Salon](https://lu.ma/wm3wlkl4)  
   <sub>THE SQUARE Chess Club</sub>
 - `19:30` [321sport - Alergare Herăstrău (începători) #dela1la21 S24E23](https://lu.ma/zop9qk0a)  
-  <sub>321sport · 3 participanți</sub>
+  <sub>321sport · 4 participanți</sub>
 
 ### Joi, 7 ianuarie
 
@@ -44,14 +46,14 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Miercuri, 13 ianuarie
 
 - `17:30` [Între cafele \| Primul ajutor - învață să salvezi o viață](https://lu.ma/383mf4uu)  
-  <sub>Ionut Alexandru Stanciu · 12 participanți</sub>
+  <sub>Ionut Alexandru Stanciu · 14 participanți</sub>
 - `18:30` [Off the record #4 • Discuții sincere pentru oameni de marketing](https://lu.ma/9k3gdq5n)  
   <sub>Teodora Ionescu · 17 participanți</sub>
 
 ### Joi, 14 ianuarie
 
 - `18:30` [The Great Marketing Reboot](https://lu.ma/77o4fp7g)  
-  <sub>Digitario · 31 de participanți</sub>
+  <sub>Digitario · 32 de participanți</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/atwrem0o)  
   <sub>Sorin Matei · 10 participanți</sub>
 
