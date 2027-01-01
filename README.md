@@ -4,20 +4,15 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Joi, 31 decembrie
-
-- `10:00` [Tura de mers, ediție specială de Revelion: Herăstrău](https://lu.ma/282itgua)  
-  <sub>Endi Ungureanu · 181 de participanți</sub>
-
 ### Vineri, 1 ianuarie
 
 - `13:00` [111 RUN by RunSummit](https://lu.ma/2cyoz713)  
-  <sub>Silviu Popescu · 59 de participanți</sub>
+  <sub>Silviu Popescu · 70 de participanți</sub>
 
 ### Duminică, 3 ianuarie
 
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/52t5xo7w)  
-  <sub>Irina Tenovici · 11 participanți</sub>
+  <sub>Irina Tenovici · 14 participanți</sub>
 
 ### Marți, 5 ianuarie
 
@@ -49,14 +44,14 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Miercuri, 13 ianuarie
 
 - `17:30` [Între cafele \| Primul ajutor - învață să salvezi o viață](https://lu.ma/383mf4uu)  
-  <sub>Ionut Alexandru Stanciu · 11 participanți</sub>
+  <sub>Ionut Alexandru Stanciu · 12 participanți</sub>
 - `18:30` [Off the record #4 • Discuții sincere pentru oameni de marketing](https://lu.ma/9k3gdq5n)  
   <sub>Teodora Ionescu · 17 participanți</sub>
 
 ### Joi, 14 ianuarie
 
 - `18:30` [The Great Marketing Reboot](https://lu.ma/77o4fp7g)  
-  <sub>Digitario · 28 de participanți</sub>
+  <sub>Digitario · 31 de participanți</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/atwrem0o)  
   <sub>Sorin Matei · 10 participanți</sub>
 
@@ -64,11 +59,11 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-31)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2027-01-01)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-31)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2027-01-01)
 
 ## Despre
 
@@ -82,4 +77,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 31 decembrie 2026*
+*Actualizat: 1 ianuarie 2027*
