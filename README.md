@@ -4,17 +4,12 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ## Următoarele 14 zile
 
-### Vineri, 1 ianuarie
-
-- `13:00` [111 RUN by RunSummit](https://lu.ma/2cyoz713)  
-  <sub>Silviu Popescu · 70 de participanți</sub>
-
 ### Duminică, 3 ianuarie
 
 - `09:00` [Tura de mers I.O.R.](https://lu.ma/52t5xo7w)  
-  <sub>Irina Tenovici · 16 participanți</sub>
+  <sub>Irina Tenovici · 36 de participanți</sub>
 - `09:00` [Tura de mers Tineretului](https://lu.ma/y25tnqa9)  
-  <sub>Nicoleta Ifrim · 5 participanți</sub>
+  <sub>Nicoleta Ifrim · 29 de participanți</sub>
 
 ### Marți, 5 ianuarie
 
@@ -35,6 +30,8 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 
 ### Duminică, 10 ianuarie
 
+- `09:00` [Tura de mers Herăstrău](https://lu.ma/i5ul1qmo)  
+  <sub>Emily Merdus · 3 participanți</sub>
 - `13:00` [Pauza de cafea… între fete \| Vision Board Edition](https://lu.ma/c2qy0xst)  
   <sub>Mihailescu Floriana Elena · 11 participanți</sub>
 
@@ -46,26 +43,31 @@ Listă zilnică a evenimentelor din București, agregate din mai multe surse pub
 ### Miercuri, 13 ianuarie
 
 - `17:30` [Între cafele \| Primul ajutor - învață să salvezi o viață](https://lu.ma/383mf4uu)  
-  <sub>Ionut Alexandru Stanciu · 14 participanți</sub>
+  <sub>Ionut Alexandru Stanciu · 15 participanți</sub>
 - `18:30` [Off the record #4 • Discuții sincere pentru oameni de marketing](https://lu.ma/9k3gdq5n)  
   <sub>Teodora Ionescu · 17 participanți</sub>
 
 ### Joi, 14 ianuarie
 
 - `18:30` [The Great Marketing Reboot](https://lu.ma/77o4fp7g)  
-  <sub>Digitario · 32 de participanți</sub>
+  <sub>Digitario · 36 de participanți</sub>
 - `21:00` [Krav Maga București, artă marțială de autoapărare: prima lecție pentru începători la Tineretului Dojo](https://lu.ma/atwrem0o)  
   <sub>Sorin Matei · 10 participanți</sub>
+
+### Sâmbătă, 16 ianuarie
+
+- `18:00` [Kirtan: Ecstatic Chanting & Dancing](https://lu.ma/h4gzdk5b)  
+  <sub>Dana Nedelcu · 12 participanți</sub>
 
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2027-01-01)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2027-01-02)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2027-01-01)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2027-01-02)
 
 ## Despre
 
@@ -79,4 +81,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 1 ianuarie 2027*
+*Actualizat: 2 ianuarie 2027*
